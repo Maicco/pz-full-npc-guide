@@ -1,0 +1,149 @@
+/* Guia do PZ Full NPC. Sem nada externo: cores do gramado, do asfalto e do outono do jogo. */
+:root {
+  color-scheme: light dark;
+  --fundo: light-dark(#eceee8, #1d231d);
+  --papel: light-dark(#fafbf7, #262e26);
+  --texto: light-dark(#1f271e, #e3e8dd);
+  --fraco: light-dark(#4e594b, #aab5a4);
+  --linha: light-dark(#c8cfc0, #404c3e);
+  --verde: light-dark(#2c6233, #9bd18f);
+  --verde-fundo: light-dark(#dde8d5, #314131);
+  --outono: light-dark(#9a3f12, #f0a878);
+  --outono-fundo: light-dark(#f6e4d6, #3d2f25);
+  --sobre-verde: light-dark(#ffffff, #16200f);
+  --placa: Bahnschrift, "DIN Alternate", "Roboto Condensed", "sans-serif-condensed", "Arial Narrow", sans-serif;
+  --barra-alt: 64px;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--barra-alt) + 16px); }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.6 "Segoe UI", Roboto, system-ui, sans-serif; overflow-wrap: break-word; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--verde); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--outono); outline-offset: 2px; border-radius: 3px; }
+h1, h2, h3, h4 { font-family: var(--placa); line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.1rem); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.125rem; margin: 1.25rem 0 .25rem; }
+p { margin: .75rem 0; }
+ol, ul { padding-left: 1.4rem; margin: .5rem 0; }
+li { margin: .35rem 0; }
+
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pular { position: absolute; left: 16px; top: -80px; background: var(--verde); color: var(--sobre-verde); padding: 12px 16px; z-index: 20; }
+.pular:focus { top: 8px; }
+
+.capa img { width: 100%; height: clamp(200px, 44vh, 440px); object-fit: cover; object-position: 30% 40%; }
+.titulo { max-width: 1240px; margin: 0 auto; padding: 24px 24px 20px; }
+.titulo p { max-width: 62ch; color: var(--fraco); margin-bottom: 0; }
+
+.barra { position: sticky; top: 0; z-index: 10; display: flex; gap: 10px; align-items: center; min-height: var(--barra-alt); padding: 10px max(24px, calc((100% - 1192px) / 2)); background: var(--papel); border-block: 1px solid var(--linha); }
+.busca { flex: 1; min-width: 0; }
+.busca input { width: 100%; min-height: 44px; padding: 0 14px; font: inherit; font-size: 1rem; color: var(--texto); background: var(--fundo); border: 1px solid var(--fraco); border-radius: 6px; }
+.busca input::placeholder { color: var(--fraco); opacity: 1; }
+.botao { min-height: 44px; padding: 0 14px; font: inherit; font-size: 1rem; white-space: nowrap; color: var(--texto); background: transparent; border: 1px solid var(--fraco); border-radius: 6px; cursor: pointer; }
+a.botao { display: inline-flex; align-items: center; text-decoration: none; }
+.botao:hover { background: var(--verde-fundo); }
+#abre-indice, .curto { display: none; }
+
+.folha { max-width: 1240px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; }
+.indice { position: sticky; top: var(--barra-alt); align-self: start; max-height: calc(100vh - var(--barra-alt)); overflow-y: auto; overscroll-behavior: contain; padding: 24px 8px 24px 0; font-size: 1rem; }
+.indice ul { list-style: none; margin: 0; padding: 0; }
+.indice li { margin: 0; }
+.indice a { display: block; padding: 6px 10px; text-decoration: none; color: var(--texto); border-radius: 5px; }
+.indice a:hover { background: var(--verde-fundo); }
+.indice > ul > li > a { font-family: var(--placa); font-size: 1.125rem; }
+.indice ul ul { padding: 0 0 8px 12px; font-size: .9375rem; }
+.indice ul ul a { color: var(--fraco); }
+.indice a[aria-current] { background: var(--verde-fundo); color: var(--verde); font-weight: 600; }
+/* Com JavaScript, so a parte em leitura fica aberta no indice. */
+.com-js .indice ul ul { display: none; }
+.com-js .indice li.aberta > ul, .com-js .indice.buscando ul ul { display: block; }
+
+main { padding: 24px 0 64px; min-width: 0; }
+.parte { padding-top: 24px; margin-bottom: 40px; }
+.intro { max-width: 65ch; color: var(--fraco); font-size: 1.125rem; margin-bottom: 20px; }
+.mec { background: var(--papel); border: 1px solid var(--linha); border-radius: 8px; padding: 24px; margin: 0 0 20px; }
+.mec > p, .mec > ul, .mec > ol, .mec > dl { max-width: 72ch; }
+.corpo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 8px 28px; align-items: start; }
+.corpo > div { min-width: 0; }
+.onde { padding-top: 10px; border-top: 1px solid var(--linha); }
+.menu { font-weight: 600; color: var(--verde); }
+kbd { display: inline-block; min-width: 1.9em; padding: 1px 7px; text-align: center; font: 600 .95em/1.5 var(--placa); color: var(--texto); background: var(--fundo); border: 1px solid var(--fraco); border-bottom-width: 3px; border-radius: 5px; }
+.dica { background: var(--outono-fundo); border-radius: 6px; padding: 12px 16px; }
+.dica strong:first-child { color: var(--outono); }
+
+/* A roda de ordens: o desenho e feito por tutorial.js a partir da lista. */
+.roda { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 16px 28px; align-items: center; margin: 12px 0; }
+.roda svg { display: block; width: 100%; height: auto; touch-action: manipulation; user-select: none; }
+.roda g[role="button"] { cursor: pointer; outline: none; }
+.roda .fatia { fill: var(--verde-fundo); stroke: var(--papel); stroke-width: 3; }
+.roda text { fill: var(--texto); font: 600 15px var(--placa); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.roda g[role="button"]:hover .fatia { stroke: var(--verde); }
+.roda g.escolhida .fatia { fill: var(--verde); }
+.roda g.escolhida text { fill: var(--sobre-verde); }
+.roda g[role="button"]:focus-visible .fatia { stroke: var(--outono); stroke-width: 4; }
+.roda .vazia { fill: none; stroke: var(--linha); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.roda .meio { fill: var(--fundo); }
+.roda .menor { font-size: 13px; font-weight: 400; }
+.roda-texto h5 { font: 600 1.375rem/1.2 var(--placa); margin: 0; }
+.roda-texto p { margin: 8px 0; max-width: 60ch; }
+.roda-texto .botao { margin-top: 4px; }
+html:not(.com-js) .roda { display: none; }
+.fatias li { max-width: 72ch; }
+.apertos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 8px 28px; }
+.apertos > div { min-width: 0; }
+.apertos h5 { font: 600 1.0625rem/1.3 var(--placa); margin: 12px 0 0; }
+
+.cena { margin: 16px 0; max-width: 560px; position: relative; }
+.cena img, .cena video { display: block; width: 100%; height: auto; border-radius: 6px; background: #10140f; }
+.cena figcaption { font-size: .9375rem; line-height: 1.45; color: var(--fraco); margin-top: 8px; }
+.cena .tocar { position: absolute; top: 8px; right: 8px; min-width: 44px; min-height: 44px; padding: 0 14px; font: 600 .9375rem var(--placa); color: #fff; background: #10140fd9; border: 1px solid #ffffff80; border-radius: 6px; cursor: pointer; }
+.cena .tocar:hover { background: #10140f; }
+.sem-cena { border: 1px dashed var(--fraco); border-radius: 6px; padding: 12px 16px; font-size: .9375rem; color: var(--fraco); }
+.sem-cena span { display: block; font-weight: 600; }
+
+.rolagem { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 1rem; }
+th { text-align: left; font-family: var(--placa); font-weight: 600; color: var(--fraco); }
+th, td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--linha); vertical-align: top; }
+td:first-child { font-weight: 600; }
+
+details { margin: 10px 0; }
+summary { cursor: pointer; padding: 11px 0; font-weight: 600; color: var(--verde); }
+.spoiler { border: 1px solid var(--outono); border-radius: 6px; padding: 0 16px; }
+.spoiler summary { color: var(--outono); }
+.duvidas dt { font-weight: 600; margin-top: 14px; }
+.duvidas dd { margin: 4px 0 0; }
+.resultado { margin: 0; min-height: 1.6em; color: var(--fraco); }
+footer { color: var(--fraco); font-size: .9375rem; }
+[hidden] { display: none !important; }
+
+@media (max-width: 860px) {
+  .titulo, .folha { padding-inline: 16px; }
+  .barra { padding: 10px 16px; gap: 8px; }
+  #abre-indice { display: block; }
+  .longo { display: none; }
+  .curto { display: inline; }
+  .botao { padding: 0 11px; }
+  .folha { display: block; }
+  .indice { display: none; position: fixed; align-self: stretch; inset: var(--barra-alt) 0 0 0; z-index: 9; max-height: none; padding: 16px; background: var(--papel); }
+  .indice.mostra { display: block; }
+  .indice a { min-height: 44px; padding-block: 10px; }
+  .mec { padding: 18px 16px; }
+  .roda { grid-template-columns: minmax(0, 1fr); }
+  .roda-desenho { max-width: 400px; width: 100%; justify-self: center; }
+  .roda-texto { min-height: 15em; }
+  .empilha thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .empilha, .empilha tbody, .empilha tr, .empilha td { display: block; width: 100%; }
+  .empilha tr { padding: 10px 0; border-bottom: 1px solid var(--linha); }
+  .empilha td { border: 0; padding: 3px 0; }
+  .empilha td:not(:first-child)::before { content: attr(data-t) ": "; color: var(--fraco); font-size: .9375rem; }
+}
+html:not(.com-js) .barra { display: none; }
+@media (max-width: 860px) { html:not(.com-js) .indice { display: block; position: static; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .barra, .indice, .tocar { display: none; } .folha { display: block; } }
