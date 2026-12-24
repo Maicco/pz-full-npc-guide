@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía de PZ Full NPC</title>
+<meta name="description" content="Guía para jugadores del mod PZ Full NPC, de Project Zomboid. Enseña a encontrar gente, hablar, leer los avisos, comerciar, dar órdenes con la rueda, curar heridos, tomar prisioneros, usar la radio, vivir en clanes, ir a la guerra y ajustar las opciones. Tiene tabla de teclas, buscador, escenas animadas del juego y un índice por temas.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/tutorial.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir al contenido</a>
+<header class="capa">
+<img src="media/capa.jpg" width="1600" height="736" alt="Una base con huerto y seto, con gente armada en la acera.">
+<div class="titulo">
+<h1>Guía de PZ Full NPC</h1>
+<p>Cómo conocer a la gente de Knox, andar con ella, vivir en un clan y sobrevivir a la guerra. Versión 0.10.0, para la Build 42 de Project Zomboid.</p>
+</div>
+</header>
+<div class="barra" id="barra">
+<button type="button" class="botao" id="abre-indice" aria-expanded="false" aria-controls="indice">Índice</button>
+<div class="busca" role="search">
+<label for="busca" class="so-leitor">Buscar en la guía</label>
+<input id="busca" type="search" placeholder="Buscar en la guía" autocomplete="off" enterkeyhint="search">
+</div>
+<nav class="idiomas" id="idioma" aria-label="Idioma"><a href="index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a><a href="en.html" hreflang="en" lang="en" aria-label="English">EN</a><a href="es.html" hreflang="es" lang="es" aria-label="Español" aria-current="page">ES</a></nav>
+<button type="button" class="botao" id="tema" title="Cambiar el tema: automático, claro u oscuro"><span class="longo">Tema: </span><span id="tema-nome">auto</span></button>
+</div>
+<div class="folha">
+<nav id="indice" class="indice" aria-label="Índice de la guía">
+<ul>
+<li><a href="#comecar">Primeros pasos</a>
+<ul>
+<li><a href="#dez-minutos">Tus primeros diez minutos</a></li>
+</ul></li>
+<li><a href="#teclas">Teclas y comandos</a>
+<ul>
+<li><a href="#teclas-tabela">Tabla de teclas</a></li>
+<li><a href="#gestos">Gestos que son órdenes</a></li>
+</ul></li>
+<li><a href="#pessoas">Conocer a la gente</a>
+<ul>
+<li><a href="#aproximar">Acercarse sin asustar</a></li>
+<li><a href="#conversar">Hablar</a></li>
+<li><a href="#avisos">Avisos</a></li>
+<li><a href="#relacao">Ganar y perder la confianza</a></li>
+<li><a href="#ficha">La ficha de la persona</a></li>
+<li><a href="#trocar">Comerciar</a></li>
+<li><a href="#novidades">Novedades, pistas y mentiras</a></li>
+<li><a href="#favores">Cuando vienen a buscarte</a></li>
+<li><a href="#assalto">Atraco en la calle</a></li>
+<li><a href="#dia-a-dia">La vida que sigue sin ti</a></li>
+<li><a href="#descanso">Cama, sofá y silla</a></li>
+<li><a href="#humor">Ánimo y crisis</a></li>
+</ul></li>
+<li><a href="#companheiros">Andar en compañía</a>
+<ul>
+<li><a href="#recrutar">Llamar a alguien</a></li>
+<li><a href="#parada">Cuando te detienes</a></li>
+<li><a href="#roda">La rueda de órdenes</a></li>
+<li><a href="#ordens">Otras formas de mandar</a></li>
+<li><a href="#janela-grupo">La ventana del grupo</a></li>
+<li><a href="#estrategias">Estrategias del grupo</a></li>
+<li><a href="#carro">Viajar en auto</a></li>
+<li><a href="#base-companheiros">Una base y una despedida</a></li>
+</ul></li>
+<li><a href="#perigo">Pelear, curar y sobrevivir</a>
+<ul>
+<li><a href="#combate">Pelear a su lado y en su contra</a></li>
+<li><a href="#pontaria">Puntería y munición</a></li>
+<li><a href="#fogo">Fuego</a></li>
+<li><a href="#exame">Examinar y curar</a></li>
+<li><a href="#mordido">Cuando muerden a alguien</a></li>
+<li><a href="#render">Hacer que alguien se rinda</a></li>
+</ul></li>
+<li><a href="#presos">Prisioneros</a>
+<ul>
+<li><a href="#prender">Atar y llevar</a></li>
+<li><a href="#cela">Montar y cuidar la celda</a></li>
+<li><a href="#soltar-preso">Trabajo, conversación y libertad</a></li>
+<li><a href="#voce-preso">Y si te capturan a ti</a></li>
+</ul></li>
+<li><a href="#radio">Radio</a>
+<ul>
+<li><a href="#radio-falar">Hablar con quien está lejos</a></li>
+<li><a href="#radio-socorro">Pedidos de socorro</a></li>
+<li><a href="#radio-base">Hablar con la base del clan</a></li>
+</ul></li>
+<li><a href="#clas">Clanes</a>
+<ul>
+<li><a href="#entrar">Entrar en un clan</a></li>
+<li><a href="#prestigio">Rangos y prestigio</a></li>
+<li><a href="#deposito">El depósito es de todos</a></li>
+<li><a href="#rancor">Rencor y venganza</a></li>
+<li><a href="#fundar">Fundar tu clan</a></li>
+<li><a href="#funcoes">Tareas y áreas</a></li>
+<li><a href="#lideranca">Votación y traición</a></li>
+<li><a href="#furto-casa">Robo en tu casa</a></li>
+</ul></li>
+<li><a href="#guerra">Territorio y guerra</a>
+<ul>
+<li><a href="#setores">Sectores en el mapa</a></li>
+<li><a href="#diplomacia">Paz, alianza y comida</a></li>
+<li><a href="#patrulhas">Patrullas, peaje y mensajeros</a></li>
+<li><a href="#defender">Defender la base</a></li>
+<li><a href="#atacar">Atacar a otro clan</a></li>
+</ul></li>
+<li><a href="#mundo">El mundo y la historia</a>
+<ul>
+<li><a href="#eventos">Lo que puede pasar en un día</a></li>
+<li><a href="#militares">Militares</a></li>
+<li><a href="#historia">Por dónde empieza la historia</a></li>
+<li><a href="#cura">La cura (con spoilers)</a></li>
+</ul></li>
+<li><a href="#multi">Multijugador</a>
+<ul>
+<li><a href="#grupo-jogadores">Jugar en grupo</a></li>
+<li><a href="#multi-regras">Qué cambia en un servidor</a></li>
+</ul></li>
+<li><a href="#opcoes">Opciones</a>
+<ul>
+<li><a href="#opcoes-jogo">Opciones solo tuyas</a></li>
+<li><a href="#opcoes-partida">Opciones de la partida</a></li>
+<li><a href="#ferramentas">Herramientas de prueba</a></li>
+<li><a href="#duvidas">Cuando algo no sale como esperabas</a></li>
+</ul></li>
+</ul>
+</nav>
+<main id="conteudo">
+<p id="resultado" class="resultado" role="status" aria-live="polite"></p>
+
+<section id="comecar" class="parte">
+<h2>Primeros pasos</h2>
+<p class="intro">El mod pone gente en el mapa: personas con nombre, profesión, miedos y planes, que andan, saquean, hablan, pelean y forman clanes. Todo lo de esta guía vale para un jugador y para multijugador, salvo cuando el texto dice lo contrario.</p>
+
+<article id="dez-minutos" class="mec" data-busca="">
+<h3>Tus primeros diez minutos</h3>
+<p>Un recorrido corto para conocer las tres cosas que más vas a usar: hablar, comerciar y andar en compañía.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Camina por una calle con casas. Cuando aparezca alguien, <strong>detente a unos pasos</strong> y guarda el arma.</li>
+<li>Haz clic derecho en la persona, abre su nombre en el menú y elige <span class="menu">Hablar</span>. Tienes que estar a 6 casillas o menos. La conversación se abre en la esquina inferior de la pantalla.</li>
+<li>Pregunta “¿Quién eres?”. Desde entonces su nombre aparece sobre su cabeza cuando estás cerca.</li>
+<li>Elige “Hagamos un trueque.” y cambia algo que te sobre en la mochila.</li>
+<li>Vuelve en los días siguientes. Cuando le caigas bien, pídele “Ven conmigo.”</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Hablar</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media/encontro.gif"><img src="media/encontro-parado.jpg" width="400" height="226" loading="lazy" alt="La persona te avisa cuando te acercas demasiado."><figcaption>La persona te avisa cuando te acercas demasiado.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Encuentras a un carpintero parado en el césped. Te dice “Hasta ahí. Ni un paso más.” Guardas el hacha, le preguntas quién es y le cambias un martillo por vendas. Al tercer encuentro ya anda contigo.</p>
+<p class="dica"><strong>Consejo.</strong> Al empezar la partida casi todos son errantes, solos o en grupos de 2 a 4. Los clanes surgen entre el día 7 y el día 60, con la configuración predeterminada.</p>
+</article>
+</section>
+
+<section id="teclas" class="parte">
+<h2>Teclas y comandos</h2>
+<p class="intro">El mod solo trae dos teclas asignadas: la de la rueda de órdenes y <kbd>F9</kbd>. Se cambian en <span class="menu">Opciones <span aria-hidden="true">›</span> Mods <span aria-hidden="true">›</span> PZ Full NPC</span>. Las de la rueda de gestos y del grito son del propio juego.</p>
+
+<article id="teclas-tabela" class="mec" data-busca="tecla teclado atajo comando control rueda ordenes Q M mapa grito raton mouse F9 silbato grupo clan favores">
+<h3>Tabla de teclas</h3>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Tecla</th><th scope="col">Qué hace</th><th scope="col">Ejemplo</th></tr></thead><tbody>
+<tr><td data-t="Tecla">A la izquierda del <kbd>1</kbd>, mantener</td><td data-t="Qué hace">Rueda de órdenes: mantén la tecla, apunta a la orden y suelta. Un toque rápido deja la rueda abierta para hacer clic. <a href="#roda">Ver la rueda</a>.</td><td data-t="Ejemplo">Entran zombis por la puerta: mantén la tecla, mueve el ratón hacia abajo y suelta. Todos retroceden.</td></tr>
+<tr><td data-t="Tecla"><kbd>F9</kbd></td><td data-t="Qué hace">Abre y cierra la ventana del mod: <a href="#janela-grupo">Grupo</a>, <a href="#clas">Clan</a> y <a href="#favores">Favores y pistas</a>. Los botones de arriba cambian de una a otra, y la tecla vuelve a la última que usaste.</td><td data-t="Ejemplo">Ver quién tiene heridas y dar una función a cada uno antes de salir de la casa.</td></tr>
+<tr><td data-t="Tecla"><kbd>Q</kbd></td><td data-t="Qué hace">Grito del juego: los acompañantes que estén a 30 casillas o menos dejan lo que hacen y vienen contigo. Quien esperaba la señal entiende el grito como la señal. Si te agachas, es un susurro de 6 casillas.</td><td data-t="Ejemplo">Alguien se perdió al otro lado de la casa.</td></tr>
+<tr><td data-t="Tecla"><kbd>Q</kbd> mantener</td><td data-t="Qué hace">Rueda de gestos del juego. Varios gestos valen como orden.</td><td data-t="Ejemplo">“Quieto” antes de abrir una puerta.</td></tr>
+<tr><td data-t="Tecla">Clic derecho</td><td data-t="Qué hace">En una persona: una opción con su nombre, con la conversación, el chequeo médico, las órdenes y los atributos. En cualquier lugar: una sola opción, “PZ Full NPC”, con órdenes para ese lugar, ventanas y avisos.</td><td data-t="Ejemplo">“Registrar el edificio” haciendo clic en una de sus paredes.</td></tr>
+<tr><td data-t="Tecla"><kbd>M</kbd></td><td data-t="Qué hace">Mapa del juego. El mod dibuja en él pistas, favores y sectores de los clanes.</td><td data-t="Ejemplo">Ver de quién es el barrio antes de cruzarlo.</td></tr>
+</tbody></table></div>
+<p>¿Quieres una tecla directa para “Seguirme”, “Quedarse aquí”, “Retroceder” o para cambiar la estrategia? Elígela en las opciones del mod: vienen sin tecla porque la rueda ya hace todo eso.</p>
+<p><strong>¿Ya jugabas antes de la 0.9.0?</strong> La ventana del grupo se abría con <kbd>K</kbd> y ahora se abre con <kbd>F9</kbd>. Las demás teclas antiguas te siguen sirviendo hasta que las cambies.</p>
+<p>Sin acompañantes, la rueda de órdenes solo avisa “No tienes grupo”. En el teclado español, la tecla a la izquierda del 1 es la de º y ª; en el latinoamericano, la de | y °. <kbd>Q</kbd> y <kbd>M</kbd> son las teclas predeterminadas del juego.</p>
+</article>
+
+<article id="gestos" class="mec" data-busca="gesto emote rueda señal silencio señas">
+<h3>Gestos que son órdenes</h3>
+<p>Mantén <kbd>Q</kbd>, apunta y suelta. El acompañante tiene que <strong>ver</strong> el gesto: hasta 22 casillas por delante de él, o hasta 8 en cualquier dirección si te está siguiendo. Un gesto no hace ruido. Los nombres de la tabla son los del español de España. En el juego en español de México, “Alto el fuego” es “Alto al fuego”; en el de Chile, “Muévete” es “Córrete”, “Alto el fuego” es “Dejar de Disparar”, “Para” es “Parar”, “Ok” es “Ya” y “Detrás mía” es “Atrás mío”.</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Gesto en la rueda</th><th scope="col">Orden</th></tr></thead><tbody>
+<tr><td data-t="Gesto">Sígueme, Detrás mía, Acércate, Ven</td><td data-t="Orden">Seguirme: dejan lo que hacen, vienen hasta ti y te siguen</td></tr>
+<tr><td data-t="Gesto">Para</td><td data-t="Orden">Quedarse aquí: cada uno vigila el lugar donde está</td></tr>
+<tr><td data-t="Gesto">Quieto</td><td data-t="Orden">Esperar la señal</td></tr>
+<tr><td data-t="Gesto">Muévete</td><td data-t="Orden">“¡Ahora!”, si esperaban la señal; si no, avanzan hasta 10 casillas por delante de ti</td></tr>
+<tr><td data-t="Gesto">Ok, Pulgar arriba, Sí</td><td data-t="Orden">Dar la señal, o terminar el alto el fuego (solo quien lidera el grupo)</td></tr>
+<tr><td data-t="Gesto">Alto el fuego</td><td data-t="Orden">Nadie dispara, en ninguno de los dos equipos, salvo en caso de peligro. Solo quien lidera el grupo</td></tr>
+<tr><td data-t="Gesto">Dispara</td><td data-t="Orden">Fuego a discreción (solo quien lidera el grupo) y atacar al zombi al que apuntas, hasta 20 casillas</td></tr>
+<tr><td data-t="Gesto">No, Pulgar abajo</td><td data-t="Orden">Cancelar la orden del momento y volver a seguirte</td></tr>
+<tr><td data-t="Gesto">Rendirse</td><td data-t="Orden">Te rindes. No hace falta tener grupo</td></tr>
+</tbody></table></div>
+<p class="dica"><strong>Consejo.</strong> “Quieto” seguido de “Muévete” hace que todos ataquen a la vez, sin una palabra.</p>
+</article>
+</section>
+
+<section id="pessoas" class="parte">
+<h2>Conocer a la gente</h2>
+<p class="intro">Cada persona decide por su cuenta si habla, si desconfía o si ataca. Lo que haces cerca de ella cuenta, y lo recuerda.</p>
+
+<article id="aproximar" class="mec" data-busca="actitud hostil neutral desconfiado arma acercarse encontrar">
+<h3>Acercarse sin asustar</h3>
+<p>Al verte, la persona elige entre hablar, desconfiar o atacar. Cuentan su carácter, el clan en el que vive y lo que ya siente por ti.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Detente en cuanto diga “Hasta ahí. Ni un paso más.”</li>
+<li>Quítate el arma de la mano. La gente desconfiada reacciona ante quien llega con un arma a menos de 7 casillas.</li>
+<li>No te pegues: aun sin armas, a menos de 3 casillas asustas a quien desconfía.</li>
+<li>Si te apunta, retrocede despacio o habla de lejos, hasta 6 casillas.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Hablar</span></p>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Una mujer armada te vigila desde la puerta del supermercado. Guardas la pistola en la mochila y le hablas a 5 casillas: te responde.</p>
+<p class="dica"><strong>Consejo.</strong> La gente que todavía no conoces aparece como “Desconocido”. El nombre sobre la cabeza solo se lee a 9 casillas o menos, y es verde en tus acompañantes.</p>
+</article>
+
+<article id="conversar" class="mec" data-busca="conversar charlar dialogo platicar presentarse nombre chat esquina respuestas arrastrar mando control gris">
+<h3>Hablar</h3>
+<p>La conversación es un chat en la esquina inferior izquierda de la pantalla: lo que dicen arriba, tus respuestas abajo. El título indica con quién hablas, qué piensa de ti y cuál es su clan. Las respuestas cambian según la relación, lo que llevas encima y lo que esa persona está viviendo.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Acércate a 6 casillas o menos y usa <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Hablar</span>.</li>
+<li>Haz clic en una respuesta. Empieza por “¿Quién eres?”. Lo que no cabe en la lista está en “Más...”.</li>
+<li>“¿Cómo estás?” mejora un poco la relación, una vez al día, y muestra el ánimo de la persona. Un amigo te cuenta hasta el motivo.</li>
+<li>Para terminar, haz clic en la x, pulsa Esc o simplemente aléjate. Mientras la conversación está abierta, la persona te espera.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Hablar</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/conversa.gif"><img src="media-en/conversa-parado.jpg" width="800" height="450" loading="lazy" alt="“¿Quién eres?” cambia “Desconocido” por el nombre."><figcaption>“¿Quién eres?” cambia “Desconocido” por el nombre.</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>Una respuesta en gris</strong> no vale ahora y dice por qué, como “Ven conmigo. (primero pregunta el nombre)”.</li>
+<li><strong>¿Un zombi en medio de la conversación?</strong> Apunta o ataca: el chat se vuelve casi transparente y el clic va al juego.</li>
+<li><strong>Amenaza en rojo.</strong> “Dame tus cosas.” pide confirmación, para que nadie se vuelva tu enemigo por un clic equivocado.</li>
+<li><strong>Otra esquina.</strong> Arrastra el chat por el título. Siempre se abre donde lo dejaste.</li>
+<li><strong>Con mando</strong>, las respuestas salen en un menú. B cierra el menú para que puedas moverte y pelear, A lo abre de nuevo, y otra vez B termina la conversación.</li>
+</ul>
+<p><strong>Ejemplo.</strong> “¿Quién eres?” “Johnathan Melton. Antes, lo mío era: carpintería. Aunque ahora ya da igual.” Desde ese momento el título del chat muestra su nombre.</p>
+<p class="dica"><strong>Consejo.</strong> El juego no se detiene mientras hablas. Mira si la calle está despejada antes de ponerte a charlar.</p>
+</article>
+
+<article id="avisos" class="mec" data-busca="aviso notificacion mensaje silbato pitido sonido alarma historial rojo amarillo perdi texto chat">
+<h3>Avisos</h3>
+<p>Un mensaje que pasó demasiado rápido no se pierde. La pestaña “Avisos” del chat guarda los últimos 50, con la hora.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Fuera de una conversación, usa <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Avisos</span>. El número entre paréntesis dice cuántos no has visto todavía.</li>
+<li>En medio de una conversación, haz clic en “Avisos” en la parte de arriba del chat. Haz clic en el nombre de la persona para volver.</li>
+<li>Gira la rueda del ratón para ver los más antiguos.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Avisos</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/avisos.jpg" width="432" height="244" loading="lazy" alt="La pestaña Avisos: lo urgente en rojo, lo importante en amarillo."><figcaption>La pestaña Avisos: lo urgente en rojo, lo importante en amarillo.</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>En rojo, con un silbato</strong>: urgente. Atacan la base, van a tu casa a ajustar cuentas, alguien de los tuyos pide socorro o te están atracando. Solo tú oyes el silbato.</li>
+<li><strong>En amarillo</strong>: importante, pero hay tiempo para pensar.</li>
+<li><strong>Solo en la pestaña</strong>: el resto, que no necesita tapar la pantalla.</li>
+</ul>
+<p><strong>Ejemplo.</strong> En medio de una pelea suena un silbato y pasa un texto rojo. Terminas la pelea, abres los Avisos y lees con calma quién pidió ayuda.</p>
+<p class="dica"><strong>Consejo.</strong> Los avisos son de tu personaje y se borran cuando sales del juego. El silbato se apaga en las opciones del mod, en “Sonido en avisos urgentes”.</p>
+</article>
+
+<article id="relacao" class="mec" data-busca="amistad confianza gustar caer bien odio regalo venda dar comida hambre">
+<h3>Ganar y perder la confianza</h3>
+<p>La relación va de 0 a 10 y aparece con palabras en la conversación: Te odia, Desconfía de ti, Neutral, Le caes bien y Confía en ti. Casi todo en el mod depende de ella.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Da comida a quien tiene hambre, con el <a href="#trocar">trueque</a>: elige “Hagamos un trueque.”, pon la comida de tu lado, no pidas nada y haz clic en “Proponer”.</li>
+<li>Cura heridas: con una venda en la bolsa, “Curar la herida: …”.</li>
+<li>Cumple lo que prometiste y pelea al lado de la persona.</li>
+<li>Evita amenazar, golpear, robar y dejar favores a medias. Si la persona es de un clan, <a href="#rancor">todo el clan lo recuerda</a>.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Respuestas de la conversación</p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/conversa-nova.jpg" width="432" height="244" loading="lazy" alt="El chat: arriba, lo que la persona piensa de ti; abajo, las respuestas."><figcaption>El chat: arriba, lo que la persona piensa de ti; abajo, las respuestas.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Le vendas el brazo a un desconocido y la relación sube un punto entero. Una amenaza con “Dame tus cosas.” quita dos.</p>
+<p>Quien tiene hambre, o casi no tiene comida, acepta un regalo hasta de alguien en quien no confía. La respuesta es “Gracias. De verdad necesitaba comer.”, y la relación sube más que con un regalo cualquiera.</p>
+<p>Nada se entrega a escondidas: toda respuesta que gasta algo tuyo lleva el nombre del objeto. Si tu bolsa cambia antes del clic, la entrega no se hace y la lista se actualiza.</p>
+<p class="dica"><strong>Consejo.</strong> Quien lo vio también cuenta. Amenazar a alguien delante de sus amigos te perjudica con todos ellos.</p>
+</article>
+
+<article id="ficha" class="mec" data-busca="atributos habilidades rasgos mentira profesion pasado familia origen gusto perdida entrenamiento">
+<h3>La ficha de la persona</h3>
+<p>La ficha reúne lo que sabes: profesión, rasgos, habilidades y forma de ser. Se completa poco a poco, en cinco niveles: Desconocidos, Presentados, Conocidos, Amigos y Confianza.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Usa <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Ver atributos</span>.</li>
+<li>Vuelve a hablar, comerciar, caminar o pelear juntos en días distintos: cada día de contacto cuenta.</li>
+<li>Fíjate en las marcas: “(según él)” es solo lo que la persona dijo; “(alguien te lo contó)” vino de otra boca.</li>
+<li>Pregunta por el pasado, una cosa cada vez: “¿De dónde eres?”, “¿Tenías familia?” y “¿Qué perdiste en todo esto?”.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Ver atributos</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/ficha.jpg" width="518" height="526" loading="lazy" alt="La ficha de un conocido: lo que contó, lo que viste y lo que todavía no sabes."><figcaption>La ficha de un conocido: lo que contó, lo que viste y lo que todavía no sabes.</figcaption></figure>
+</div>
+</div>
+<p><strong>El entrenamiento.</strong> En cuanto la persona se presenta, la línea “Entrenamiento” dice si es civil, policía o guardia de seguridad, veterano del ejército o soldado en activo. Da una buena idea de <a href="#pontaria">cómo dispara</a>.</p>
+<p><strong>El pasado.</strong> Cada persona tiene una historia, que no cambia de una conversación a otra y aparece en la ficha a medida que confía en ti: primero de dónde es, después la familia y un gusto, y solo a un amigo le cuenta lo que perdió y lo que todavía quiere de la vida.</p>
+<p><strong>Ejemplo.</strong> Dudley dice que dispara bien. En la ficha aparece “(según él)”. Después de verlo acertar unos cuantos tiros, la duda desaparece de esa habilidad.</p>
+<p class="dica"><strong>Consejo.</strong> La gente puede mentir sobre lo que sabe hacer, pero nunca sobre su pasado. Ver a alguien trabajar o pelear a 15 casillas o menos es la prueba más segura.</p>
+</article>
+
+<article id="trocar" class="mec" data-busca="intercambio trueque cambiar comprar vender comercio proponer precio dar comida regalo deposito existencias suministros sobra gris mochila rango">
+<h3>Comerciar</h3>
+<p>No hay precio fijo: cada persona valora lo que le falta. A la izquierda está lo que ofreces y cuánto vale para ella; a la derecha, lo que tiene y cuánto pide. Aquí también es donde se da comida.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>En la conversación, elige “Hagamos un trueque.” La persona debe tener algo que vender y no desconfiar demasiado de ti. Quien tiene hambre abre el trueque de todos modos, solo para recibir.</li>
+<li>Haz clic en tus objetos y en los suyos para ponerlos en la propuesta. El clic derecho los quita, y con Shift va el montón entero. En un montón, el valor que ves es el de una unidad.</li>
+<li>Mientras no alcance, el botón dice cuánto falta, como “Faltan 3.8”. Cuando cambie a “Proponer”, haz clic.</li>
+<li>Para regalar algo, pon solo tu lado y haz clic en “Proponer”.</li>
+<li>“Limpiar” empieza la propuesta de nuevo. El chat desaparece durante el trueque y vuelve cuando termina.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> Hagamos un trueque. <span aria-hidden="true">›</span> Proponer</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/troca.gif"><img src="media-en/troca-parado.jpg" width="640" height="408" loading="lazy" alt="Primero rechaza una propuesta floja; después, “Trato hecho.”"><figcaption>Primero rechaza una propuesta floja; después, “Trato hecho.”</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>Todo lo que llevas aparece</strong>, también lo que está en la mochila y en las demás bolsas. Queda fuera lo que llevas puesto, en la mano, marcado como favorito o ya empezado a comer.</li>
+<li><strong>Quien es de un clan piensa en el depósito de la base.</strong> Lo que falta allí vale más, lo que sobra vale menos, y cada unidad de más vale menos que la anterior. Si hay mucho de algo, la línea sale en gris: “les sobra”. Un errante piensa solo en su propia mochila.</li>
+<li><strong>Lo que es del clan no sirve para pagarle al clan.</strong> La línea lleva “(se lo llevaron de aquí)”, “(es del clan)” o “(robado a un aliado)”. Intentar vender lo que te <a href="#deposito">llevaste de la base</a> delata el robo.</li>
+<li><strong>Una línea en gris</strong> no se puede negociar. Haz clic en ella para leer el motivo.</li>
+</ul>
+<h4>Comprar del depósito de un clan</h4>
+<p>En la base, la gente del clan también vende en su nombre. La ventana separa “Lo que lleva encima” de “De las existencias de …”, y lo que pagas por esa parte va al depósito. El rango de quien negocia decide qué se vende:</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Rango</th><th scope="col">Qué vende del depósito</th></tr></thead><tbody>
+<tr><td data-t="Rango">Recluta</td><td data-t="Qué vende del depósito">Nada. Solo lo que lleva encima.</td></tr>
+<tr><td data-t="Rango">Miembro</td><td data-t="Qué vende del depósito">Un poco de lo que sobra en el día: comida y materiales.</td></tr>
+<tr><td data-t="Rango">Oficial</td><td data-t="Qué vende del depósito">Una parte mayor, también vendas y munición.</td></tr>
+<tr><td data-t="Rango">Líder</td><td data-t="Qué vende del depósito">Todo lo que sobra, también armas.</td></tr>
+</tbody></table></div>
+<p>Lo que sobra es una sola cantidad al día, para todo el clan: comerciar con uno tras otro no da más. Si aparece “mañana”, vuelve al día siguiente. En tu propio clan esto no existe: allí cada uno saca su parte del depósito.</p>
+<p>Para saber qué llevar, pregunta “¿Cómo andan de suministros?”. Quien no desconfía de ti te dice qué falta; si le caes bien, te dice también qué sobra.</p>
+<p><strong>Ejemplo.</strong> Un martillo vale 18,7 para él, y las dos vendas cuestan 9,9. Propones el martillo por una venda y oyes “Trato hecho.”</p>
+<p class="dica"><strong>Consejo.</strong> Si le caes bien a alguien, te cobra menos; la gente codiciosa cobra más. Nadie vende el arma que está usando.</p>
+</article>
+
+<article id="novidades" class="mec" data-busca="rumor chisme pista mapa marca mentira emboscada noticias">
+<h3>Novedades, pistas y mentiras</h3>
+<p>La gente cuenta lo que vio: comida en un edificio, un auto entero, una horda, la base de un clan. La pista puede convertirse en una marca en tu mapa. Algunas son mentira, y hay mentiras que llevan a una emboscada.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Pregunta “¿Alguna novedad?”</li>
+<li>Si la quieres guardar, responde “Márcalo en mi mapa.”</li>
+<li>Mira la lista con <kbd>F9</kbd>, en “Favores y pistas”. Haz clic en una línea para verla en el mapa; la x olvida la pista.</li>
+<li>Si la pista era falsa, vuelve y dile “Me mentiste.”</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> ¿Alguna novedad? <span aria-hidden="true">›</span> Márcalo en mi mapa.</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/novidades.gif"><img src="media-en/novidades-parado.jpg" width="640" height="404" loading="lazy" alt="Lo que te cuentan pasa a ser una marca en el mapa, y la pista entra en la lista."><figcaption>Lo que te cuentan pasa a ser una marca en el mapa, y la pista entra en la lista.</figcaption></figure>
+</div>
+</div>
+<p><strong>Noticias de la persona.</strong> Quien vive lejos de ti también tiene su vida: cambia de ciudad, pasa hambre, sufre heridas. Al reencontrarte te cuenta, una vez, lo que pasó.</p>
+<p><strong>Ejemplo.</strong> Alguien habla de una casa llena de latas. La marca aparece en el mapa. Cuatro días después lleva una interrogación: puede que alguien haya pasado por allí antes que tú.</p>
+<p class="dica"><strong>Consejo.</strong> Una pista de más de 3 días lleva un “?” y desaparece después de 14. Pregunta a quien confía en ti antes de ir lejos.</p>
+</article>
+
+<article id="favores" class="mec" data-busca="mision pedido encargo escolta recado mensaje entregar iniciativa saludo sangre harapos se fijan comentario casa">
+<h3>Cuando vienen a buscarte</h3>
+<p>Quien te conoce te saluda, te avisa del peligro, te ofrece trueques y te pide favores: comida, medicinas, munición, un arma, llevar un recado, encontrar a alguien o escoltarlo hasta un lugar.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Cuando alguien te llame, haz clic para responder: “Puedo ayudar.”, “Toma lo que tengo aquí.”, “Ahora no.” o “No.”</li>
+<li>Sigue el plazo con <kbd>F9</kbd>, en “Favores y pistas”. Son 3 días, y hasta 3 favores a la vez. La x abandona el favor, y el juego pregunta antes.</li>
+<li>Entrega en la conversación: la respuesta “Entregar: …” dice qué sale de tu bolsa. No sirve entregar lo que era de su clan.</li>
+<li>En una escolta, camina cerca: si te alejas más de 45 casillas durante 3 minutos, la persona desiste.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en “Favores y pistas”</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/favores.gif"><img src="media-en/favores-parado.jpg" width="800" height="420" loading="lazy" alt="La persona te llama, pide comida y recibe la entrega."><figcaption>La persona te llama, pide comida y recibe la entrega.</figcaption></figure>
+</div>
+</div>
+<p><strong>Se fijan en ti.</strong> Quien te conoce comenta, en una sola frase y sin abrir ninguna ventana, lo que ve: sangre en la ropa, ropa hecha jirones, un montón de zombis que acabas de derribar, comida que le diste a otra persona, lo que construiste en casa o una noche fuera. La misma persona tarda al menos una semana en repetir un tema.</p>
+<p><strong>Ejemplo.</strong> Una madre te pide antibióticos. Aceptas, los encuentras en la farmacia y vuelves en dos días. La relación sube, y ella te recomienda a su clan.</p>
+<p class="dica"><strong>Consejo.</strong> Abandonar un favor quita un punto de relación, y el clan se entera. “No me lo vuelvas a pedir.” pone fin a los pedidos de esa persona hasta que le preguntes “¿Necesitas algo?”</p>
+</article>
+
+<article id="assalto" class="mec" data-busca="robo asalto ladron atracador ceder">
+<h3>Atraco en la calle</h3>
+<p>La gente codiciosa, pero no cruel, prefiere tus cosas a tu sangre: te manda parar y pide parte de lo que llevas.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Tienes 30 segundos para decidir. Hablar con la persona te da tiempo.</li>
+<li>“Llévatelo.” entrega lo acordado y asegura una tregua.</li>
+<li>“Llévate menos. Necesito esto para sobrevivir.” intenta bajarlo a la mitad, una sola vez.</li>
+<li>“No.” es arriesgarse: quien se cree más débil desiste, los demás pelean.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Conversación, gesto Rendirse, huir o defenderte</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/assalto.gif"><img src="media-en/assalto-parado.jpg" width="640" height="422" loading="lazy" alt="El atracador exige antes de atacar; quien cede pierde solo una parte."><figcaption>El atracador exige antes de atacar; quien cede pierde solo una parte.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Un hombre armado te pide tus cosas. Tienes una escopeta en la mano y le pides que se lleve menos: acepta la mitad.</p>
+<p class="dica"><strong>Consejo.</strong> Lo que llevas en la mano, puesto o marcado como favorito nunca te lo quitan. Marca lo que no puedes perder.</p>
+</article>
+
+<article id="dia-a-dia" class="mec" data-busca="rutina dormir comer leer fumar oir escuchar">
+<h3>La vida que sigue sin ti</h3>
+<p>Nadie se queda quieto esperándote. La gente se sienta a comer, lee, fuma, toca la armónica, juega, duerme, saquea casas de verdad y habla entre sí.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Llega con calma y quédate a una distancia desde la que puedas oír.</li>
+<li>Lee los globos: las conversaciones ajenas también traen noticias de los clanes y de los militares.</li>
+<li>Si quieres hablar con alguien que duerme, usa <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre</span> y elige despertarla.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Ninguna: basta con observar</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media/conversa-alheia.gif"><img src="media/conversa-alheia-parado.jpg" width="480" height="270" loading="lazy" alt="Dos personas hablan, y tú las oyes de lejos."><figcaption>Dos personas hablan, y tú las oyes de lejos.</figcaption></figure>
+</div>
+</div>
+<p>También usan la casa: comen a la mesa, beben del fregadero, ven la tele y duermen en la cama. <a href="#descanso">Mira cómo descansan</a>.</p>
+<p>Alrededor de la fogata cada uno cuenta solo lo suyo: de dónde vino, qué le gusta, a quién perdió. Solo oyes lo que esa persona ya te contaría a ti.</p>
+<p><strong>Ejemplo.</strong> Dos extraños hablan junto a la valla. “Alguien debería pedirles ayuda a los soldados.” “Alguien lo hizo. Enterraron lo que quedó.” Acabas de enterarte de que en el campamento disparan.</p>
+<p class="dica"><strong>Consejo.</strong> Una casa que un NPC ya registró se queda de verdad sin los objetos que se llevó.</p>
+</article>
+
+<article id="descanso" class="mec" data-busca="dormir cama sofa silla sillon saco de dormir descansar sentarse mueble tv television radio fregadero lavabo nevera refrigerador estanteria gimnasio guardia noche levantarse">
+<h3>Cama, sofá y silla</h3>
+<p>La gente busca un mueble antes que el suelo, para dormir y para descansar. Cada asiento y cada lado de la cama es para una sola persona.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>¿Quieres gente descansada? Pon camas en la base. Una cama descansa más que un sofá, un sofá más que una silla, y el suelo es lo peor. Quien duerme bien despierta de mejor humor.</li>
+<li>¿El lugar que quieres está ocupado? Haz que tu personaje se siente o se acueste en él, como siempre. La persona se levanta y deja el lugar libre durante un minuto. Si todavía cabes en el sofá o en el banco, nadie se levanta.</li>
+<li>Si viajas en compañía, pasa la noche en una casa con camas. Cuando duermes, o te quedas de noche dentro de una casa, tus acompañantes buscan dónde dormir en el mismo edificio. Con dos o más, uno queda de guardia, y se turnan: cada 4 horas mientras duermes, cada 2 si sigues despierto.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Los del juego, para sentarse, descansar o dormir en un mueble</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/descanso.gif"><img src="media-en/descanso-parado.jpg" width="640" height="408" loading="lazy" alt="Dos comparten el sofá y la otra persona come en la mesa."><figcaption>Dos comparten el sofá y la otra persona come en la mesa.</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>Dónde duermen</strong>, en este orden: su propia cama, otra libre, sofá, sillón o silla, saco de dormir abierto. A falta de todo, contra la pared o en el suelo. En una cama doble solo duermen dos que se lleven bien.</li>
+<li><strong>Qué más usan en casa:</strong> mesa, nevera, fregadero, estantería, tele, radio y aparatos de gimnasia. Es de verdad: el agua sale del fregadero, y la comida, del depósito.</li>
+<li><strong>Tele y radio</strong> solo con electricidad, de día y sin zombis cerca. Quien anda contigo no enciende el aparato, solo mira lo que ya está encendido.</li>
+<li><strong>Bancos y sillas al aire libre</strong>, solo de día y con buen tiempo.</li>
+</ul>
+<p><strong>Ejemplo.</strong> Son tres y llegan a una casa al anochecer. Tú te acuestas en la cama doble, una persona se queda con el sofá y la otra vigila la sala, de pie. De madrugada se turnan.</p>
+<p class="dica"><strong>Consejo.</strong> Un saco de dormir abierto cerca de la fogata también sirve de cama en el campamento.</p>
+</article>
+
+<article id="humor" class="mec" data-busca="psicologia animo estres tristeza rabia ira panico crisis dia libre icono">
+<h3>Ánimo y crisis</h3>
+<p>La gente sufre estrés, tristeza, aburrimiento, pánico y rabia. Quien pasa del límite da señales durante 12 horas o más y después entra en crisis: se aísla, bebe, pelea, se arriesga, roba al grupo o se va.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Fíjate en el icono junto al nombre de quien es de tu grupo o de tu clan, o de alguien a quien conoces bien.</li>
+<li>Pregunta “¿Cómo estás?”. Cualquiera nota que la persona está mal; quien la conoce bien oye lo que siente y el motivo. Cuando da señales, aparece también “¿Qué te pasa?”.</li>
+<li>Ofrécele algo que alivie: la respuesta “Dar para animar: …” ya elige el objeto. Un cigarrillo sirve a quien fuma; bebida, comida y lectura ayudan a otros.</li>
+<li>Dale descanso con “Tómate el día libre.” Para una pelea, “Basta. Así no se arregla nada.”</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> ¿Cómo estás?</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/humor.gif"><img src="media-en/humor-parado.jpg" width="800" height="450" loading="lazy" alt="Hablar o dar algo que le guste calma a la persona."><figcaption>Hablar o dar algo que le guste calma a la persona.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Tu tirador aparece como “A punto de irse”. Te cuenta que perdió a un amigo. Una conversación y un día libre reducen la crisis a la mitad, y se queda.</p>
+<p class="dica"><strong>Consejo.</strong> Dos ayudas <strong>distintas</strong> valen más que repetir la misma. Enterrar a un amigo también alivia a quien lo recuerda.</p>
+</article>
+</section>
+
+<section id="companheiros" class="parte">
+<h2>Andar en compañía</h2>
+<p class="intro">Por defecto, te siguen hasta tres personas. Pelean, cargan cosas, curan heridas y rechazan órdenes absurdas.</p>
+
+<article id="recrutar" class="mec" data-busca="acompañante seguir reclutar compañero equipo invitar">
+<h3>Llamar a alguien</h3>
+<p>Los errantes sin clan pueden volverse acompañantes. Cuenta sobre todo la relación; después, lo aventurera que es la persona y cuánta ayuda necesita.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Preséntate antes: “¿Quién eres?”</li>
+<li>Mejora la relación con trueques, comida o vendas.</li>
+<li>Pídele “Ven conmigo.”</li>
+<li>Si dice que no, vuelve otro día. Pedirlo no estropea la amistad. Si la respuesta está en gris, dice lo que falta: el nombre de la persona o lugar en el grupo.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> Ven conmigo.</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media/grupo.jpg" width="1200" height="676" loading="lazy" alt="Tres acompañantes alrededor de la jugadora. Sus nombres son verdes."><figcaption>Tres acompañantes alrededor de la jugadora. Sus nombres son verdes.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Un desconocido hambriento dice que no. Le das comida, vuelves al día siguiente y acepta.</p>
+<p class="dica"><strong>Consejo.</strong> Con la gente de clan es distinto: de Miembro en adelante, puedes decirle “Ven conmigo afuera.” a un compañero que confía en ti. Un Miembro lleva a 1, un Oficial lleva a 2.</p>
+</article>
+
+<article id="parada" class="mec" data-busca="parado quieto descansar sentarse tiempo libre guardia vigilar ocioso">
+<h3>Cuando te detienes</h3>
+<p>Quédate quieto en un lugar seguro y el grupo se relaja: se sientan cerca, leen, comen de lo que llevan si tienen hambre, cuidan el arma y hablan entre sí.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Detente en un lugar sin zombis cerca y espera unos 20 segundos. Si acaba de haber una pelea, esperan 1 minuto de calma.</li>
+<li>Fíjate en quien vigila: con dos personas o más, siempre hay una de pie, y se turnan. Quien está a solas contigo se queda de pie y solo se sienta después de unos minutos sin peligro.</li>
+<li>¿Quieres que se sienten ya? Siéntate tú, en el suelo o en un mueble. Menos quien vigila, todos se sientan alrededor, primero en el sofá y en las sillas.</li>
+<li>Para seguir el viaje, solo camina. Todos se levantan y vienen.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Ninguna: basta con detenerse</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/parada.gif"><img src="media-en/parada-parado.jpg" width="640" height="450" loading="lazy" alt="Te detienes: dos se sientan y uno vigila. Caminas, y se levantan."><figcaption>Te detienes: dos se sientan y uno vigila. Caminas, y se levantan.</figcaption></figure>
+</div>
+</div>
+<p>De noche, dentro de una casa, buscan <a href="#descanso">una cama o un sofá</a>, y quien vigila sigue de pie.</p>
+<p><strong>Ejemplo.</strong> Abres un libro en el porche. Uno se sienta y lee, otro limpia la escopeta, el tercero mira la calle. Un zombi dobla la esquina y los tres ya están de pie.</p>
+<p class="dica"><strong>Consejo.</strong> No ocurre con lluvia ni con frío al aire libre, con la estrategia Sigilo o con una formación distinta de Natural. Quien recibió “Quedarse aquí” sigue de guardia.</p>
+</article>
+
+<article id="roda" class="mec" data-busca="rueda menu circular radial orden mandar tecla izquierda del 1 mando control gamepad joystick raton mouse emboscada todos equipo voz">
+<h3>La rueda de órdenes</h3>
+<p>Es la forma más rápida de mandar al grupo, hecha para los momentos de apuro. El juego no se detiene, y puedes seguir caminando.</p>
+<ol>
+<li>Mantén la tecla <strong>a la izquierda del <kbd>1</kbd></strong>. La rueda aparece alrededor del ratón.</li>
+<li>Mueve el ratón en la dirección de la orden. Solo cuenta la dirección, a cualquier distancia.</li>
+<li>Suelta. La orden sale al instante. Para no mandar nada, vuelve al centro y suelta.</li>
+</ol>
+<p>Un <strong>toque rápido</strong> deja la rueda abierta, para elegir con un clic. Cada orden está siempre en el mismo lugar, y lo que no vale ahora deja su lugar vacío. En poco tiempo la mano aprende: atacar es hacia arriba, retroceder es hacia abajo. Mientras apuntas, el centro de la rueda explica qué hace la orden.</p>
+<h4>Pruébala aquí</h4>
+<div class="roda" id="roda-viva">
+<div class="roda-desenho" hidden></div>
+<div class="roda-texto" role="status" aria-live="polite"></div>
+</div>
+<details class="mais" id="roda-lista"><summary>Ver todas las órdenes de la rueda en una lista</summary>
+<p>Los números siguen el sentido del reloj, empezando por arriba.</p>
+<h4>La primera rueda</h4>
+<ol class="fatias" data-nivel="main" data-nome="La primera rueda">
+<li data-lugar="1"><strong>Atacar</strong> <span class="faz">Da la señal a quien la esperaba y deja que todos ataquen a los zombis de alrededor durante 20 segundos. Si la rueda se abrió con un zombi bajo el ratón, lo atacan primero.</span> <span class="aperto">Un zombi cruza la puerta. Apúntale, abre la rueda, mueve el ratón hacia arriba y suelta.</span></li>
+<li data-lugar="2" data-grupo="1"><strong>Alto el fuego</strong> <span class="faz">Solo disparan si alguien está a punto de morir. Siguen peleando con armas cuerpo a cuerpo. Después, en el mismo lugar, aparece “Disparar según estrategia”. Vale para los dos equipos, o solo para el segundo si es el que elegiste. Solo para quien lidera el grupo, y desaparece cuando elegiste a una sola persona.</span> <span class="aperto">Hay una horda en la calle de atrás. Manda el alto el fuego antes de limpiar la tienda con el bate.</span></li>
+<li data-lugar="3"><strong>Quedarse aquí</strong> <span class="faz">Cada uno vigila el lugar donde está y lo defiende. Quien tiene heridas graves se niega.</span> <span class="aperto">Vas a mirar el sótano a solas. Ellos defienden la sala.</span></li>
+<li data-lugar="4"><strong>Esperar la señal</strong> <span class="faz">Se detienen donde están y solo reaccionan ante quien los toque. Cuando alguien espera, el mismo lugar pasa a ser “¡Ahora!”. Tu primer ataque, un grito y el gesto Ok también son la señal.</span> <span class="aperto">Tres zombis vienen por el pasillo. Todos esperan, golpeas al primero y los demás caen a la vez.</span></li>
+<li data-lugar="5"><strong>Retroceder</strong> <span class="faz">Se alejan del peligro unos 6 segundos y retoman lo que hacían. Nadie se niega por tener heridas.</span> <span class="aperto">La puerta cedió y entran más zombis de los que pueden aguantar. Mueve el ratón hacia abajo y suelta.</span></li>
+<li data-lugar="6" data-ir="more"><strong>Más...</strong> <span class="faz">Abre la segunda rueda: atraer zombis, atender a los heridos, cubrirte, resistir, tareas y estrategia.</span> <span class="aperto">Suelta en “Más...” y la rueda siguiente ya aparece alrededor del ratón.</span></li>
+<li data-lugar="7"><strong>Seguirme</strong> <span class="faz">Dejan lo que hacen, vienen deprisa y empiezan a andar contigo. Suben al auto cuando tú subes.</span> <span class="aperto">El auto está en marcha y dos todavía vigilan la casa. Mueve el ratón hacia la izquierda y suelta.</span></li>
+<li data-lugar="8"><strong>Ir allí</strong> <span class="faz">Van al punto del suelo que estaba bajo el ratón cuando abriste la rueda y se quedan allí de guardia. Si no señalaste ningún lugar, el hueco queda vacío.</span> <span class="aperto">Manda al grupo a cruzar la calle y quédate mirando desde la ventana.</span></li>
+</ol>
+<h4>Más</h4>
+<ol class="fatias" data-nivel="more" data-nome="Más">
+<li data-lugar="2"><strong>Atraer zombis</strong> <span class="faz">Una persona con mucho valor se lleva a los zombis lejos y vuelve. Las demás se niegan.</span> <span class="aperto">La salida está tomada. Elige a la persona más valiente y dale la orden solo a ella.</span></li>
+<li data-lugar="3"><strong>Atender a los heridos</strong> <span class="faz">Te siguen y curan primero a quien lo necesita, con las vendas que tienen. Quien le teme a la sangre se niega.</span> <span class="aperto">La pelea terminó y dos sangran. Da la orden antes de ponerte en marcha.</span></li>
+<li data-lugar="4" data-ir="work"><strong>Tareas...</strong> <span class="faz">Abre la rueda de las tareas para momentos de calma: registrar, cerrar el refugio, acampar y ocuparse de la carga.</span> <span class="aperto">Después de limpiar la casa.</span></li>
+<li data-lugar="5"><strong>Cubrirme</strong> <span class="faz">Defienden el lugar mientras te vas. Termina cuando te alejas 20 casillas, o en 1 minuto. La gente muy miedosa se niega.</span> <span class="aperto">Llevas al herido hasta el auto y ellos se quedan en la puerta.</span></li>
+<li data-lugar="6" data-ir="main"><strong>Volver</strong> <span class="faz">Vuelve a la primera rueda.</span> <span class="aperto">¿Entraste en la rueda equivocada? Todavía no mandaste nada.</span></li>
+<li data-lugar="7" data-grupo="1" data-ir="strategy"><strong>Estrategia...</strong> <span class="faz">Abre las cinco estrategias. Solo le aparece al líder del grupo, y no cuando elegiste a una sola persona.</span> <span class="aperto">Al entrar en un barrio lleno, pasa a Sigilo.</span></li>
+<li data-lugar="8"><strong>Resistir hasta el final</strong> <span class="faz">No abandonan el lugar. Solo acepta quien confía mucho en ti o tiene cerca a alguien a quien ama.</span> <span class="aperto">Alguien está atrapado en el piso de arriba y la escalera no puede caer.</span></li>
+</ol>
+<h4>Tareas</h4>
+<ol class="fatias" data-nivel="work" data-nome="Tareas">
+<li data-lugar="1"><strong>Registrar el edificio</strong> <span class="faz">Buscan lo que sea útil en el edificio que está bajo el ratón. Si no señalas ninguno, vale el edificio donde estás.</span> <span class="aperto">La farmacia está libre de zombis. Ellos buscan, tú vigilas la puerta.</span></li>
+<li data-lugar="2"><strong>Registrar a los muertos</strong> <span class="faz">Registran los cadáveres de alrededor. Quien le teme a la sangre se niega.</span> <span class="aperto">Después de una horda, siempre había alguien con balas en el bolsillo.</span></li>
+<li data-lugar="3"><strong>Cerrar el refugio</strong> <span class="faz">Cierran las puertas y las cortinas del edificio.</span> <span class="aperto">Pronto anochece y hoy duermen aquí.</span></li>
+<li data-lugar="4"><strong>Montar campamento</strong> <span class="faz">Preparan un lugar para pasar la noche al aire libre, con fogata.</span> <span class="aperto">La noche los alcanzó en la carretera.</span></li>
+<li data-lugar="5"><strong>Llevar el botín a la base</strong> <span class="faz">Llevan a la base lo que cargan y después vuelven a lo que hacían. Tiene que haber una base.</span> <span class="aperto">Las mochilas se llenaron y todavía queda media tienda.</span></li>
+<li data-lugar="6" data-ir="more"><strong>Volver</strong> <span class="faz">Vuelve a la rueda “Más”.</span> <span class="aperto">Todavía no mandaste nada.</span></li>
+<li data-lugar="7"><strong>Usar el mejor equipo</strong> <span class="faz">Se ponen y empuñan lo mejor de lo que llevan.</span> <span class="aperto">Acabas de darle un hacha y un chaleco a alguien.</span></li>
+<li data-lugar="8"><strong>Ir a la base</strong> <span class="faz">Se van a casa por su cuenta.</span> <span class="aperto">Alguien está demasiado débil para seguir el día.</span></li>
+</ol>
+<h4>Estrategia</h4>
+<ol class="fatias" data-nivel="strategy" data-nome="Estrategia">
+<li data-lugar="1"><strong>Ataque total</strong> <span class="faz">Atacan a todo enemigo a la vista, incluso lejos de ti. Es la opción más arriesgada.</span> <span class="aperto">Un enemigo herido huye y no puede avisar a los demás.</span></li>
+<li data-lugar="2"><strong>Limpiar la zona</strong> <span class="faz">Van tras los zombis de alrededor y vuelven.</span> <span class="aperto">Falta despejar la calle de la base.</span></li>
+<li data-lugar="3"><strong>Defensiva</strong> <span class="faz">Se quedan cerca de ti y pelean contra lo que se acerque. Es la que viene marcada.</span> <span class="aperto">El día a día.</span></li>
+<li data-lugar="4"><strong>Evitar peleas</strong> <span class="faz">Se alejan del peligro y solo pelean cuando no queda otra salida.</span> <span class="aperto">Medio grupo sangra y falta munición.</span></li>
+<li data-lugar="5"><strong>Sigilo</strong> <span class="faz">Se agachan y van juntos. Solo pelean si los ven.</span> <span class="aperto">Cruzar de noche la calle de un clan enemigo.</span></li>
+<li data-lugar="6" data-ir="more"><strong>Volver</strong> <span class="faz">Vuelve a la rueda “Más”.</span> <span class="aperto">Todavía no cambió nada.</span></li>
+</ol>
+</details>
+<h4>A quién le mandas</h4>
+<p>El centro de la rueda dice quién va a recibir la orden: “Todos” o un nombre. Siempre se abre en “Todos”, para que una orden dada con prisa no se quede en una sola persona. Gira la <strong>rueda del ratón</strong> hacia abajo para cambiar: primero quien estaba bajo el ratón o el acompañante con quien hablas, después cada persona, de la más cercana a la más lejana, y el segundo equipo. Un <strong>clic en el centro</strong> alterna entre todos y la primera persona.</p>
+<p>Tu voz llega a 12 casillas, y a 6 si te agachas. Cuando alguien está demasiado lejos, el centro muestra cuántos te oyen, como “2 de 3 pueden oír”, y el aviso que sale después de la orden dice quién quedó fuera. Si tú y la otra persona tienen una radio encendida en el mismo canal, la orden llega de lejos.</p>
+<h4>Tres apuros</h4>
+<div class="apertos">
+<div><h5>Entran zombis por la puerta</h5>
+<ol><li>Pon el ratón sobre el primero que entró y mantén la tecla.</li><li>Muévelo hacia arriba y suelta: “Atacar”. Lo atacan primero.</li><li>¿Entraron más? Mantén la tecla, mueve el ratón hacia abajo y suelta: “Retroceder”.</li><li>Ya al otro lado del pasillo, muévelo hacia la derecha: “Quedarse aquí”. Ahora defienden el paso contigo.</li></ol></div>
+<div><h5>Mordieron a un compañero</h5>
+<ol><li>Pon el ratón sobre la persona, mantén la tecla y gira la rueda del ratón una vez hacia abajo. El centro muestra su nombre.</li><li>Mueve el ratón hacia abajo: solo ella retrocede.</li><li>Abre la rueda de nuevo, con “Todos” en el centro, y muévelo hacia arriba: los demás contienen a los zombis.</li><li>¿Terminó? “Más...” y “Atender a los heridos”.</li></ol>
+<p>La venda detiene la sangre, pero no quita la infección. <a href="#mordido">Mira qué hacer después</a>.</p></div>
+<div><h5>Emboscada en silencio</h5>
+<ol><li>Agáchate. La orden sale en un susurro, así que quédate a 6 casillas o menos de todos.</li><li>Manda “Alto el fuego”, para que los disparos no atraigan más zombis.</li><li>Manda “Esperar la señal”. Todos se detienen y solo reaccionan ante quien los toque.</li><li>Deja que se acerquen los zombis. Tu primer golpe es la señal, o suelta en “¡Ahora!”, en el mismo lugar de la rueda.</li></ol></div>
+</div>
+<p><strong>Con mando:</strong> mantén la cruceta hacia arriba, apunta con el stick y suelta. LB y RB cambian a quién le mandas, A elige y B cierra. Junto a un vehículo o un animal, ese botón es del juego: usa entonces la porción “Órdenes al grupo” en la rueda de gestos.</p>
+<p class="dica"><strong>Consejo.</strong> La rueda recuerda lo que estaba bajo el ratón cuando se abrió: el suelo, el edificio o el zombi. Apunta primero, ábrela después. Y cada orden tiene el mismo nombre y el mismo dibujo en todas partes: si la aprendes en la rueda, la reconoces en el menú, en la ventana y en la radio.</p><figure class="cena" data-gif="media-en/roda.gif"><img src="media-en/roda-parado.jpg" width="640" height="508" loading="lazy" alt="Mantener, apuntar y soltar: “Quedarse aquí” a la derecha, “Seguirme” a la izquierda."><figcaption>Mantener, apuntar y soltar: “Quedarse aquí” a la derecha, “Seguirme” a la izquierda.</figcaption></figure>
+</article>
+
+<article id="ordens" class="mec" data-busca="orden mandar comando vigilar guardar retroceder atacar proteger registrar clic derecho menu mapa contorno globo mando">
+<h3>Otras formas de mandar</h3>
+<p>La rueda resuelve las prisas. Estas sirven para mandar en silencio, de lejos o con más detalle:</p>
+<ol>
+<li><strong>Gestos</strong>, en silencio, para quien te está viendo. <a href="#gestos">Lista de gestos</a>.</li>
+<li><strong>Clic derecho en un lugar</strong>: <span class="menu">PZ Full NPC <span aria-hidden="true">›</span> Órdenes: todo el grupo</span> muestra solo lo que tiene sentido allí. Con un zombi bajo el clic, “Atacar” ya aparece al principio de “PZ Full NPC”.</li>
+<li><strong>Clic derecho en la persona</strong>: <span class="menu">su nombre <span aria-hidden="true">›</span> Órdenes</span> vale solo para ella.</li>
+<li><strong>Radio</strong>, para quien está lejos. <a href="#radio-falar">Mira la radio</a>.</li>
+<li><strong>Conversación</strong>: allí solo están la función de la persona, la base y la despedida.</li>
+</ol>
+<p>Con el clic derecho, hasta tres personas cerca del clic tienen una opción con su nombre. Si hay más de una, pasar el ratón por el nombre dibuja un contorno en la persona correcta. El globo de cada orden dice qué hace, y la que está en curso aparece en verde.</p>
+<p>Con el clic derecho puedes ser más preciso que con la rueda:</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Orden</th><th scope="col">Qué pasa</th></tr></thead><tbody>
+<tr><td data-t="Orden">Quedarse aquí</td><td data-t="Qué pasa">Vigila el lugar donde está la persona o el punto donde hiciste clic, hasta a 80 casillas de ella. En el punto del clic, puede vigilar todos los lados o solo uno (norte, sur, este, oeste).</td></tr>
+<tr><td data-t="Orden">Atacar</td><td data-t="Qué pasa">Va tras un enemigo a 60 casillas o menos, también si es una persona. La gente bondadosa se niega a atacar a inocentes, y te pierde el respeto.</td></tr>
+<tr><td data-t="Orden">Proteger</td><td data-t="Qué pasa">Se queda cerca de esa persona y se enfrenta a quien le haga daño.</td></tr>
+<tr><td data-t="Orden">Registrar el edificio</td><td data-t="Qué pasa">Aquí puedes elegir: cualquier cosa útil, o solo comida, medicinas, munición o herramientas.</td></tr>
+<tr><td data-t="Orden">Guardar cosas aquí</td><td data-t="Qué pasa">Pone en el mueble elegido lo que la persona lleva.</td></tr>
+</tbody></table></div>
+<p><strong>Elegir un lugar en el mapa.</strong> Cuando una orden abre el mapa, haz clic en el lugar. Arrastrar solo mueve el mapa, y Esc o el clic derecho cancela. Con mando, pon el lugar en el centro de la pantalla y pulsa A; B cancela.</p>
+<p><strong>Ejemplo.</strong> Delante de una farmacia, haz clic derecho en la pared: <span class="menu">PZ Full NPC <span aria-hidden="true">›</span> Órdenes: todo el grupo <span aria-hidden="true">›</span> Registrar el edificio <span aria-hidden="true">›</span> Medicinas</span>. Salen de allí con antibióticos, y tú te quedaste en la puerta.</p>
+<p class="dica"><strong>Consejo.</strong> Una orden no es magia. Quien tiene heridas graves, lleva dos días sin comer, lleva más de 30 horas sin dormir o no te aprecia rechaza ciertas órdenes, y dice por qué. “Nadie te oyó.” quiere decir que te acerques: la voz llega a 12 casillas. Más lejos, usa un gesto, la radio o, en el clic derecho, en “Moverse”, “Gritar (los zombis también lo oyen)”, que llega a 30.</p>
+</article>
+
+<article id="janela-grupo" class="mec" data-busca="grupo ventana equipo funcion rol papel formacion resumen hud punto de encuentro plan personas F9 encontro botin clan favores disparos">
+<h3>La ventana del grupo</h3>
+<p>La tecla <kbd>F9</kbd> abre la ventana para los momentos de calma: ver cómo está cada uno y decidir el plan. Arriba, tres botones cambian entre <strong>Grupo</strong>, <strong>Clan</strong> y <strong>Favores y pistas</strong>, siempre en el mismo lugar de la pantalla, y la tecla vuelve a la última que usaste. Sin el teclado, usa <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Grupo, clan y favores</span>. Para mandar con prisa, usa la <a href="#roda">rueda de órdenes</a>, que no tapa la pantalla.</p>
+<ul>
+<li><strong>Personas</strong>: nombre, función, equipo, qué hace ahora, estado y distancia. Elige a alguien y usa “Función...”, “Al equipo 2”, “Poner al mando” o, junto a la persona, “Tomar lo que encontró”. Debajo de la lista, la línea “El grupo encontró: …” resume lo que trajeron de las búsquedas; deja el ratón encima para verlo todo. Se guardan comida, medicinas y balas para su propio uso y entregan el resto. “Órdenes...”, el clic derecho o un doble clic en la línea dan órdenes solo a esa persona.</li>
+<li><strong>Plan</strong>: la <a href="#estrategias">estrategia</a>, la formación (Natural, En fila, A mi alrededor, Dispersa), los disparos (Alto el fuego, Fuego a discreción, Disparar según estrategia), el punto de encuentro y el resumen en pantalla. Solo el líder del grupo cambia el plan.</li>
+<li><strong>Segundo equipo</strong>: una parte del grupo, con alguien al mando, para vigilar un lugar, buscar cosas o ir al punto de encuentro mientras haces otra cosa. Tiene su propia estrategia y su propia regla de disparo, en “Estrategia...” y “Disparos...”: por ejemplo, los tuyos se quedan en silencio y el otro equipo dispara a discreción. “Volver conmigo” lo llama de vuelta.</li>
+<li><strong>Jugadores</strong>: invitaciones y liderazgo, solo en multijugador.</li>
+</ul>
+<p>Las funciones son Explorador, Retaguardia, Médico, Tirador y Porteador, además de Sin función y Que elija. La que mejor encaja con la persona aparece marcada con “(le va bien)”.</p>
+<p><strong>Resumen en pantalla.</strong> Un cuadro pequeño muestra el grupo sin abrir nada. Haz clic en la estrategia para cambiarla (solo quien lidera) y en el nombre de alguien para darle órdenes. Quien tiene un problema aparece en amarillo, con el más grave: en crisis, con heridas, con hambre, con sueño, de mal humor. Arrástralo para moverlo. La x lo esconde, y la casilla “Resumen en pantalla”, en la pestaña Plan, lo trae de vuelta. Una marca roja en el suelo y en el mapa quiere decir que alguien quedó atrapado en un rincón y pide ayuda.</p>
+<p><strong>Ejemplo.</strong> Antes de salir, marca un “Punto de encuentro...” en la pestaña Plan. En Personas, pon al Médico y al Porteador en el equipo 2. En la pestaña Segundo equipo, manda <span class="menu">Buscar suministros <span aria-hidden="true">›</span> En un edificio</span> y señala la tienda en el mapa.</p>
+<p class="dica"><strong>Consejo.</strong> Si el grupo se separa, el botón “Ir al punto de encuentro” reúne a todo el mundo. Si no hay un punto marcado, van hasta quien lidera.</p><figure class="cena" data-gif="media-en/janela-grupo.gif"><img src="media-en/janela-grupo-parado.jpg" width="640" height="454" loading="lazy" alt="Las pestañas Personas, Plan y Segundo equipo."><figcaption>Las pestañas Personas, Plan y Segundo equipo.</figcaption></figure>
+</article>
+
+<article id="estrategias" class="mec" data-busca="estrategia sigilo defensiva limpiar ataque total rueda evitar peleas resumen">
+<h3>Estrategias del grupo</h3>
+<p>La estrategia dice hasta dónde va el grupo a buscar pelea. Cámbiala en la <a href="#roda">rueda de órdenes</a> (Más, Estrategia), haciendo clic en la estrategia en el resumen de la esquina o en la pestaña Plan de la <a href="#janela-grupo">ventana del grupo</a>. Solo la cambia quien lidera el grupo.</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Estrategia</th><th scope="col">Cómo actúan</th><th scope="col">Cuándo usarla</th></tr></thead><tbody>
+<tr><td data-t="Estrategia">Sigilo</td><td data-t="Cómo actúan">Se agachan y van juntos. Solo pelean si los ven.</td><td data-t="Cuándo usarla">Cruzar un barrio de noche.</td></tr>
+<tr><td data-t="Estrategia">Evitar peleas</td><td data-t="Cómo actúan">Se alejan del peligro y solo pelean cuando no queda otra salida.</td><td data-t="Cuándo usarla">Grupo herido o sin munición.</td></tr>
+<tr><td data-t="Estrategia">Defensiva</td><td data-t="Cómo actúan">Se quedan cerca de ti y pelean contra lo que se acerque. Es la que viene marcada.</td><td data-t="Cuándo usarla">El día a día.</td></tr>
+<tr><td data-t="Estrategia">Limpiar la zona</td><td data-t="Cómo actúan">Van tras los zombis de alrededor, hasta unas 12 casillas, y vuelven.</td><td data-t="Cuándo usarla">Tomar una casa o una calle.</td></tr>
+<tr><td data-t="Estrategia">Ataque total</td><td data-t="Cómo actúan">Atacan a todo enemigo a la vista, incluso lejos de ti. Es la opción más arriesgada.</td><td data-t="Cuándo usarla">Acabar rápido con un enemigo que huye.</td></tr>
+</tbody></table></div>
+<p><strong>Ejemplo.</strong> Tres zombis en el garaje: haz clic en la estrategia, en el resumen de la esquina, y elige “Limpiar la zona”. Cuando el garaje esté limpio, vuelve a “Defensiva”.</p>
+<p class="dica"><strong>Consejo.</strong> Los disparos atraen hordas. Para limpiar una casa en silencio, combina “Limpiar la zona” con “Alto el fuego”.</p><figure class="cena" data-gif="media-en/luta.gif"><img src="media-en/luta-parado.jpg" width="640" height="408" loading="lazy" alt="Con “Limpiar la zona”, los acompañantes van hacia el zombi y vuelven."><figcaption>Con “Limpiar la zona”, los acompañantes van hacia el zombi y vuelven.</figcaption></figure>
+</article>
+
+<article id="carro" class="mec" data-busca="auto coche carro vehiculo conducir manejar asiento lugar plaza cambiar ocupado atropellar neumatico rueda vidrio disparo">
+<h3>Viajar en auto</h3>
+<p>Quien te sigue sube al auto cuando subes y baja cuando bajas, por su propia puerta. El asiento del conductor es siempre de un jugador.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Sube al auto y <strong>quédate quieto</strong>.</li>
+<li>Espera las puertas: cada uno camina hasta un asiento libre.</li>
+<li>Comprueba quién está en cada lugar en el mapa de asientos del juego, en “Cambiar de asiento”. El lugar de cada uno aparece ocupado, con el nombre de las personas que ya conoces.</li>
+<li>Conduce. Al parar y salir, bajan allí mismo.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Ninguna: basta con que estén en “Seguirme”</p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/mapa-bancos.jpg" width="768" height="566" loading="lazy" alt="El mapa de asientos muestra quién va en cada lugar."><figcaption>El mapa de asientos muestra quién va en cada lugar.</figcaption></figure>
+<figure class="cena" data-gif="media/carro.gif"><img src="media/carro-parado.jpg" width="480" height="270" loading="lazy" alt="Los acompañantes corren hacia las puertas del auto parado."><figcaption>Los acompañantes corren hacia las puertas del auto parado.</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>Un lugar ocupado está ocupado.</strong> Nadie se sienta encima de quien ya subió. Pero si la persona todavía va camino a la puerta, el asiento es de quien llegue primero. El prisionero que llevas también ocupa uno.</li>
+<li><strong>El auto no es un escudo.</strong> Un enemigo con arma de fuego acierta en los neumáticos, los vidrios, la carrocería y a quien va dentro, a ti y a los tuyos. Con cuchillo, bate o hacha, solo alcanza el auto parado o muy lento.</li>
+<li><strong>Atropellar es una agresión.</strong> Quien está delante intenta saltar a un lado, y un roce muy lento no cuenta. Golpear a alguien de un clan genera <a href="#rancor">rencor</a>.</li>
+</ul>
+<p><strong>Ejemplo.</strong> Enciendes el auto con tres acompañantes cerca. Dos suben atrás, uno delante, y solo entonces aceleras.</p>
+<p class="dica"><strong>Consejo.</strong> Si el auto se mueve, ya no sube nadie. Cuenta los asientos antes: quien no quepa se queda atrás, y el aviso “No queda asiento en el vehículo para …” dice quién fue.</p>
+</article>
+
+<article id="base-companheiros" class="mec" data-busca="base casa separarse despedir carga">
+<h3>Una base y una despedida</h3>
+<p>Aun sin clan, puedes darles a tus acompañantes un lugar al que volver. Y la despedida tiene 20 segundos para arrepentirse.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Lleva a la persona al lugar y, en la conversación, elige “Esta es nuestra base”.</li>
+<li>Lejos de allí, “Ir a la base” manda a la persona a casa por su cuenta. La orden está en la rueda (Más, Tareas), en el clic derecho y en la radio.</li>
+<li>“Aquí nos separamos”, también en la conversación, pone fin al viaje juntos. Da otra orden antes de 20 segundos si cambias de idea.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Respuestas de la conversación</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/base-companheiros.gif"><img src="media-en/base-companheiros-parado.jpg" width="640" height="452" loading="lazy" alt="En la conversación están la función, la base y la despedida."><figcaption>En la conversación están la función, la base y la despedida.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Tu porteador va cargado y el sótano está lejos. “Ir a la base”, y se lo lleva todo mientras tú sigues.</p>
+<p class="dica"><strong>Consejo.</strong> Quien se va vuelve a ser errante, y puedes reencontrarte con esa persona.</p>
+</article>
+</section>
+
+<section id="perigo" class="parte">
+<h2>Pelear, curar y sobrevivir</h2>
+<p class="intro">La gente sangra, se rompe huesos, enferma y muere como tú. Y puede volver andando.</p>
+
+<article id="combate" class="mec" data-busca="pelea combate arma disparo panico fuego amigo zombi">
+<h3>Pelear a su lado y en su contra</h3>
+<p>Los NPC pelean con zombis y entre sí, con armas cuerpo a cuerpo y de fuego de verdad: gastan munición, recargan, fallan, sienten miedo y huyen.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Deja espacio. Quien se queda en la línea de tiro puede salir herido.</li>
+<li>Observa a quien se quedó paralizado de miedo: el pánico es contagioso, y tu calma ayuda a quien está cerca.</li>
+<li>Contra personas, acaba rápido o retrocede: sus amigos lo recuerdan, y <a href="#rancor">el clan también</a>.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Las armas del juego</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media/briga.gif"><img src="media/briga-parado.jpg" width="480" height="304" loading="lazy" alt="Una pelea entre dos personas, golpe a golpe."><figcaption>Una pelea entre dos personas, golpe a golpe.</figcaption></figure>
+<figure class="cena" data-gif="media/golpe.gif"><img src="media/golpe-parado.jpg" width="480" height="304" loading="lazy" alt="Un golpe de bate alcanza al zombi, que se tambalea."><figcaption>Un golpe de bate alcanza al zombi, que se tambalea.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Dos hombres discuten en la calle, uno saca el bate y grita “¡Te vas a arrepentir!”. Puedes ayudar a un bando o irte antes de que el ruido traiga zombis.</p>
+<p class="dica"><strong>Consejo.</strong> Los disparos de los NPC también atraen zombis. El alcance de ese ruido y el fuego amigo se cambian en las opciones.</p>
+</article>
+
+<article id="pontaria" class="mec" data-busca="disparo tiro mira acertar fallar cargador recargar bala municion entrenamiento soldado veterano policia civil habilidad punteria">
+<h3>Puntería y munición</h3>
+<p>Los disparos de la gente siguen el mismo cálculo que los tuyos: cuentan el arma, la habilidad Puntería, la distancia y la mira. Quien no sabe disparar falla mucho; quien sabe, lo resuelve con pocas balas.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Antes de dar un arma de fuego, mira en la <a href="#ficha">ficha</a> la línea “Entrenamiento” y la habilidad Puntería.</li>
+<li>Entrega con el <a href="#trocar">trueque</a> el arma, cargadores ya llenos y balas del tipo correcto.</li>
+<li>Deja quieto a quien dispara. Caminar, el pánico, el cansancio, el dolor, la oscuridad y la lluvia estropean la puntería, igual que a ti.</li>
+<li>Cubre a quien recarga.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Ver atributos</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/pontaria.gif"><img src="media-en/pontaria-parado.jpg" width="640" height="408" loading="lazy" alt="Cuatro soldados lado a lado: uno recarga mientras los demás disparan."><figcaption>Cuatro soldados lado a lado: uno recarga mientras los demás disparan.</figcaption></figure>
+</div>
+</div>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Entrenamiento</th><th scope="col">Puntería al aparecer</th><th scope="col">Cargadores de reserva</th></tr></thead><tbody>
+<tr><td data-t="Entrenamiento">Ninguno: civil</td><td data-t="Puntería al aparecer">Según la profesión</td><td data-t="Cargadores de reserva">Ninguno o 1</td></tr>
+<tr><td data-t="Entrenamiento">Policía o seguridad</td><td data-t="Puntería al aparecer">3 a 6</td><td data-t="Cargadores de reserva">2</td></tr>
+<tr><td data-t="Entrenamiento">Veterano del ejército</td><td data-t="Puntería al aparecer">4 a 7</td><td data-t="Cargadores de reserva">2</td></tr>
+<tr><td data-t="Entrenamiento">Soldado en activo</td><td data-t="Puntería al aparecer">6 a 9</td><td data-t="Cargadores de reserva">3 a 5</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>No disparan por disparar.</strong> Con pocas probabilidades de acertar, la persona se acerca más o espera a que venga el zombi. Quien tiene entrenamiento también pierde menos puntería con el pánico.</li>
+<li><strong>El cargador es de verdad.</strong> Cambiarlo por uno lleno lleva unos 3 segundos. Sin otro lleno, hay que llenarlo bala a bala, y eso tarda. La escopeta y el revólver se recargan siempre bala a bala.</li>
+<li><strong>Nada desaparece.</strong> El arma y el cargador que salen de la persona, en el trueque, en el depósito o en el cadáver, traen las balas que quedaron.</li>
+<li><strong>Cuidado con la línea de tiro.</strong> La escopeta alcanza a más de un zombi, y la bala de fusil puede atravesar.</li>
+</ul>
+<p><strong>Ejemplo.</strong> Tienes una pistola y dos cargadores. La enfermera no tiene entrenamiento; el veterano, sí. La pistola se la queda él, y ella cuida a los heridos.</p>
+<p class="dica"><strong>Consejo.</strong> Todo esto vale contra ti. Un soldado quieto, a pocos pasos, casi no falla: corre, pon una pared de por medio o desaparece en la oscuridad.</p>
+</article>
+
+<article id="fogo" class="mec" data-busca="fuego incendio llamas quemar quemadura molotov coctel extintor fogata casa ardiendo">
+<h3>Fuego</h3>
+<p>La gente ve el fuego y lo rodea. Solo se quema si alguien le prende fuego o si no queda otra salida, y entonces sufre como tú.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>¿Hay llamas entre tú y el grupo? Deja un camino libre. Si no hay camino, esperan lejos del fuego.</li>
+<li>Alguien en llamas lo suelta todo, grita y corre. Apágalo con un extintor, agua o arena, si tienes a mano.</li>
+<li>Después, cura las quemaduras en <a href="#exame">Chequeo médico</a>.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Chequeo médico</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/fogo.gif"><img src="media-en/fogo-parado.jpg" width="640" height="408" loading="lazy" alt="Alcanzado por el cóctel, corre en llamas hasta que el fuego se apaga."><figcaption>Alcanzado por el cóctel, corre en llamas hasta que el fuego se apaga.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> La cocina se incendia con dos de los tuyos dentro. Salen por su cuenta y esperan en la calle hasta que la casa deje de arder.</p>
+<p class="dica"><strong>Consejo.</strong> Lanzarle un cóctel molotov a alguien cuenta como agresión tuya, aunque el fuego lo mate más tarde. Quien lo vio lo recuerda, y el clan te lo cobra.</p>
+</article>
+
+<article id="exame" class="mec" data-busca="medico salud curar herida venda vendaje ferula tablilla chequeo medico">
+<h3>Examinar y curar</h3>
+<p>El panel de salud del juego funciona con la gente: muestra cada parte del cuerpo con cortes, mordeduras, balas, fracturas y hemorragias, y acepta los mismos tratamientos.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Acércate y usa <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Chequeo médico</span>. En el juego en español de Chile se llama “Revisión Médica”.</li>
+<li>Haz clic derecho en la parte herida para ver el menú de tratamiento.</li>
+<li>Detén la sangre primero; después desinfecta, sutura o entablilla.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Chequeo médico</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/exame.jpg" width="900" height="568" loading="lazy" alt="El panel de salud de una acompañante herida."><figcaption>El panel de salud de una acompañante herida.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Ebony tiene un corte en el antebrazo, una mordedura en el brazo y la espinilla rota. Le vendas lo que sangra, le entablillas la pierna y vuelve a caminar.</p>
+<p class="dica"><strong>Consejo.</strong> Con prisa, la conversación lo resuelve: “Curar la herida: …” dice qué venda va a gastar, cura, mejora la relación y entrena Primeros auxilios.</p>
+</article>
+
+<article id="mordido" class="mec" data-busca="mordedura mordida mordisco infeccion zombi enfermo recado mensaje tos">
+<h3>Cuando muerden a alguien</h3>
+<p>La infección mata, y quien muere con ella vuelve como zombi. La persona puede contar la verdad o esconderla: tose, pone excusas y cambia de tema.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>¿Sospechas? Pregunta “Tienes mala cara. ¿Te mordieron?”</li>
+<li>Ofrece ayuda: “¿Hay algo que pueda hacer por ti?” Puede ser un recado para alguien o que la dejen en paz.</li>
+<li>Promete solo lo que vas a cumplir: “Lo haré. Tienes mi palabra.”</li>
+<li>Para que no se vaya a solas: “Quédate con nosotros. Aquí tendrás compañía.”</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> Tienes mala cara. ¿Te mordieron?</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media/mordida.gif"><img src="media/mordida-parado.jpg" width="480" height="304" loading="lazy" alt="Un zombi alcanza a la persona y la muerde."><figcaption>Un zombi alcanza a la persona y la muerde.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Marta, la médica del grupo, lleva un día tosiendo. Lo confiesa y te pide que le lleves un recado a su hermano. Días después, le dices “Marta me pidió que te buscara.”</p>
+<p class="dica"><strong>Consejo.</strong> Los clanes hostiles expulsan a quien fue mordido y los más humanos lo cuidan hasta el final. Cerca de la última hora, mucha gente buena se va para no hacer daño a sus amigos.</p>
+</article>
+
+<article id="render" class="mec" data-busca="rendir rendirse rendicion registrar cachear manos arriba">
+<h3>Hacer que alguien se rinda</h3>
+<p>Quien está en desventaja puede soltar el arma y levantar las manos. Tú decides lo que viene después.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Ten un arma en la mano, a 12 casillas o menos.</li>
+<li>Usa <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Exigir rendición</span>.</li>
+<li>Cuando se rinde, la persona aparece en el menú como <span class="menu">nombre (se rindió)</span>, con <span class="menu">Atar</span>, <span class="menu">Registrar</span> y <span class="menu">Dejar ir</span>.</li>
+<li>En el registro, un clic quita un objeto, Shift quita todos los de ese tipo, y “Quitarle todo” se lleva el resto. Cuanto más le quites, peor queda la relación.</li>
+<li>Decide pronto. Espera unos 2 minutos, y la gente valiente solo 1.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Exigir rendición</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/render.gif"><img src="media-en/render-parado.jpg" width="640" height="450" loading="lazy" alt="Quien se rinde suelta el arma en el suelo y levanta las manos."><figcaption>Quien se rinde suelta el arma en el suelo y levanta las manos.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Un saqueador herido suelta el machete. Lo registras, te quedas con la munición y eliges “Dejar ir”. No te ataca durante un día entero.</p>
+<p class="dica"><strong>Consejo.</strong> Dejar ir a alguien mejora la relación. Matar a quien se rindió corre de boca en boca: durante 30 días, quien lo sepa no se rinde ante ti.</p>
+</article>
+</section>
+
+<section id="presos" class="parte">
+<h2>Prisioneros</h2>
+<p class="intro">Tomar prisioneros es un compromiso: el prisionero come, bebe, enferma, habla y busca una oportunidad para escapar.</p>
+
+<article id="prender" class="mec" data-busca="atar amarrar llevar cuerda soga bridas esposas prisionero preso">
+<h3>Atar y llevar</h3>
+<p>A una persona que se rindió se la puede atar y llevar contigo. Algunos clanes hacen lo mismo.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Lleva contigo algo para atar: bridas, cuerda, soga de tela, cinta americana, cordel, dos retales de tela o una cadena con candado.</li>
+<li>Haz clic derecho en la persona: <span class="menu">nombre (se rindió) <span aria-hidden="true">›</span> Atar</span>.</li>
+<li><span class="menu">nombre (prisionero) <span aria-hidden="true">›</span> Llevar</span> hace que la persona camine contigo, y hasta suba al auto. “Dejar aquí” hace que deje de seguirte.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en quien se rindió <span aria-hidden="true">›</span> nombre (se rindió) <span aria-hidden="true">›</span> Atar</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/prender.gif"><img src="media-en/prender-parado.jpg" width="640" height="408" loading="lazy" alt="Con las manos atadas, el prisionero camina detrás de quien lo lleva."><figcaption>Con las manos atadas, el prisionero camina detrás de quien lo lleva.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Atas a un ladrón con cinta y lo llevas en el asiento de atrás hasta tu base.</p>
+<p class="dica"><strong>Consejo.</strong> La cadena con candado es la atadura más firme. Las cuerdas y las telas vuelven a ti cuando liberas a la persona. Cada uno puede llevar como máximo a dos prisioneros.</p>
+</article>
+
+<article id="cela" class="mec" data-busca="celda prision carcel cerrar llave candado fuga riesgo comida agua abastecer panel ataduras prisionero preso">
+<h3>Montar y cuidar la celda</h3>
+<p>Una habitación con puerta y las ventanas tapadas se convierte en celda. Fuera de una celda, el prisionero escapa en más o menos un día.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Entra en la habitación y usa <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Usar esta habitación para prisioneros</span>. Las ventanas tienen que tener barricadas.</li>
+<li>Con el prisionero dentro, usa <span class="menu">Clic derecho en el prisionero <span aria-hidden="true">›</span> nombre (prisionero) <span aria-hidden="true">›</span> Atender al prisionero...</span>. Se abre un panel con su estado, y cada línea trae el botón que la resuelve.</li>
+<li>Cierra la puerta, quédate fuera y haz clic en “Cerrar con llave”. En “Más...” está “Cerrar con candado”, que resiste más.</li>
+<li>Todos los días, haz clic en “Abastecer”: completa hasta 3 raciones de comida y 3 de agua, y antes dice qué va a gastar. Nunca usa tus favoritos.</li>
+<li>¿Viste “ataduras flojas” sobre su cabeza? En el panel, “Revisar las ataduras”.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en el prisionero <span aria-hidden="true">›</span> nombre (prisionero) <span aria-hidden="true">›</span> Atender al prisionero...</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/cela.gif"><img src="media-en/cela-parado.jpg" width="640" height="438" loading="lazy" alt="El prisionero en la habitación cerrada y su panel: “Abastecer” le da la comida y el agua que faltan."><figcaption>El prisionero en la habitación cerrada y su panel: “Abastecer” le da la comida y el agua que faltan.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> El panel muestra “Riesgo de fuga: alto”. Pones un guardia en la puerta, le das comida y cambias la cinta por una cadena. El riesgo baja a “bajo”.</p>
+<p class="dica"><strong>Consejo.</strong> El hambre, una atadura débil y la puerta abierta aumentan el riesgo. Un guardia, la comida al día y una buena relación lo reducen. El límite es de 1 prisionero por cada 4 personas del clan, hasta 3; sin clan, solo 1.</p>
+</article>
+
+<article id="soltar-preso" class="mec" data-busca="trabajo rescate intercambio soltar liberar libertad mensajero prisionero preso">
+<h3>Trabajo, conversación y libertad</h3>
+<p>Un prisionero bien tratado puede trabajar para ustedes, contar planes de su clan y hasta quedarse por voluntad propia.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Habla con él. Con una buena relación, proponle “Trabaja para nosotros tres días y podrás irte.”</li>
+<li>Después de dos días en paz, prueba con “¿Quieres quedarte con nosotros?”</li>
+<li>Pregunta “¿Tu clan está planeando algo?”</li>
+<li>Para terminar, abre <span class="menu">Atender al prisionero... <span aria-hidden="true">›</span> Liberar...</span> y elige “Liberar” o “Liberar con un arma: …”, que dice qué arma se lleva.</li>
+<li>Si huye, corre tras él: <span class="menu">nombre (prisionero) <span aria-hidden="true">›</span> Agarrar</span>.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación con el prisionero</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/soltar-preso.gif"><img src="media-en/soltar-preso-parado.jpg" width="640" height="408" loading="lazy" alt="Cuando lo liberas, se va y la cuerda vuelve a ti."><figcaption>Cuando lo liberas, se va y la cuerda vuelve a ti.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Un explorador enemigo pasa tres días en tu huerto. Al final te cuenta que su clan ataca la semana que viene, y pide quedarse.</p>
+<p class="dica"><strong>Consejo.</strong> Su clan puede enviar un mensajero con comida, medicinas o el intercambio por alguien de los tuyos. “Aceptar el intercambio” suele valer más que la pelea.</p>
+</article>
+
+<article id="voce-preso" class="mec" data-busca="capturado prisionero preso pagar convencer escapar huir">
+<h3>Y si te capturan a ti</h3>
+<p>Si te rindes ante un clan enemigo que está cerca, puede llevarte como prisionero. En un jugador viene activado y dura hasta 12 horas de juego; en multijugador viene desactivado y dura hasta 3.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Para rendirte, mantén <kbd>Q</kbd> y elige Rendirse. Si el clan te guarda <a href="#rancor">rencor</a>, eso abre primero una conversación, para que intentes pagar lo que hiciste.</li>
+<li>En el panel, el botón “Pagar” trae el precio, como “Pagar (25)”. Entrega lo más valioso que tenías, hasta sumar ese valor, y pregunta antes. Si lo que tienes no alcanza, sale en gris.</li>
+<li>“Convencer” lo intenta hablando. Si falla, solo podrás repetirlo después de 2 horas.</li>
+<li>“Intentar escapar” tarda 8 segundos y pueden oírte.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Panel que aparece cuando te toman prisionero</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/voce-preso.gif"><img src="media-en/voce-preso-parado.jpg" width="640" height="480" loading="lazy" alt="Te rindes, te llevan a su base y sabes cuándo te van a soltar."><figcaption>Te rindes, te llevan a su base y sabes cuándo te van a soltar.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Te rodean cuatro y levantas las manos. En el panel, pagas con la pistola y sales con vida, con un tiempo corto de paso libre.</p>
+<p class="dica"><strong>Consejo.</strong> Tus cosas se quedan en una caja en su base. Si te sueltan, vuelven contigo, menos lo que pagaste. Si escapas, puedes volver a buscarlas.</p>
+</article>
+</section>
+
+<section id="radio" class="parte">
+<h2>Radio</h2>
+<p class="intro">Con una radio de dos vías hablas con quien está lejos, pides ayuda y escuchas el mundo.</p>
+
+<article id="radio-falar" class="mec" data-busca="walkie talkie canal contacto pila bateria alcance">
+<h3>Hablar con quien está lejos</h3>
+<p>El mod añade la parte “Contactos” a la ventana de la radio del juego. Funciona con una radio en la mano, en el cinturón o en la espalda, con la del auto y con una de mesa a 5 casillas o menos.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Dale una radio a la persona: en la conversación, “Dar la radio: …”</li>
+<li>Acuerda el canal con “Usemos mi canal.” o, en el panel, “Usen este canal”.</li>
+<li>Abre tu radio y, en Contactos, elige a la persona o “Todos los acompañantes”.</li>
+<li>Manda la orden: ¿Cómo va todo?, Seguirme, Quedarse aquí, Retroceder, Ir a la base o Ir allí, que abre el mapa para que elijas el lugar. Quien lidera también cambia la estrategia desde ahí.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Ventana de la radio <span aria-hidden="true">›</span> Contactos <span aria-hidden="true">›</span> Hablar con este contacto...</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/radio-falar.gif"><img src="media-en/radio-falar-parado.jpg" width="640" height="578" loading="lazy" alt="La ventana de la radio muestra los contactos y manda órdenes de lejos."><figcaption>La ventana de la radio muestra los contactos y manda órdenes de lejos.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> El segundo equipo tarda. “¿Cómo va todo?”: dos clics en vez de voz. Hay zombis cerca de ellos, y responder en voz alta sería peligroso.</p>
+<p class="dica"><strong>Consejo.</strong> La pila se acaba y cada aparato tiene su propio alcance. “Nadie respondió” puede ser el canal equivocado, la radio apagada o la distancia.</p>
+</article>
+
+<article id="radio-socorro" class="mec" data-busca="socorro llamada ayuda auxilio rescate">
+<h3>Pedidos de socorro</h3>
+<p>Quien anda contigo o es de tu clan te llama cuando está rodeado, herido o perdido. Tienes unas 6 horas de juego para resolverlo.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Lee la llamada y responde: Voy en camino, Vuelve a la base, Aguanta ahí o No puedo.</li>
+<li>Si prometiste ir, ve. El lugar aparece en el mapa.</li>
+<li>Lleva vendas.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Respuestas de la llamada, en la ventana de la radio</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/radio-socorro.gif"><img src="media-en/radio-socorro-parado.jpg" width="640" height="578" loading="lazy" alt="En peligro solo hace clic con la radio; “Seguirme” lo trae de vuelta."><figcaption>En peligro solo hace clic con la radio; “Seguirme” lo trae de vuelta.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Tu amigo está rodeado en el segundo piso de una casa. Respondes “Voy en camino”, limpias la escalera y sacas a tu amigo de allí.</p>
+<p class="dica"><strong>Consejo.</strong> “Aguanta ahí” sirve para ganar tiempo, no para olvidarte.</p>
+</article>
+
+<article id="radio-base" class="mec" data-busca="base ayuda suministros provisiones refuerzos">
+<h3>Hablar con la base del clan</h3>
+<p>En un clan, la base tiene un aparato. De allí salen gente, comida, medicinas y munición para quien los pide.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>En Contactos, elige la base del clan.</li>
+<li>“¿Cómo va todo por ahí?” da un resumen.</li>
+<li>Pide gente para proteger el lugar, para pelear, para curar heridos o para llevar carga, o pide suministros.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Ventana de la radio <span aria-hidden="true">›</span> Contactos <span aria-hidden="true">›</span> Base de…</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/radio-base.gif"><img src="media-en/radio-base-parado.jpg" width="640" height="578" loading="lazy" alt="La base responde al pedido y manda gente."><figcaption>La base responde al pedido y manda gente.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Limpiaste un almacén y no puedes cargarlo todo. “Manden gente a llevar algo”, y las cosas llegan a la base sin ti.</p>
+<p class="dica"><strong>Consejo.</strong> Un pedido al día, hasta 2500 casillas de distancia; la ayuda se queda hasta 6 horas. Si el clan es tuyo, pon una radio de dos vías en la base, o nadie responderá.</p>
+</article>
+</section>
+
+<section id="clas" class="parte">
+<h2>Clanes</h2>
+<p class="intro">Grupos de gente con base, depósito, trabajo y política. Puedes entrar en uno, subir de rango o fundar el tuyo.</p>
+
+<article id="entrar" class="mec" data-busca="recluta unirse participar miembro lider recomendar">
+<h3>Entrar en un clan</h3>
+<p>Solo un Oficial o el líder decide quién entra. Un Miembro al que le caes bien puede recomendarte, y eso ayuda mucho.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Habla con alguien del clan y pregunta “¿Quiénes son ustedes?”</li>
+<li>Mejora la relación con un Oficial o con el líder.</li>
+<li>Di “Quiero unirme a ustedes.”</li>
+<li>Si duda, pídele a un Miembro amigo que te recomiende, o hazle un favor a alguien de allí.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> ¿Quiénes son ustedes? <span aria-hidden="true">›</span> Quiero unirme a ustedes.</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/entrar-cla.gif"><img src="media-en/entrar-cla-parado.jpg" width="800" height="520" loading="lazy" alt="El líder acepta al jugador, y se abre la ventana del clan."><figcaption>El líder acepta al jugador, y se abre la ventana del clan.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Elaine, la líder, confía en ti. Te responde “Está bien. Ahora eres de The Long Table. Empiezas desde abajo, como todo el mundo.”</p>
+<p class="dica"><strong>Consejo.</strong> Un clan acepta como máximo 30 personas. Por defecto, tus acompañantes entran contigo.</p>
+</article>
+
+<article id="prestigio" class="mec" data-busca="recluta miembro oficial lider rango subir ascender">
+<h3>Rangos y prestigio</h3>
+<p>Hay cuatro rangos: Recluta, Miembro, Oficial y Líder. El prestigio sube con trabajo, material entregado, zombis muertos cerca de la base, patrullas y victorias.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Pon comida, medicinas y herramientas en el depósito del clan.</li>
+<li>Mata zombis alrededor de la base.</li>
+<li>Pide “Quiero salir de patrulla.” o “Quiero ir al asalto.”</li>
+<li>Con 20 de prestigio y 3 días en el clan, pasas a Miembro. A partir de 100, puedes ser Oficial, si hay un puesto libre.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en <span class="menu">Clan <span aria-hidden="true">›</span> Miembros</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/cla-membros.jpg" width="832" height="604" loading="lazy" alt="Rango, prestigio, tarea y estado de cada persona del clan."><figcaption>Rango, prestigio, tarea y estado de cada persona del clan.</figcaption></figure>
+</div>
+</div>
+<p>En la pestaña Miembros solo aparecen los botones que tu rango permite.</p>
+<p><strong>Ejemplo.</strong> En la primera semana entregas comida y sales en dos patrullas. Pasas de los 20 puntos y llegas a Miembro.</p>
+<p class="dica"><strong>Consejo.</strong> Hay un Oficial por cada 5 personas. Si nadie te asciende, quizá falte un puesto libre y no prestigio.</p>
+</article>
+
+<article id="deposito" class="mec" data-busca="deposito existencias almacen robar robo hurto ladron tomar devolver plazo sospecha mueble testigo">
+<h3>El depósito es de todos</h3>
+<p>Lo que está en el depósito alimenta y arma al clan. Cada uno puede sacar una parte al día, que crece con el rango. Pasarse cuesta prestigio, y llevarse algo sin ser del clan es robo, aunque nadie lo vea.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Busca los muebles marcados en la base.</li>
+<li>Toma poco cada día: un Recluta se lleva menos, un Miembro y un Oficial más, y el líder no tiene límite.</li>
+<li>Un Oficial o el líder marca otro mueble con el clic derecho: <span class="menu">PZ Full NPC <span aria-hidden="true">›</span> Depósito del clan: marcar o desmarcar</span>. Para marcarlo, quédate a 10 casillas o menos del mueble, en el mismo piso. Son hasta 8.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en un mueble de la base <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Depósito del clan: marcar o desmarcar</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/furto-deposito.gif"><img src="media-en/furto-deposito-parado.jpg" width="640" height="408" loading="lazy" alt="Alguien ve el robo y grita al momento."><figcaption>Alguien ve el robo y grita al momento.</figcaption></figure>
+<figure class="cena"><img src="media-en/cla-base.jpg" width="832" height="604" loading="lazy" alt="La pestaña Base: comida, agua, barricadas, existencias y el perfil del clan."><figcaption>La pestaña Base: comida, agua, barricadas, existencias y el perfil del clan.</figcaption></figure>
+</div>
+</div>
+<p><strong>Usan lo que está guardado.</strong> Quien está herido busca vendas, quien tiene hambre busca comida y quien se quedó sin balas busca munición, hasta en medio de un ataque. En el clan que lideras, las armas y la munición solo salen si tú lo <a href="#funcoes">permites</a>.</p>
+<h4>Si tocas lo que no es tuyo</h4>
+<p>En un clan ajeno, esto vale para todos los muebles de la base, y no solo para los marcados. En un clan de jugador, solo para los depósitos.</p>
+<ul>
+<li><strong>Primero, un aviso.</strong> Si alguien del clan te ve abrir un mueble, dice algo como “Oye, deja eso. Es nuestro.” Solo avisan una vez al día. Ciérralo sin llevarte nada, y no pasa nada.</li>
+<li><strong>Si alguien te ve llevarte algo</strong>, el clan te lo cobra, a no ser que no valga casi nada, como un clavo. Cuanto más hostil, menos paciencia:</li>
+</ul>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Clan</th><th scope="col">Si te ven robar</th></tr></thead><tbody>
+<tr><td data-t="Clan">Pacífico (hostilidad por debajo de 4)</td><td data-t="Si te ven robar">Te amenaza. Después de tres avisos, te manda salir, te echa por la fuerza y te ataca.</td></tr>
+<tr><td data-t="Clan">Intermedio (de 4 a menos de 7)</td><td data-t="Si te ven robar">Te amenaza y te manda salir. Después de tres avisos, te echa por la fuerza y te ataca.</td></tr>
+<tr><td data-t="Clan">Hostil (7 o más)</td><td data-t="Si te ven robar">Se vuelve tu enemigo al instante.</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Para devolverlo</strong>, habla con alguien del clan y elige “Entregar: …”, o vuelve a ponerlo todo en el mueble. El caso se cierra, pero la confianza baja. El aviso dice qué falta.</li>
+<li><strong>La amenaza crece.</strong> Empieza con “Devuélvelo, o te vas a arrepentir.” Llega otro aviso cada 10 minutos de juego, más duro. Después del tercero, la hostilidad sube un grado cada 10 minutos, hasta el ataque. Seguir llevándote cosas lo acelera todo.</li>
+<li><strong>¿Te atacaron?</strong> Eres enemigo del clan. Quien roba de nuevo en menos de 30 días no recibe ningún aviso. <a href="#rancor">Mira cómo hacer las paces</a>.</li>
+<li><strong>Si nadie lo vio</strong>, el clan lo nota en el recuento del día siguiente, refuerza la guardia durante 3 días y desconfía de quien anduvo por allí. Sin pruebas, no acusa. “Devolver: …”, en la conversación, pone la cosa de vuelta.</li>
+<li><strong>La cosa sigue siendo suya.</strong> El clan reconoce lo que es suyo en el <a href="#trocar">trueque</a>, lo rechaza y te lo cobra, aunque te lo haya dado otra persona. Sus aliados también lo rechazan. Otros clanes y los errantes lo compran.</li>
+<li><strong>Un miembro también responde.</strong> En un clan liderado por un NPC, llevarse mucho más que su parte, delante de alguien, cuenta como robo. En un clan liderado por un jugador, los miembros solo pierden prestigio. El líder dispone de todo.</li>
+</ul>
+<p><strong>Ejemplo.</strong> Necesitas antibióticos. Tomas uno, dejas dos latas de frijoles, y el prestigio ni se mueve.</p>
+<p class="dica"><strong>Consejo.</strong> Alguien del clan también puede robar. Si aparece el aviso “Faltan … objetos del depósito.”, es hora de preguntar quién vio algo.</p>
+</article>
+
+<article id="rancor" class="mec" data-busca="rencor venganza enemigo perseguir expulsado atacar paces disculpa perdon reparar pagar matar herir atropellar casa sospechoso testigo">
+<h3>Rencor y venganza</h3>
+<p>Todo clan recuerda a quien le hizo daño, hasta el pacífico. Robar, herir, atropellar o matar a uno de los suyos tiene consecuencias, y huir o salir del clan no borra nada.</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">El aviso dice</th><th scope="col">Qué hace el clan</th></tr></thead><tbody>
+<tr><td data-t="El aviso dice">“… ya no confía en ti”</td><td data-t="Qué hace el clan">No comercia, solo habla de lo que hiciste y te manda salir de la base.</td></tr>
+<tr><td data-t="El aviso dice">“… te echó”</td><td data-t="Qué hace el clan">Usa la fuerza si no sales de la base, pone más guardia y avisa a sus aliados. Si eras del clan, dejas de serlo.</td></tr>
+<tr><td data-t="El aviso dice">“… quiere vengarse de ti”</td><td data-t="Qué hace el clan">Te ataca al verte, te persigue a pie y manda gente a buscarte donde te vieron. Puede ir a tu casa.</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Cuánto pesa.</strong> Matar lleva directo a la venganza. Herir o atropellar es, como mínimo, la expulsión.</li>
+<li><strong>Lo que no cuenta:</strong> defenderte de quien atacó primero, la guerra entre tu clan y el suyo, y la primera bala perdida que era para un zombi.</li>
+<li><strong>Un clan pacífico</strong> no te persigue en la calle, pero dispara si vuelves a la base y pide ayuda a sus aliados. Si una muerte queda sin reparar, se endurece con los días.</li>
+<li><strong>Sin testigos.</strong> El herido que sobrevive cuenta quién fue. Una muerte se vuelve un misterio: el clan pregunta a quien vieron cerca. “No fui yo.” puede funcionar, si le caes bien a la persona. “Fui yo.” cuesta menos que ser descubierto.</li>
+</ul>
+<div class="corpo"><div>
+<h4>Cómo hacer las paces</h4>
+<ol>
+<li>Habla con alguien del clan. Si te atacan al verte, levanta las manos: mantén <kbd>Q</kbd> y elige Rendirse. Si alguien del clan te ve a menos de 25 casillas, eso abre 2 minutos de conversación. Después, el gesto solo abre otra al cabo de 6 horas de juego. Un clan muy hostil no escucha justo después de una muerte.</li>
+<li>Elige “Pagar con: …”, que dice qué va a salir de tu bolsa. Es un pago parcial: repítelo hasta oír “Bien. Estamos en paz.”</li>
+<li>“Siento lo que hice.” ayuda, una vez cada 3 días. No vale para una muerte.</li>
+<li>Ayudar a gente del clan también cuenta. Si hay guerra entre los clanes, la paz cierra el caso.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Conversación con alguien del clan, o el gesto Rendirse</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/rancor.gif"><img src="media-en/rancor-parado.jpg" width="640" height="450" loading="lazy" alt="Del último aviso al ataque: la amenaza crece mientras no lo devuelves."><figcaption>Del último aviso al ataque: la amenaza crece mientras no lo devuelves.</figcaption></figure>
+</div>
+</div>
+<p><strong>Cuando van a tu casa.</strong> Antes llega el aviso “Alguien de … anda preguntando dónde vives.”, de 1 a 3 días antes con la configuración predeterminada. Ese día, “¡… va camino a tu casa a ajustar cuentas!”. Van como máximo dos veces por la misma ofensa, y nunca cuando estás fuera del servidor. Si eres de un clan liderado por un jugador, van a su base, en un <a href="#defender">asalto</a>.</p>
+<p><strong>Ejemplo.</strong> Hieres a un centinela y huyes en auto. Disparan a los neumáticos mientras sales, y un aviso dice que te echaron. Días después vuelves con las manos en alto, pagas con comida y herramientas y oyes que están en paz.</p>
+<p class="dica"><strong>Consejo.</strong> Sin muertes, el rencor pasa con el tiempo. Con una muerte, solo la reparación lo resuelve, y los amigos y parientes de quien murió no olvidan. Para no recibir visitas en casa, desactiva “Asaltos a bases de jugadores”.</p>
+</article>
+
+<article id="fundar" class="mec" data-busca="crear fundar clan lider base nombre">
+<h3>Fundar tu clan</h3>
+<p>Basta con un edificio y una persona que confíe en ti. Pasas a ser el líder, y quien está contigo entra como Miembro.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Quédate <strong>dentro</strong> del edificio que será la base, lejos de otras bases y de zonas militares.</li>
+<li>Ten al menos un aliado a 15 casillas o menos.</li>
+<li>Pulsa <kbd>F9</kbd>, elige <span class="menu">Clan</span> arriba y haz clic en “Fundar clan”. El nombre tiene de 3 a 30 letras.</li>
+<li>Dale una tarea a cada persona y ajusta el perfil: Sobrevivir, Dominar y Hostilidad.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en <span class="menu">Clan <span aria-hidden="true">›</span> Fundar clan</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/fundar.gif"><img src="media-en/fundar-parado.jpg" width="640" height="432" loading="lazy" alt="Con un acompañante cerca, nace el clan y recibe tareas."><figcaption>Con un acompañante cerca, nace el clan y recibe tareas.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Con Tia a tu lado en la cocina, fundas Los Tercos. Ella empieza en “Guardia y patrulla”, y la cambias a “Construcción y reparación”.</p>
+<p class="dica"><strong>Consejo.</strong> El mueble más cercano pasa a ser el depósito. Mejor un edificio con pocas ventanas, porque cada una necesita una barricada.</p>
+</article>
+
+<article id="funcoes" class="mec" data-busca="tarea funcion trabajo area equipo prioridad agricultura cocina guardia construir pedidos meta armas permitir a cargo">
+<h3>Tareas y áreas</h3>
+<p>Cada persona tiene un trabajo, y el trabajo se hace de verdad: el huerto crece, la ventana gana tablas, la comida aparece en el depósito.</p>
+<ol><li>Pulsa <kbd>F9</kbd>, abre <span class="menu">Clan <span aria-hidden="true">›</span> Miembros</span>, elige a la persona y haz clic en “Dar tarea...”.</li>
+<li>Elige mejor a quien ya tiene la habilidad, como muestra la ficha.</li>
+<li>En la pestaña <strong>Áreas</strong>, entrega un sector entero a alguien de confianza con “Nombrar...” o asúmelo tú con “Hacerte cargo”.</li>
+<li>También en Áreas, “Sumar al equipo...” le da ayudantes al área.</li>
+<li>En la pestaña <strong>Pedidos</strong>, mira la meta de la semana y lo que falta en el depósito, y cambia la prioridad de cada área. Cumplir la meta vale 12 de prestigio.</li></ol>
+<p><strong>Si eres el líder</strong>, lo que espera tu respuesta va primero en Pedidos, y el título de la pestaña cuenta cuántos son: guardias que piden las armas del depósito (“Permitir” o “No permitir”) y áreas sin nadie a cargo. Puedes cambiar de idea después.</p>
+<p><strong>Las ocho áreas:</strong> Defensa, Búsqueda, Agricultura, Cocina, Animales, Salud, Taller y Vehículos.</p>
+<details class="mais"><summary>Ver todas las tareas</summary><p>Guardia y patrulla, Buscar recursos en la ciudad, Agricultura, Cocina, Primeros auxilios, Construcción y reparación, Fabricación, Animales, Mecánica de vehículos, Recolección, Trampas, Pesca, Entierro de los muertos, Limpieza, Reparación de equipo, Costura, Tala de árboles, Metalistería, Generador, Acarreo de agua, Operación de radio, Vigilancia de prisioneros y Comercio con otros clanes.</p></details>
+<p><strong>Ejemplo.</strong> Comida para 2 días y el invierno en camino: tres personas en Agricultura y Cocina, una en “Buscar recursos en la ciudad” y la mejor tiradora en Defensa.</p>
+<p class="dica"><strong>Consejo.</strong> Quien está herido, con hambre o en crisis no trabaja. Antes de cambiarle la tarea a alguien que no hace nada, pregúntale cómo está.</p><figure class="cena" data-gif="media/membros.gif"><img src="media/membros-parado.jpg" width="480" height="268" loading="lazy" alt="Un miembro cruza el estacionamiento de la base, camino al trabajo."><figcaption>Un miembro cruza el estacionamiento de la base, camino al trabajo.</figcaption></figure>
+</article>
+
+<article id="lideranca" class="mec" data-busca="voto votacion lider golpe traicionar traicion eleccion">
+<h3>Votación y traición</h3>
+<p>Un clan pacífico cambia de líder con votos. Un clan autoritario, con Dominar y Hostilidad altos, lo cambia por la fuerza.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Con 100 de prestigio, usa “Pedir votación”. Solo una cada 30 días.</li>
+<li>Preséntate con “Postularte a líder” y vota en “Votar...”. La urna se cierra en 24 horas.</li>
+<li>En un clan autoritario aparece “Traicionar al líder”. El líder tiene que estar a 30 casillas o menos, y cada uno elige un bando.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en <span class="menu">Clan</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/cla-votacao.jpg" width="832" height="604" loading="lazy" alt="La votación abierta, con el plazo y los botones para votar."><figcaption>La votación abierta, con el plazo y los botones para votar.</figcaption></figure>
+<figure class="cena" data-gif="media/traicao.gif"><img src="media/traicao-parado.jpg" width="480" height="272" loading="lazy" alt="Un golpe en marcha en la acera de la base."><figcaption>Un golpe en marcha en la acera de la base.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Eres líder y lees: “La gente se calla cuando entras.” Es la segunda de tres señales. Buscas a quien está descontento, mejoras la relación y el golpe no ocurre.</p>
+<p class="dica"><strong>Consejo.</strong> En el voto pesa más la relación que el prestigio. Antes de pedir una votación, habla con todo el mundo.</p>
+</article>
+
+<article id="furto-casa" class="mec" data-busca="ladron robo casa huellas me robaron">
+<h3>Robo en tu casa</h3>
+<p>La gente codiciosa o hambrienta puede entrar donde vives y llevarse hasta 3 objetos, como máximo una vez por semana. Antes hay una señal; después queda una pista.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>¿Leíste “Unas huellas de barro salen de tu casa”? Sigue la dirección.</li>
+<li>Pregunta por los alrededores: “Me robaron. ¿Viste algo?”</li>
+<li>Con el nombre correcto: “Sé que fuiste tú. Devuelve lo que te llevaste.”</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Conversación <span aria-hidden="true">›</span> Me robaron. ¿Viste algo?</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/furto-casa.gif"><img src="media-en/furto-casa-parado.jpg" width="640" height="408" loading="lazy" alt="Sorprendido dentro de la casa, el ladrón lo suelta todo y huye."><figcaption>Sorprendido dentro de la casa, el ladrón lo suelta todo y huye.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Desaparecen tres latas. Las huellas van hacia el norte, un vecino vio quién fue, y el ladrón las devuelve con la cabeza baja.</p>
+<p class="dica"><strong>Consejo.</strong> Cuando el dueño está fuera del servidor, nunca le roban. Quien no quiera esto puede desactivar “Robo en casas de jugadores”.</p>
+</article>
+</section>
+
+<section id="guerra" class="parte">
+<h2>Territorio y guerra</h2>
+<p class="intro">Los clanes se disputan barrios, comida y respeto. Antes de un asalto a tu base siempre hay señales.</p>
+
+<article id="setores" class="mec" data-busca="territorio mapa color barrio sector">
+<h3>Sectores en el mapa</h3>
+<p>El mapa se divide en cuadrados de 128 por 128. Abre el mapa y mira de quién es cada uno: verde el de tu clan, azul los de aliados, rojo los de enemigos en guerra y amarillo los de los demás.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Abre el mapa con <kbd>M</kbd>.</li>
+<li>Antes de cruzar un barrio, mira el color.</li>
+<li>Para tomar un sector hay que ganar la pelea y mantenerlo 3 días.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Mapa del juego</p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/setores.jpg" width="896" height="504" loading="lazy" alt="Sectores de un clan neutral, en amarillo, con el nombre sobre la base."><figcaption>Sectores de un clan neutral, en amarillo, con el nombre sobre la base.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> El camino corto a la farmacia pasa por tres sectores amarillos. Das un rodeo y llegas sin encontrar ninguna patrulla.</p>
+<p class="dica"><strong>Consejo.</strong> El nombre del clan aparece encima de su base.</p>
+</article>
+
+<article id="diplomacia" class="mec" data-busca="diplomacia paz alianza refuerzos guerra declarar">
+<h3>Paz, alianza y comida</h3>
+<p>El líder trata con los otros clanes. Las opciones están en la pestaña “Otros clanes”.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Elige el clan en la lista.</li>
+<li>“Enviar comida” da un día de comida del depósito y mejora la relación.</li>
+<li>“Ofrecer una alianza” solo funciona con una relación muy buena.</li>
+<li>“Ofrecer la paz” es más fácil con quien perdió la última pelea. “Pedir refuerzos” llama a los aliados.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en <span class="menu">Clan <span aria-hidden="true">›</span> Otros clanes</span></p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/diplomacia.jpg" width="832" height="604" loading="lazy" alt="La pestaña Otros clanes, como la ve el líder: con un clan elegido, “Ofrecer la paz” y “Enviar comida”."><figcaption>La pestaña Otros clanes, como la ve el líder: con un clan elegido, “Ofrecer la paz” y “Enviar comida”.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Dos envíos de comida en una semana, y el clan vecino, que cobraba peaje, acepta la alianza.</p>
+<p class="dica"><strong>Consejo.</strong> Entre clanes de jugadores, los dos líderes tienen que proponer lo mismo.</p>
+</article>
+
+<article id="patrulhas" class="mec" data-busca="peaje patrulla mensajero paso comida">
+<h3>Patrullas, peaje y mensajeros</h3>
+<p>Los clanes dominantes patrullan lo suyo en pareja y cobran a quien pasa: tres raciones de comida valen por tres días. También envían mensajeros al líder de los otros clanes.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Si te para una patrulla, responde “Pagar con: …”, que ya dice qué vas a entregar, o “No voy a pagar.”</li>
+<li>Si no pagas, sal pronto del sector.</li>
+<li>Al mensajero, el líder le responde Aceptamos., No. o Déjame pensarlo.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Conversación con la patrulla o con el mensajero</p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media-en/patrulhas.jpg" width="432" height="244" loading="lazy" alt="La patrulla dice de quién es la tierra y cuánto cuesta pasar. El botón ya muestra con qué pagas."><figcaption>La patrulla dice de quién es la tierra y cuánto cuesta pasar. El botón ya muestra con qué pagas.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> “Alto. Esta tierra es de Sons of July. Para pasar hay que pagar.” Entregas comida para tres raciones y oyes “Bien. Puedes pasar durante 3 días.”</p>
+<p class="dica"><strong>Consejo.</strong> Si le caes muy bien a alguien, no te cobra. La amistad también es un pase libre.</p>
+</article>
+
+<article id="defender" class="mec" data-busca="asalto incursion raid ataque defensa aviso">
+<h3>Defender la base</h3>
+<p>Los asaltos tienen un motivo: hambre, <a href="#rancor">venganza</a>, tierra o gente prisionera. Las señales llegan de 1 a 3 días antes, con la configuración predeterminada.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>¿Leíste “Vieron a gente extraña vigilando la base”? Prepárate.</li>
+<li>Barricadas en las ventanas y armas en el depósito. Si eres el líder, abre <span class="menu">Clan <span aria-hidden="true">›</span> Pedidos</span> y haz clic en “Permitir” en el pedido de armas de Defensa. Así, quien se quede sin balas busca más durante el ataque.</li>
+<li>Más gente en “Guardia y patrulla” y, si tienes aliados, “Pedir refuerzos”.</li>
+<li>Cuando llegue el momento, manda a tus acompañantes “Quedarse aquí” con la rueda de órdenes.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en <span class="menu">Clan <span aria-hidden="true">›</span> Pedidos</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/defender.gif"><img src="media-en/defender-parado.jpg" width="640" height="446" loading="lazy" alt="En el asalto, la gente de la base corre a pelear, y quien tiene arma de fuego apunta hacia la calle."><figcaption>En el asalto, la gente de la base corre a pelear, y quien tiene arma de fuego apunta hacia la calle.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Lees el aviso el martes. El jueves por la noche llegan ocho personas y encuentran las ventanas tapadas y cuatro tiradores. Dan media vuelta.</p>
+<p class="dica"><strong>Consejo.</strong> Si se llevan lo del depósito, todavía puedes alcanzar al grupo que lo carga en el camino de vuelta. El aviso dice hacia dónde van. Si el texto pasó rápido, está en los <a href="#avisos">Avisos</a>.</p>
+</article>
+
+<article id="atacar" class="mec" data-busca="asalto incursion raid atacar asaltar dirigir ordenes suministros escuadron">
+<h3>Atacar a otro clan</h3>
+<p>El líder elige el objetivo y decide si envía al grupo o va con él. Quien es miembro puede pedir ir.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>En “Otros clanes”, elige “Asaltar su territorio” o “Asaltar sus suministros”.</li>
+<li>“Enviar al grupo” lo resuelve sin ti. “Ir y dirigir” te pone al frente.</li>
+<li>Durante el ataque, abre la rueda de órdenes y gira la rueda del ratón hasta “Todo el escuadrón”: Atacar, Quedarse aquí, Seguirme y Retroceder. El clic derecho tiene lo mismo en <span class="menu">PZ Full NPC <span aria-hidden="true">›</span> Órdenes del asalto</span>. Cuidado: aquí “Retroceder” termina el asalto, y todos vuelven a la base.</li>
+<li>Si eres miembro, habla con alguien del clan: “Quiero ir al asalto.” Para dejarlo solo tú, usa <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Dejar la misión del clan</span>.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <kbd>F9</kbd>, en <span class="menu">Clan <span aria-hidden="true">›</span> Otros clanes <span aria-hidden="true">›</span> Asaltar sus suministros <span aria-hidden="true">›</span> Ir y dirigir</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/atacar.gif"><img src="media-en/atacar-parado.jpg" width="640" height="508" loading="lazy" alt="El escuadrón te sigue, y la rueda de órdenes vale para él."><figcaption>El escuadrón te sigue, y la rueda de órdenes vale para él.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Llevas a cinco personas hasta el almacén, mandas “Quedarse aquí” en la esquina, esperas el cambio de guardia y entonces “Atacar”.</p>
+<p class="dica"><strong>Consejo.</strong> Al menos dos personas de la guardia tienen que aceptar. Quien se lleva mal contigo se queda en casa.</p>
+</article>
+</section>
+
+<section id="mundo" class="parte">
+<h2>El mundo y la historia</h2>
+<p class="intro">Además de la gente común hay militares, escenas repartidas por el mapa, pedidos de socorro y una historia por descubrir.</p>
+
+<article id="eventos" class="mec" data-busca="evento convoy helicoptero huida socorro escena nota">
+<h3>Lo que puede pasar en un día</h3>
+<p>Convoyes militares, un helicóptero, grupos que huyen con zombis detrás y gente rodeada que pide ayuda. Nada de eso es diario: son probabilidades pequeñas, que esperan a que te recuperes de una pelea.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>¿Oíste un pedido de socorro? Sigue la indicación y entra en el edificio: hay que llegar hasta la persona.</li>
+<li>Un grupo que huye corre hacia ti. Ayuda o quítate de en medio.</li>
+<li>Las casas con ventanas tapiadas y notas cuentan lo que pasó allí. Léelas: algunas notas llevan a otro lugar.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Ninguna</p>
+</div>
+<div class="midia">
+<figure class="cena"><img src="media/resgate.jpg" width="760" height="430" loading="lazy" alt="Dentro de la casa, al llegar hasta quien pidió socorro."><figcaption>Dentro de la casa, al llegar hasta quien pidió socorro.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Una voz pide ayuda. Te abres paso entre los zombis del patio, entras en la casa y el hombre, desconfiado, dice “Hasta ahí. Ni un paso más.” Después te lo agradece. La relación sube tres puntos.</p>
+<p class="dica"><strong>Consejo.</strong> Quien fue salvado no lo olvida. Es uno de los mejores caminos para conseguir un acompañante leal.</p>
+</article>
+
+<article id="militares" class="mec" data-busca="ejercito soldado campamento convoy disparo municion cajon horda escuadron fusil militar">
+<h3>Militares</h3>
+<p>Hay un campamento del ejército en la frontera, y soldados en convoyes por las carreteras. No son amigos, pero suelen avisar.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>A unas 25 casillas de la valla, los soldados te mandan salir. Tienes unos 8 segundos.</li>
+<li>Si sigues caminando, o te acercas a menos de 12 casillas, te disparan.</li>
+<li>Aléjate: no te persiguen lejos de la valla.</li>
+<li>Si disparan, corre detrás de una pared, hacia la oscuridad o lejos. Un tiroteo con ellos a campo abierto es una pelea perdida.</li>
+<li>En un bloqueo, piden tus cosas. Darlas o no es cosa tuya.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Ninguna: obedece o desaparece</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/militares.gif"><img src="media-en/militares-parado.jpg" width="640" height="408" loading="lazy" alt="La guardia del laboratorio dispara de lejos a los zombis que bajaron."><figcaption>La guardia del laboratorio dispara de lejos a los zombis que bajaron.</figcaption></figure>
+<figure class="cena"><img src="media/comboio.jpg" width="900" height="594" loading="lazy" alt="Soldados de un convoy detienen a la jugadora en el cruce."><figcaption>Soldados de un convoy detienen a la jugadora en el cruce.</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>Son mortales.</strong> Te disparan a ti tan bien como a los zombis.</li>
+<li><strong>Pelean juntos.</strong> Contra una horda, forman una línea, se reparten los objetivos y disparan de lejos. Quien recarga avisa: “¡Recargando!”. Si hay demasiados zombis, la mitad retrocede mientras la otra cubre. Si cae quien manda, otro toma el mando.</li>
+<li><strong>Tienen munición guardada.</strong> Hay 3 cajones en el campamento, con balas y vendas. Se acaban, y puedes saquearlos. Un soldado muerto también deja los cargadores.</li>
+</ul>
+<p><strong>Ejemplo.</strong> Dos soldados cierran el cruce: “Tus cosas. Ahora.” Levantas las manos, pierdes la mochila y sigues con vida.</p>
+<p class="dica"><strong>Consejo.</strong> Los soldados muertos en el campamento no se reemplazan. Aun así, son 40 con la configuración predeterminada.</p>
+</article>
+
+<article id="historia" class="mec" data-busca="99.4 radio aficionado rumor documento mapa anotado historia murio muerto cadaver nota matar">
+<h3>Por dónde empieza la historia</h3>
+<p>Alguien todavía transmite. La gente del mod habla de la enfermedad, de los militares y de quien sabe más de lo que dice, y hay documentos para leer.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Sintoniza una radio de aficionado en <strong>99.4</strong>. La voz sale a las 8:00, a las 13:00 y a las 20:00 y cuenta cómo va el mundo.</li>
+<li>La transmisión termina con el lugar de donde viene. Ve hasta allí.</li>
+<li>Lee lo que te den: <span class="menu">Clic derecho en el documento <span aria-hidden="true">›</span> Leer</span>. Un mapa anotado muestra un punto en el mapa.</li>
+<li>Habla sin prisa. Los personajes de la historia tienen preguntas propias y recuerdan lo que hiciste. La respuesta que entrega algo dice el nombre del objeto, y la que amenaza aparece en rojo y pide confirmación. El objeto que te pidan puede estar en cualquiera de tus bolsas.</li>
+<li>La pregunta que ya hiciste queda más apagada, al final de la lista. Puedes repetirla, y la respuesta es corta. Cuando no hay nada más que decir, la persona termina la conversación.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> Radio en 99.4 y documentos en el inventario</p>
+</div>
+</div>
+<p><strong>¿Murió alguien de la historia?</strong> La historia sigue, en cualquier orden y aunque hayas sido tú. Registra el cadáver y lee lo que encuentres: lo que la persona contaría está escrito. Si el cadáver desapareció, busca su casa; los rumores y la radio dicen dónde estaba.</p>
+<p><strong>Matar tiene un precio.</strong> Los demás se enteran, confían menos en ti y te reciben con el arma en la mano. Pero ningún camino se cierra.</p>
+<p><strong>Ejemplo.</strong> A las 20:00 una voz cansada habla de Riverside. Dos días después, llamas a su puerta.</p>
+<p class="dica"><strong>Consejo.</strong> ¿No tienes radio de aficionado? Los rumores de la gente también hablan de la voz en la radio.</p>
+</article>
+
+<article id="cura" class="mec" data-busca="cura dosis laboratorio spoiler antidoto vacuna infeccion">
+<h3>La cura (con spoilers)</h3>
+<p>Existe una cura para la infección, y es difícil de conseguir. Los pasos arruinan la sorpresa, por eso están ocultos.</p>
+<details class="spoiler" id="spoiler-cura"><summary>Mostrar los secretos de la historia y de la cura</summary><div>
+<h4>A quién buscar</h4>
+<p>Cinco personajes guardan pedazos de la verdad. Cada papel tiene un titular y un suplente: si el primero muere, el otro ocupa su lugar. Los lugares cambian en cada partida, dentro de la región.</p>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Papel</th><th scope="col">Quién</th><th scope="col">Región</th><th scope="col">Qué tiene</th></tr></thead><tbody>
+<tr><td data-t="Papel">La voz de la radio</td><td data-t="Quién">Walt Jennings o Dottie Harlan</td><td data-t="Región">Ekron, Riverside, West Point y alrededores</td><td data-t="Qué tiene">Hidden Research: The Finnegan Insider</td></tr>
+<tr><td data-t="Papel">El militar</td><td data-t="Quién">Raymond Cole o Luis Ortega</td><td data-t="Región">Valley Station y el camino a Louisville</td><td data-t="Qué tiene">Registro de envíos</td></tr>
+<tr><td data-t="Papel">La ciencia</td><td data-t="Quién">Helen Marsh o Paul Whitaker</td><td data-t="Región">Rosewood</td><td data-t="Qué tiene">Cuaderno de investigación</td></tr>
+<tr><td data-t="Papel">El poder</td><td data-t="Quién">Victor Crane o Charles Abbott</td><td data-t="Región">Louisville</td><td data-t="Qué tiene">Lista de muestras</td></tr>
+<tr><td data-t="Papel">La empresa</td><td data-t="Quién">Margaret Voss o Mr. Gray</td><td data-t="Región">Louisville, Riverside, West Point o el extremo oeste</td><td data-t="Qué tiene">Protocolo de producción</td></tr>
+</tbody></table></div>
+<p>Puedes conseguir cada documento con un favor, un trueque, una amenaza o confianza. El Registro de envíos también da el mapa del laboratorio, cuando lo lees.</p>
+<ul>
+<li><strong>¿Murió antes de entregarlo?</strong> El documento va a un escondite, y el cadáver lleva una nota y el mapa de ese lugar.</li>
+<li><strong>Todo cadáver de la historia</strong> lleva también el papel que dice a quién buscar después. El del último personaje de la lista dice dónde está el laboratorio. Leerlo vale como haber hablado.</li>
+<li><strong>¿No encontraste el cadáver?</strong> 12 horas después, la misma pista aparece en la casa de la persona.</li>
+<li><strong>¿Perdiste un documento para siempre?</strong> Al cabo de un tiempo surge un último ejemplar: el Registro de envíos en el campamento del Ejército, los otros tres de la cura en el laboratorio. Un rumor te avisa.</li>
+</ul>
+<p>Quien junta los papeles puede recibir la visita de unos agentes: “Llévense los papeles.” o “No se van a llevar nada.”</p>
+<figure class="cena" data-gif="media-en/cientista.gif"><img src="media-en/cientista-parado.jpg" width="640" height="452" loading="lazy" alt="La conversación cambia después de leer el libro correcto."><figcaption>La conversación cambia después de leer el libro correcto.</figcaption></figure>
+<figure class="cena"><img src="media-en/documento.jpg" width="704" height="504" loading="lazy" alt="El Cuaderno de investigación, abierto para leerlo."><figcaption>El Cuaderno de investigación, abierto para leerlo.</figcaption></figure>
+
+<h4>El laboratorio</h4>
+<p>Está en el bosque al oeste de Rosewood. Los guardias <strong>no avisan</strong> y no aceptan rendiciones. Disparan de lejos y disparan bien: un descuido a campo abierto es la muerte. Con la configuración predeterminada son 20 arriba y 24 más abajo, y no se reemplazan.</p>
+<ul>
+<li><strong>Abajo.</strong> Una escalera larga, también vigilada, lleva a cinco pisos, cada uno con guardias y un comandante. Mientras un piso tiene guardias, ningún zombi aparece allí. Sin guardias, el piso deja de estar protegido.</li>
+<li><strong>Puertas cerradas con llave.</strong> Son diez, en las escaleras. Cada comandante lleva una “Llave del laboratorio”, que las abre todas. Registra su cadáver.</li>
+<li><strong>¿Abrir o forzar?</strong> La llave no hace saltar la alarma, y la puerta queda abierta para todos, también para los zombis. Forzar o golpear la puerta alerta a ese piso, y los de más abajo te esperan preparados. Un disparo que no sea suyo también da la alarma.</li>
+<li><strong>Munición.</strong> Hay 2 cajones arriba y 1 en cada piso del laboratorio.</li>
+</ul>
+<figure class="cena"><img src="media/guarda-lab.jpg" width="900" height="560" loading="lazy" alt="Un guardia del laboratorio ya tiene a la jugadora en la mira."><figcaption>Un guardia del laboratorio ya tiene a la jugadora en la mira.</figcaption></figure>
+<figure class="cena"><img src="media-en/mapa.jpg" width="800" height="504" loading="lazy" alt="El mapa anotado con el lugar."><figcaption>El mapa anotado con el lugar.</figcaption></figure>
+
+<h4>Preparar la dosis</h4>
+<ol>
+<li>Lleva los tres papeles: Cuaderno de investigación, Lista de muestras y Protocolo de producción.</li>
+<li>Lleva una muestra de cada tipo: cabeza de mono, cerebro y un feto de cerdo, ternero o cordero.</li>
+<li>Lleva 2 antibióticos y 1 desinfectante, y ten un escalpelo, un mortero y maja y unos guantes quirúrgicos. Las herramientas y los papeles no se gastan.</li>
+<li>Todo vale dentro de la mochila o de cualquier bolsa que lleves. Solo no cuentan la muestra o la medicina en la mano o marcada como favorita, el frasco de desinfectante vacío y los antibióticos dentro de la caja cerrada: abre la caja antes.</li>
+<li>Asegura electricidad en el laboratorio, con la red o un generador.</li>
+<li>Ten Primeros auxilios 8, o lleva a uno de los científicos, si confía en ti.</li>
+<li>En una sala del laboratorio: <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Preparar una dosis de la cura</span>. Deja el ratón sobre la opción para ver la lista entera: en verde lo que tienes, en rojo lo que falta, en amarillo la habilidad que un científico a tu lado puede suplir. Mientras falte algo, la opción sale en gris.</li>
+<li>Espera cerca. Tarda 1 hora de juego con la configuración predeterminada. Un cuadro en la pantalla muestra la barra, el porcentaje y cuánto falta, y dos frascos quedan en la mesa de trabajo.</li>
+<li>Cuando termine, toma de la mesa el “Frasco sin etiqueta” y espera 3 días, hasta que diga “Lista para usar.”</li>
+<li>Usa “Tomar la dosis” en el frasco o, en una persona a tu lado, <span class="menu">Clic derecho en la persona <span aria-hidden="true">›</span> su nombre <span aria-hidden="true">›</span> Dar la dosis</span>.</li></ol>
+<figure class="cena"><img src="media-en/dose-lista.jpg" width="576" height="444" loading="lazy" alt="La lista de la dosis, todo en verde. Lo que llevas en la mochila también cuenta."><figcaption>La lista de la dosis, todo en verde. Lo que llevas en la mochila también cuenta.</figcaption></figure>
+<figure class="cena" data-gif="media-en/dose.gif"><img src="media-en/dose-parado.jpg" width="640" height="446" loading="lazy" alt="La dosis nueva pide confirmación; días después, cura."><figcaption>La dosis nueva pide confirmación; días después, cura.</figcaption></figure>
+
+<p><strong>¿La preparación se detuvo?</strong> “Detenida: sin electricidad” dice el motivo: vuelve a conectar la red o el generador. Lejos del laboratorio también te espera. En los dos casos, continúa donde estaba. El cuadro se arrastra y se cierra; para volver a abrirlo, usa <span class="menu">Clic derecho <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Dosis en preparación: …</span>.</p>
+<p><strong>Ejemplo.</strong> Te muerden con una dosis lista en la mochila. La tomas, y la infección desaparece. Sin una dosis lista, los 3 días de espera suelen ser demasiado tiempo.</p>
+<p class="dica"><strong>Consejo.</strong> Prepara la dosis <strong>antes</strong> de necesitarla. Cura una infección y no protege de la próxima mordedura. Las muestras son pocas: el mundo garantiza al menos 3 dosis. Los oficiales de los clanes a veces tienen muestras sin saber lo que valen.</p>
+</div></details>
+</article>
+</section>
+
+<section id="multi" class="parte">
+<h2>Multijugador</h2>
+<p class="intro">Todos ven a las mismas personas, y cada uno tiene su propia relación con ellas.</p>
+
+<article id="grupo-jogadores" class="mec" data-busca="multijugador multiplayer amigo invitacion lider servidor cooperativo coop">
+<h3>Jugar en grupo</h3>
+<p>Los jugadores pueden formar un grupo con los acompañantes de todos bajo un solo líder.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Acércate a tu amigo, a 15 casillas o menos.</li>
+<li>Clic derecho en él: <span class="menu">PZ Full NPC <span aria-hidden="true">›</span> Invitar a … al grupo</span>. La invitación vale 60 segundos.</li>
+<li>Solo el líder cambia la estrategia y la regla de disparo. También puede “Ceder el liderazgo” o “Sacar del grupo”.</li>
+<li>“Salir del grupo” se lleva a tus acompañantes contigo, y el juego pregunta antes.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en el jugador <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Invitar a … al grupo</span></p>
+</div>
+<div class="midia">
+<p class="sem-cena" data-falta="1"><span>Escena aún sin grabar.</span> Dos jugadores en el mismo grupo, con los acompañantes de los dos.</p>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Tú lideras, y tu amigo trae a su médica. Un “Retroceder” tuyo saca a todo el mundo de la calle al mismo tiempo.</p>
+<p class="dica"><strong>Consejo.</strong> El grupo lleva hasta 8 NPC, con la configuración predeterminada. Los que pasen de ahí siguen solo a su propio líder.</p>
+</article>
+
+<article id="multi-regras" class="mec" data-busca="servidor admin administrador pvp anticheat online conectado ausente">
+<h3>Qué cambia en un servidor</h3>
+<ul>
+<li><strong>Relación por jugador.</strong> La persona que te adora puede odiar a tu amigo.</li>
+<li><strong>Un clan para todos.</strong> Varios jugadores pueden ser del mismo clan, con rangos distintos. Un líder que desaparece durante 30 días abre una votación.</li>
+<li><strong>Dueño ausente.</strong> Por defecto, la base de los jugadores solo puede ser atacada si hay alguien del grupo conectado, y nadie roba en la casa de quien se desconectó. Los plazos de los favores y las amenazas por un robo se detienen mientras estás fuera, y ningún clan va a vengarse a tu casa.</li>
+<li><strong>Rencor por jugador.</strong> El clan se lo cobra a quien lo hizo, y no al amigo que está al lado. Si dos tocan el mismo mueble, sabe quién se quedó con la cosa.</li>
+<li><strong>Asientos del auto.</strong> Todos ven a las mismas personas en los mismos asientos.</li>
+<li><strong>Captura del jugador.</strong> Viene desactivada. Para activarla, el servidor necesita AntiCheatSpeed y AntiCheatNoClip en 4.</li>
+<li><strong>Fuego amigo.</strong> En un servidor sin PvP, un NPC aliado nunca hiere a un jugador.</li>
+<li><strong>Herramientas de prueba.</strong> Solo las usan los administradores.</li>
+</ul>
+<p><strong>Ejemplo.</strong> Sales del servidor el viernes con un favor a medias. El domingo el plazo está como lo dejaste.</p>
+<p class="dica"><strong>Consejo.</strong> Muchos jugadores juntos suman NPC. Si el equipo sufre, baja “NPC activos por jugador”.</p>
+</article>
+</section>
+
+<section id="opcoes" class="parte">
+<h2>Opciones</h2>
+<p class="intro">El mod tiene ajustes en dos lugares: en las opciones del juego, solo para ti, y en las opciones de la partida, para todos.</p>
+
+<article id="opcoes-jogo" class="mec" data-busca="rendimento fps lento lag configuracion teclas cambiar silbato sonido consejos F9">
+<h3>Opciones solo tuyas</h3>
+<p>En <span class="menu">Opciones <span aria-hidden="true">›</span> Mods <span aria-hidden="true">›</span> PZ Full NPC</span>:</p>
+<ul>
+<li><strong>Teclas</strong>: la rueda de órdenes y la ventana del mod ya vienen con tecla. Seguirme, quedarse aquí, retroceder, cambiar la estrategia y el panel de pruebas vienen sin ninguna: elígelas si quieres.</li>
+<li><strong>NPC activos cerca de mí</strong>, de 0 a 60. Con 60, vale el límite de la partida. Surte efecto al aplicar las opciones: los que sobran desaparecen cuando nadie está mirando, menos tus acompañantes.</li>
+<li><strong>Resumen del grupo en pantalla</strong>: muestra u oculta el cuadro.</li>
+<li><strong>Consejos encima del personaje</strong>: pocos consejos, de una línea. Cada uno aparece una sola vez, incluso con otro personaje.</li>
+<li><strong>Sonido en avisos urgentes</strong>: el silbato que suena cuando atacan la base o alguien de los tuyos corre peligro.</li>
+<li><strong>Icono de ánimo junto al nombre</strong>: muestra u oculta el icono.</li>
+</ul>
+<p><strong>Ejemplo.</strong> El juego va a tirones en Louisville. Baja “NPC activos cerca de mí” a 10 y aplica los cambios.</p>
+<p class="dica"><strong>Consejo.</strong> Si <kbd>F9</kbd> o la tecla a la izquierda del 1 ya hacen otra cosa en tu equipo, cámbialas ahí mismo.</p>
+</article>
+
+<article id="opcoes-partida" class="mec" data-busca="sandbox configurar dificultad tranquilo hostil preajuste servidor ajustes">
+<h3>Opciones de la partida</h3>
+<p>Aparecen al crear el mundo, en las páginas “PZ Full NPC”, y en las opciones del servidor. El <strong>Preajuste</strong> resuelve casi todo: Tranquilo tiene menos hostilidad y la mitad de los asaltos, y no toca las bases de los jugadores; Hostil aumenta las dos cosas.</p>
+<details class="mais"><summary>General (5 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Preajuste</td><td data-t="Por defecto">Predeterminado</td><td data-t="Valores">Tranquilo, Predeterminado, Hostil</td><td data-t="Qué cambia">Tranquilo reduce la hostilidad y los asaltos. Hostil aumenta ambos. Los valores de las otras páginas se siguen aplicando.</td></tr>
+<tr><td data-t="Opción">NPC activos por jugador</td><td data-t="Por defecto">20</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Cuántos NPC pueden estar presentes alrededor de cada jugador al mismo tiempo. Los demás esperan a que haya lugar.</td></tr>
+<tr><td data-t="Opción">NPC activos en zonas militares</td><td data-t="Por defecto">40</td><td data-t="Valores">0 a 80</td><td data-t="Qué cambia">El mismo límite, dentro de las áreas militares.</td></tr>
+<tr><td data-t="Opción">Registro detallado</td><td data-t="Por defecto">Desactivado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Escribe mensajes de diagnóstico en la consola. Déjalo desactivado para jugar con normalidad.</td></tr>
+<tr><td data-t="Opción">Herramientas de prueba</td><td data-t="Por defecto">Desactivado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Un panel para crear NPC, cambiar relaciones, controlar los clanes y el tiempo, y provocar eventos. En un servidor, solo pueden usarlo los administradores.</td></tr>
+</tbody></table></div></details>
+<details class="mais"><summary>Población (4 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Errantes iniciales</td><td data-t="Por defecto">60</td><td data-t="Valores">0 a 300</td><td data-t="Qué cambia">Personas sin clan repartidas por el mapa cuando empieza el mundo.</td></tr>
+<tr><td data-t="Opción">Tope de errantes</td><td data-t="Por defecto">0</td><td data-t="Valores">0 a 400</td><td data-t="Qué cambia">Las llegadas se detienen en este número. 0 usa el número inicial.</td></tr>
+<tr><td data-t="Opción">Días entre llegadas</td><td data-t="Por defecto">2</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Cada tantos días llega una persona nueva por las afueras de un pueblo. 0 desactiva las llegadas.</td></tr>
+<tr><td data-t="Opción">Eventos de llegada</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">De vez en cuando aparecen pequeños grupos que huyen.</td></tr>
+</tbody></table></div></details>
+<details class="mais"><summary>Clanes (15 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Formación de clanes</td><td data-t="Por defecto">Por fecha del brote</td><td data-t="Valores">Por fecha del brote, Por fases, desde cero, Desde el inicio</td><td data-t="Qué cambia">Por fecha: cuentan los días desde el brote, así que una partida tardía ya empieza con clanes. Por fases: siempre empieza sin ninguno. Desde el inicio: todos existen a la vez.</td></tr>
+<tr><td data-t="Opción">Primer día de formación</td><td data-t="Por defecto">7</td><td data-t="Valores">0 a 365</td><td data-t="Qué cambia">Ningún clan se forma antes de este día.</td></tr>
+<tr><td data-t="Opción">Último día de formación</td><td data-t="Por defecto">60</td><td data-t="Valores">0 a 730</td><td data-t="Qué cambia">Para este día ya se han formado todos los clanes iniciales.</td></tr>
+<tr><td data-t="Opción">Mínimo de clanes, pueblos pequeños</td><td data-t="Por defecto">0</td><td data-t="Valores">0 a 20</td><td data-t="Qué cambia">Vale para el conjunto de los pueblos de este tamaño.</td></tr>
+<tr><td data-t="Opción">Máximo de clanes, pueblos pequeños</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 20</td><td data-t="Qué cambia">Vale para el conjunto de los pueblos de este tamaño.</td></tr>
+<tr><td data-t="Opción">Mínimo de clanes, pueblos medianos</td><td data-t="Por defecto">2</td><td data-t="Valores">0 a 20</td><td data-t="Qué cambia">Vale para el conjunto de los pueblos de este tamaño.</td></tr>
+<tr><td data-t="Opción">Máximo de clanes, pueblos medianos</td><td data-t="Por defecto">4</td><td data-t="Valores">0 a 20</td><td data-t="Qué cambia">Vale para el conjunto de los pueblos de este tamaño.</td></tr>
+<tr><td data-t="Opción">Mínimo de clanes, Louisville</td><td data-t="Por defecto">3</td><td data-t="Valores">0 a 20</td><td data-t="Qué cambia">Vale para el conjunto de los pueblos de este tamaño.</td></tr>
+<tr><td data-t="Opción">Máximo de clanes, Louisville</td><td data-t="Por defecto">5</td><td data-t="Valores">0 a 20</td><td data-t="Qué cambia">Vale para el conjunto de los pueblos de este tamaño.</td></tr>
+<tr><td data-t="Opción">Mínimo de personas por clan, pueblos pequeños</td><td data-t="Por defecto">4</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Miembros de cada clan cuando se forma.</td></tr>
+<tr><td data-t="Opción">Máximo de personas por clan, pueblos pequeños</td><td data-t="Por defecto">6</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Miembros de cada clan cuando se forma.</td></tr>
+<tr><td data-t="Opción">Mínimo de personas por clan, pueblos medianos</td><td data-t="Por defecto">6</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Miembros de cada clan cuando se forma.</td></tr>
+<tr><td data-t="Opción">Máximo de personas por clan, pueblos medianos</td><td data-t="Por defecto">12</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Miembros de cada clan cuando se forma.</td></tr>
+<tr><td data-t="Opción">Mínimo de personas por clan, Louisville</td><td data-t="Por defecto">10</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Miembros de cada clan cuando se forma.</td></tr>
+<tr><td data-t="Opción">Máximo de personas por clan, Louisville</td><td data-t="Por defecto">20</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Miembros de cada clan cuando se forma.</td></tr>
+</tbody></table></div></details>
+<details class="mais"><summary>Conflicto (6 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Multiplicador de hostilidad</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 3</td><td data-t="Qué cambia">Con qué facilidad la gente decide atacar.</td></tr>
+<tr><td data-t="Opción">Multiplicador de asaltos</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Con qué frecuencia los clanes se atacan entre sí. 0 desactiva los asaltos.</td></tr>
+<tr><td data-t="Opción">Aviso máximo de asalto, en días</td><td data-t="Por defecto">3</td><td data-t="Valores">1 a 7</td><td data-t="Qué cambia">Un asalto a la base de un jugador siempre da señales antes, desde un día hasta este número.</td></tr>
+<tr><td data-t="Opción">Asaltos a bases de jugadores</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Los clanes pueden atacar las bases de los jugadores.</td></tr>
+<tr><td data-t="Opción">Proteger a dueños ausentes</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Multijugador: la base de un jugador solo es atacada mientras haya alguien del grupo conectado.</td></tr>
+<tr><td data-t="Opción">Días para tomar un sector</td><td data-t="Por defecto">3</td><td data-t="Valores">1 a 30</td><td data-t="Qué cambia">Cuánto tiempo debe mantener el vencedor un sector antes de que cambie de dueño.</td></tr>
+</tbody></table></div></details>
+<details class="mais"><summary>Jugador (3 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Acompañantes por jugador</td><td data-t="Por defecto">3</td><td data-t="Valores">0 a 10</td><td data-t="Qué cambia">Cuántos NPC pueden seguir a cada jugador.</td></tr>
+<tr><td data-t="Opción">Clanes de jugadores</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Los jugadores pueden fundar clanes y unirse a ellos.</td></tr>
+<tr><td data-t="Opción">Velocidad del prestigio</td><td data-t="Por defecto">1</td><td data-t="Valores">0,1 a 10</td><td data-t="Qué cambia">Con qué rapidez se gana prestigio dentro de un clan.</td></tr>
+</tbody></table></div></details>
+<details class="mais"><summary>Comportamiento (28 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Inteligencia media</td><td data-t="Por defecto">5</td><td data-t="Valores">0 a 10</td><td data-t="Qué cambia">De 0 a 10. La gente inteligente evalúa mejor el peligro: tiene en cuenta salidas, munición, ruido y cobertura. Se aplica a las personas creadas a partir de ahora.</td></tr>
+<tr><td data-t="Opción">Frecuencia de errores</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 3</td><td data-t="Qué cambia">Con qué frecuencia la gente se equivoca al juzgar una situación. 0 desactiva los errores.</td></tr>
+<tr><td data-t="Opción">Mínimo de rasgos buenos</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Los rasgos de la profesión no cuentan. Se aplica a las personas creadas a partir de ahora.</td></tr>
+<tr><td data-t="Opción">Máximo de rasgos buenos</td><td data-t="Por defecto">2</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Los rasgos de la profesión no cuentan. Se aplica a las personas creadas a partir de ahora.</td></tr>
+<tr><td data-t="Opción">Mínimo de rasgos malos</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Se aplica a las personas creadas a partir de ahora.</td></tr>
+<tr><td data-t="Opción">Máximo de rasgos malos</td><td data-t="Por defecto">2</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Se aplica a las personas creadas a partir de ahora.</td></tr>
+<tr><td data-t="Opción">Rasgos limitantes, en %</td><td data-t="Por defecto">5</td><td data-t="Valores">0 a 100</td><td data-t="Qué cambia">Probabilidad de que una persona sea sorda o analfabeta, o tenga miedo a la sangre, a los lugares abiertos o a los cerrados. 0 los desactiva.</td></tr>
+<tr><td data-t="Opción">Velocidad para conocer a la gente</td><td data-t="Por defecto">1</td><td data-t="Valores">0,1 a 10</td><td data-t="Qué cambia">Con qué rapidez la gente te deja ver cómo es: habilidades, miedos, lealtad.</td></tr>
+<tr><td data-t="Opción">NPC por grupo</td><td data-t="Por defecto">8</td><td data-t="Valores">1 a 30</td><td data-t="Qué cambia">Con varios jugadores en un grupo, los que pasen de este número siguen solo a su propio líder.</td></tr>
+<tr><td data-t="Opción">Errantes en grupo, en %</td><td data-t="Por defecto">33</td><td data-t="Valores">0 a 100</td><td data-t="Qué cambia">Cuántos errantes viajan en grupos de 2 a 4. 0 desactiva los grupos. El número de personas no cambia.</td></tr>
+<tr><td data-t="Opción">Los acompañantes se unen al clan</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Cuando un jugador funda un clan o se une a uno, sus acompañantes se unen también.</td></tr>
+<tr><td data-t="Opción">Recordar al personaje nuevo</td><td data-t="Por defecto">Desactivado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Cuando un jugador muere, el personaje nuevo conserva los acompañantes, las relaciones y los conocidos del anterior.</td></tr>
+<tr><td data-t="Opción">Ruido de los NPC</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 3</td><td data-t="Qué cambia">Desde qué distancia los disparos y pasos de los NPC atraen zombis. 0 lo desactiva.</td></tr>
+<tr><td data-t="Opción">Fuego amigo</td><td data-t="Por defecto">Todos</td><td data-t="Valores">Desactivado, Solo entre NPC, Todos</td><td data-t="Qué cambia">Quién puede resultar herido por un disparo al estar en la línea de fuego. En un servidor sin PvP, los NPC aliados nunca hieren a los jugadores.</td></tr>
+<tr><td data-t="Opción">NPC en una pelea de clanes</td><td data-t="Por defecto">30</td><td data-t="Valores">0 a 80</td><td data-t="Qué cambia">Límite de NPC presentes mientras dura una pelea de clanes, repartido entre los dos bandos. Los demás llegan en oleadas. Nunca baja del límite normal.</td></tr>
+<tr><td data-t="Opción">Psicología</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Estrés, tristeza, aburrimiento, pánico e ira, con los mismos efectos que sufre el jugador.</td></tr>
+<tr><td data-t="Opción">Frecuencia de las crisis</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Con qué frecuencia alguien bajo presión se derrumba. 0 desactiva las crisis.</td></tr>
+<tr><td data-t="Opción">Robo por crisis</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Una persona en crisis puede robarle al grupo.</td></tr>
+<tr><td data-t="Opción">Abandono por crisis</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Una persona en crisis puede irse definitivamente, aunque siempre da señales antes.</td></tr>
+<tr><td data-t="Opción">Prisioneros</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Quienes se rinden pueden ser atados y retenidos, por jugadores y por clanes.</td></tr>
+<tr><td data-t="Opción">Captura del jugador (un jugador)</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Un clan puede retener a un jugador que se rinda, hasta 12 horas de juego.</td></tr>
+<tr><td data-t="Opción">Captura del jugador (multijugador)</td><td data-t="Por defecto">Desactivado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Un clan puede retener a un jugador que se rinda, hasta 3 horas de juego. Requiere las opciones del servidor AntiCheatSpeed y AntiCheatNoClip en 4 (desactivadas), porque el jugador es trasladado a la base.</td></tr>
+<tr><td data-t="Opción">Frecuencia con que vienen a hablar</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 5</td><td data-t="Qué cambia">Multiplica el límite diario de conversaciones y saludos. 0 los desactiva, salvo los avisos de peligro y las peticiones de alguien cuya vida corre peligro.</td></tr>
+<tr><td data-t="Opción">Te saludan</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">La gente que te conoce te saluda con la mano cuando pasas y comenta lo que haces.</td></tr>
+<tr><td data-t="Opción">Piden ayuda y favores</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">La gente con una necesidad real te pide algo.</td></tr>
+<tr><td data-t="Opción">Ofrecen intercambios</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">La gente a la que le sobra algo ofrece un intercambio.</td></tr>
+<tr><td data-t="Opción">Dan pistas</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">La gente te habla de lugares que ha visto y los marca en tu mapa.</td></tr>
+<tr><td data-t="Opción">Robo en casas de jugadores</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Una persona codiciosa o hambrienta puede robar hasta 3 objetos de la casa de un jugador, como máximo una vez por semana. Nunca mientras el dueño esté fuera del servidor.</td></tr>
+</tbody></table></div></details>
+<details class="mais"><summary>Historia (8 opciones)</summary>
+<div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Valores</th><th scope="col">Qué cambia</th></tr></thead><tbody>
+<tr><td data-t="Opción">Historia</td><td data-t="Por defecto">Activado</td><td data-t="Valores">Activado o desactivado</td><td data-t="Qué cambia">Personajes importantes, documentos, transmisiones de radio y el campamento militar.</td></tr>
+<tr><td data-t="Opción">Soldados en el campamento militar</td><td data-t="Por defecto">40</td><td data-t="Valores">0 a 80</td><td data-t="Qué cambia">Guarnición fija del Knox Boundary Camp. Los soldados muertos no se reemplazan. Se fija cuando el mundo se abre por primera vez con el mod.</td></tr>
+<tr><td data-t="Opción">Guardias en el laboratorio</td><td data-t="Por defecto">20</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">La unidad secreta. No da avisos y no se reemplaza.</td></tr>
+<tr><td data-t="Opción">Horas para preparar una dosis</td><td data-t="Por defecto">1</td><td data-t="Valores">0 a 24</td><td data-t="Qué cambia">Horas de juego en el laboratorio, con electricidad y con alguien cerca. 0 es instantáneo. El cambio también se aplica a una dosis que ya se esté preparando.</td></tr>
+<tr><td data-t="Opción">Guardias en el subsuelo del laboratorio</td><td data-t="Por defecto">24</td><td data-t="Valores">0 a 60</td><td data-t="Qué cambia">Apostados en todos los pisos por debajo del laboratorio, además de los guardias de arriba. Mientras quedan guardias en un piso, sus puertas siguen cerradas con llave y no aparecen zombis allí. Se fija cuando el mundo se abre por primera vez con el mod.</td></tr>
+<tr><td data-t="Opción">Días para que madure una dosis</td><td data-t="Por defecto">3</td><td data-t="Valores">0 a 30</td><td data-t="Qué cambia">Una dosis solo hace efecto después de este tiempo. Con la mortalidad por infección del juego en Instantáneo, la cura no sirve.</td></tr>
+<tr><td data-t="Opción">Dosis garantizadas</td><td data-t="Por defecto">3</td><td data-t="Valores">0 a 30</td><td data-t="Qué cambia">En el mundo existe materia prima para al menos esta cantidad de dosis.</td></tr>
+<tr><td data-t="Opción">Nivel de Primeros auxilios para la cura</td><td data-t="Por defecto">8</td><td data-t="Valores">0 a 10</td><td data-t="Qué cambia">Necesario para elaborar una dosis sin un científico vivo.</td></tr>
+</tbody></table></div></details>
+
+<p><strong>Ejemplo.</strong> Para una partida solo de convivencia: Preajuste “Tranquilo”, “Multiplicador de asaltos” en 0 y “Prisioneros” desactivado.</p>
+<p class="dica"><strong>Consejo.</strong> En una partida nueva con poca gente a la vista, sube “Errantes iniciales” antes de tocar “NPC activos por jugador”.</p>
+</article>
+
+<article id="ferramentas" class="mec" data-busca="admin debug crear probar panel pruebas">
+<h3>Herramientas de prueba</h3>
+<p>Un panel para probar el mod sin esperar: crear personas, cambiar relaciones, fundar clanes, adelantar días y provocar eventos.</p>
+<div class="corpo"><div>
+<h4>Cómo hacerlo</h4>
+<ol>
+<li>Activa “Herramientas de prueba” en las opciones de la partida.</li>
+<li>En el juego, usa <span class="menu">Clic derecho en el suelo <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Herramientas de prueba</span>. Si prefieres una tecla, elige una en las opciones del mod.</li>
+<li>Elige la pestaña: Crear, NPC cercanos, Clanes y guerra o Tiempo e historia.</li>
+<li>Elige una persona en la lista y usa los botones.</li>
+</ol>
+<p class="onde"><strong>Tecla o menú:</strong> <span class="menu">Clic derecho en el suelo <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Herramientas de prueba</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/ferramentas.gif"><img src="media-en/ferramentas-parado.jpg" width="800" height="456" loading="lazy" alt="El panel crea personas y abre la ficha de una de ellas."><figcaption>El panel crea personas y abre la ficha de una de ellas.</figcaption></figure>
+</div>
+</div>
+<p><strong>Ejemplo.</strong> Quieres practicar las órdenes. Creas dos acompañantes y un enemigo, practicas y después usas “Eliminar”.</p>
+<p class="dica"><strong>Consejo.</strong> Haz esto en una partida de práctica. Lo que el panel cambia queda guardado en el mundo.</p>
+</article>
+
+<article id="duvidas" class="mec" data-busca="problema ayuda no funciona duda preguntas frecuentes faq">
+<h3>Cuando algo no sale como esperabas</h3>
+<dl class="duvidas">
+<dt>No veo a nadie en el mapa.</dt><dd>Son 60 errantes en todo el mapa, con la configuración predeterminada. Recorre las ciudades de día, sigue los disparos y pregunta novedades a quien encuentres.</dd>
+<dt>Mi acompañante no obedece.</dt><dd>Lee lo que responde. Puede ser una herida, hambre, sueño, miedo o falta de confianza. “Nadie te oyó.” quiere decir que estás demasiado lejos.</dd>
+<dt>¿Cómo le doy comida a alguien?</dt><dd>Con el trueque: “Hagamos un trueque.”, pon la comida de tu lado y haz clic en “Proponer”. <a href="#trocar">Mira el trueque</a>.</dd>
+<dt>Nadie subió al auto.</dt><dd>Detente del todo y espera. La persona tiene que estar en “Seguirme” y debe haber un asiento libre. Mira los lugares ocupados en <a href="#carro">Cambiar de asiento</a>.</dd>
+<dt>La tecla K ya no abre la ventana del grupo.</dt><dd>Ahora es <kbd>F9</kbd>, que también abre el Clan y los Favores y pistas. Si ya usabas otra tecla, te sigue sirviendo.</dd>
+<dt>Un aviso desapareció antes de que lo leyera.</dt><dd>Está en la pestaña <a href="#avisos">Avisos</a> del chat.</dd>
+<dt>Mis acompañantes se sentaron en medio del camino.</dt><dd>Te quedaste quieto y lo aprovecharon. <a href="#parada">Basta con caminar</a>.</dd>
+<dt>El nombre desapareció de encima de la cabeza.</dt><dd>Solo aparece a 9 casillas o menos, y solo el de las personas que ya conoces.</dd>
+<dt>Un clan ya no me habla, o me ataca al verme.</dt><dd>Te guarda rencor, o es aliado de quien te lo guarda. Los <a href="#avisos">Avisos</a> dicen el motivo. <a href="#rancor">Mira cómo hacer las paces</a>.</dd>
+<dt>La persona no quiere comprar lo que ofrezco.</dt><dd>Si la línea dice “les sobra”, su clan ya tiene demasiado. Si dice “(se lo llevaron de aquí)”, la cosa es suya.</dd>
+<dt>Todavía no hay clanes.</dt><dd>El primero surge a partir del día 7. Cambia “Formación de clanes” a “Desde el inicio” si los quieres todos desde el principio.</dd>
+<dt>Morí. ¿Qué pasa con mis amigos?</dt><dd>El personaje nuevo es un extraño para ellos, a menos que la opción “Recordar al personaje nuevo” esté activada. El rencor de los clanes también termina ahí; con esa opción activada, queda la desconfianza.</dd>
+</dl>
+</article>
+</section>
+
+<footer>
+<p>Las escenas vienen de grabaciones de prueba del mod, y algunas son de versiones anteriores. Si la imagen y el texto no coinciden, vale el texto.</p>
+</footer>
+</main>
+</div>
+<script src="js/tutorial.js"></script>
+</body>
+</html>

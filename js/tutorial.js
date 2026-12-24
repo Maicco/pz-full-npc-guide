@@ -29,7 +29,18 @@
       nada: (t) => "Nothing found for “" + t + "”. Try a single word, like “radio” or “prisoner”.",
       achados: (n, t) => (n === 1 ? "1 topic" : n + " topics") + " for “" + t + "”.", spoiler: " There is a match inside the spoiler warning.",
     },
-  }[raiz.lang.startsWith("en") ? "en" : "pt"];
+    es: {
+      temas: { auto: "auto", light: "claro", dark: "oscuro" },
+      parar: "Parar", tocar: "Reproducir", pararCena: "Parar la escena: ", tocarCena: "Reproducir la escena: ",
+      lados: ["hacia arriba", "hacia arriba y a la derecha", "hacia la derecha", "hacia abajo y a la derecha", "hacia abajo", "hacia abajo y a la izquierda", "hacia la izquierda", "hacia arriba y a la izquierda"],
+      empurre: (lado, roda) => "Mueve el ratón " + lado + (roda ? ", en la rueda “" + roda + "”." : "."),
+      aperto: "En un apuro. ", quando: "Cuándo usarla. ", voltar: "Volver una rueda", abrir: "Abrir esta rueda",
+      roda: (nome) => "Rueda de órdenes: " + nome + ". Usa las flechas para girar y Enter para abrir otra rueda.",
+      soUm: "A quién: solo Ebony. Cambiar a todos", aTodos: "A quién: todos. Cambiar a una sola persona", todos: "Todos (3)", trocar: "cambiar",
+      nada: (t) => "No se encontró nada para “" + t + "”. Prueba con una sola palabra, como “radio” o “prisionero”.",
+      achados: (n, t) => (n === 1 ? "1 tema" : n + " temas") + " para “" + t + "”.", spoiler: " Hay un resultado dentro del aviso de spoiler.",
+    },
+  }[["en", "es"].find((l) => raiz.lang.startsWith(l)) || "pt"];
 
   // ---------- tema: automatico, claro, escuro ----------
   const TEMAS = ["auto", "light", "dark"];
@@ -239,8 +250,7 @@
     $$("#indice > ul > li").forEach((li) => li.classList.toggle("aberta", li === topo));
   };
   // Trocar de idioma mantem o assunto que se estava lendo.
-  const idioma = $("#idioma");
-  if (idioma) idioma.addEventListener("click", () => { idioma.hash = atual || ""; });
+  for (const ligacao of $$("#idioma a")) ligacao.addEventListener("click", () => { ligacao.hash = atual || ""; });
   let pedido = 0;
   addEventListener("scroll", () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; seguir(); }); }, { passive: true });
   seguir();

@@ -14,7 +14,7 @@
 <img src="media/capa.jpg" width="1600" height="736" alt="A base with a vegetable garden and a hedge, with armed people on the sidewalk.">
 <div class="titulo">
 <h1>PZ Full NPC Guide</h1>
-<p>How to meet the people of Knox, travel with them, live in a clan and survive the war. Version 0.9.0, for Project Zomboid Build 42.</p>
+<p>How to meet the people of Knox, travel with them, live in a clan and survive the war. Version 0.10.0, for Project Zomboid Build 42.</p>
 </div>
 </header>
 <div class="barra" id="barra">
@@ -23,7 +23,7 @@
 <label for="busca" class="so-leitor">Search the guide</label>
 <input id="busca" type="search" placeholder="Search the guide" autocomplete="off" enterkeyhint="search">
 </div>
-<a class="botao" id="idioma" href="index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português"><span class="longo">Português</span><span class="curto">PT</span></a>
+<nav class="idiomas" id="idioma" aria-label="Language"><a href="index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a><a href="en.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a href="es.html" hreflang="es" lang="es" aria-label="Español">ES</a></nav>
 <button type="button" class="botao" id="tema" title="Change the theme: automatic, light or dark"><span class="longo">Theme:&nbsp;</span><span id="tema-nome">auto</span></button>
 </div>
 <div class="folha">
@@ -50,6 +50,7 @@
 <li><a href="#favores">When they come to you</a></li>
 <li><a href="#assalto">Robbery on the street</a></li>
 <li><a href="#dia-a-dia">Life goes on without you</a></li>
+<li><a href="#descanso">Beds, couches and chairs</a></li>
 <li><a href="#humor">Moods and crises</a></li>
 </ul></li>
 <li><a href="#companheiros">Traveling with companions</a>
@@ -66,6 +67,8 @@
 <li><a href="#perigo">Fighting, healing and surviving</a>
 <ul>
 <li><a href="#combate">Fighting beside them and against them</a></li>
+<li><a href="#pontaria">Aiming and ammo</a></li>
+<li><a href="#fogo">Fire</a></li>
 <li><a href="#exame">Examining and treating</a></li>
 <li><a href="#mordido">When someone gets bitten</a></li>
 <li><a href="#render">Making someone surrender</a></li>
@@ -88,6 +91,7 @@
 <li><a href="#entrar">Joining a clan</a></li>
 <li><a href="#prestigio">Ranks and prestige</a></li>
 <li><a href="#deposito">The stockpile belongs to everyone</a></li>
+<li><a href="#rancor">Grudges and revenge</a></li>
 <li><a href="#fundar">Founding your own clan</a></li>
 <li><a href="#funcoes">Jobs and areas</a></li>
 <li><a href="#lideranca">Votes and betrayal</a></li>
@@ -151,6 +155,7 @@
 <p class="dica"><strong>Tip.</strong> Early in a save, almost everyone is a wanderer, alone or in a group of 2 to 4. Clans appear between day 7 and day 60, with the default settings.</p>
 </article>
 </section>
+
 <section id="teclas" class="parte">
 <h2>Keys and controls</h2>
 <p class="intro">The mod uses only two keys by default: the order wheel and <kbd>F9</kbd>. You can change them in <span class="menu">Options <span aria-hidden="true">›</span> Mods <span aria-hidden="true">›</span> PZ Full NPC</span>. The keys for the emotes wheel and the shout belong to the game itself.</p>
@@ -189,6 +194,7 @@
 <p class="dica"><strong>Tip.</strong> “Freeze” followed by “Move Out” makes everyone attack together, without a word.</p>
 </article>
 </section>
+
 <section id="pessoas" class="parte">
 <h2>Getting to know people</h2>
 <p class="intro">Each person decides on their own whether to talk, distrust you or attack. What you do around them matters, and they remember it.</p>
@@ -225,7 +231,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Talk</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/conversa.gif"><img src="media/conversa-parado.jpg" width="800" height="450" loading="lazy" alt="“Who are you?” replaces “Stranger” with the name."><figcaption>“Who are you?” replaces “Stranger” with the name.</figcaption></figure>
+<figure class="cena" data-gif="media-en/conversa.gif"><img src="media-en/conversa-parado.jpg" width="800" height="450" loading="lazy" alt="“Who are you?” replaces “Stranger” with the name."><figcaption>“Who are you?” replaces “Stranger” with the name.</figcaption></figure>
 </div>
 </div>
 <ul>
@@ -252,11 +258,11 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Notices</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/avisos.jpg" width="432" height="244" loading="lazy" alt="The Notices tab: urgent in red, important in yellow."><figcaption>The Notices tab: urgent in red, important in yellow.</figcaption></figure>
+<figure class="cena"><img src="media-en/avisos.jpg" width="432" height="244" loading="lazy" alt="The Notices tab: urgent in red, important in yellow."><figcaption>The Notices tab: urgent in red, important in yellow.</figcaption></figure>
 </div>
 </div>
 <ul>
-<li><strong>In red, with a whistle</strong>: urgent. Your base is under attack, one of your people is calling for help or you are being robbed. Only you hear the whistle.</li>
+<li><strong>In red, with a whistle</strong>: urgent. Your base is under attack, someone is on the way to your house to settle the score, one of your people is calling for help or you are being robbed. Only you hear the whistle.</li>
 <li><strong>In yellow</strong>: important, but you have time to think.</li>
 <li><strong>Only in the tab</strong>: everything else, which doesn't need to cover the screen.</li>
 </ul>
@@ -264,29 +270,30 @@
 <p class="dica"><strong>Tip.</strong> Notices belong to your character and are erased when you leave the game. You can turn off the whistle in the mod options, under “Sound on urgent notices”.</p>
 </article>
 
-<article id="relacao" class="mec" data-busca="relationship friendship trust like likes hate hates gift give food bandage reputation">
+<article id="relacao" class="mec" data-busca="relationship friendship trust like likes hate hates gift give food feed hungry hunger bandage reputation">
 <h3>Gaining and losing trust</h3>
 <p>The relationship goes from 0 to 10 and shows up as words in the conversation: Hates you, Distrusts you, Neutral, Likes you and Trusts you. Almost everything in the mod depends on it.</p>
 <div class="corpo"><div>
 <h4>How to do it</h4>
 <ol>
-<li>Give food to people who are hungry: the reply “Give food: …” tells you which item leaves your bag.</li>
+<li>Give food to people who are hungry, through a <a href="#trocar">trade</a>: choose “Let's trade.”, put the food on your side, ask for nothing and click “Propose”.</li>
 <li>Treat wounds: with a bandage in your bag, “Treat the wound: …”.</li>
 <li>Keep your promises and fight at their side.</li>
-<li>Avoid threatening, hitting, stealing and leaving favors half done.</li>
+<li>Avoid threatening, hitting, stealing and leaving favors half done. If the person belongs to a clan, <a href="#rancor">the whole clan remembers</a>.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> Replies in the conversation</p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/conversa-nova.jpg" width="432" height="244" loading="lazy" alt="The chat: at the top, what the person thinks of you; at the bottom, the replies."><figcaption>The chat: at the top, what the person thinks of you; at the bottom, the replies.</figcaption></figure>
+<figure class="cena"><img src="media-en/conversa-nova.jpg" width="432" height="244" loading="lazy" alt="The chat: at the top, what the person thinks of you; at the bottom, the replies."><figcaption>The chat: at the top, what the person thinks of you; at the bottom, the replies.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You bandage a stranger's arm and the relationship goes up a full point. A threat with “Hand over your things.” takes away two.</p>
+<p>People who are hungry, or almost out of food, accept a gift even from someone they don't trust. The answer is “Thank you. I really needed to eat.”, and the relationship goes up more than with any other gift.</p>
 <p>Nothing is handed over behind your back: every reply that uses up something of yours shows the item's name. If your bag changes before you click, nothing is given and the list refreshes.</p>
 <p class="dica"><strong>Tip.</strong> Witnesses count too. Threatening someone in front of their friends hurts you with all of them.</p>
 </article>
 
-<article id="ficha" class="mec" data-busca="stats attributes skills traits lie lying occupation profession job past background family origin likes loss character sheet info">
+<article id="ficha" class="mec" data-busca="stats attributes skills traits lie lying occupation profession job past background family origin likes loss character sheet info training">
 <h3>A person's stats</h3>
 <p>The stats window gathers what you know: occupation, traits, skills and way of being. It fills in little by little, in five levels: Stranger, Introduced, Acquaintance, Friend and Trust.</p>
 <div class="corpo"><div>
@@ -300,34 +307,54 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Check stats</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/ficha.jpg" width="464" height="478" loading="lazy" alt="An acquaintance's stats: what he told you, what you saw and what you don't know yet."><figcaption>An acquaintance's stats: what he told you, what you saw and what you don't know yet.</figcaption></figure>
+<figure class="cena"><img src="media-en/ficha.jpg" width="518" height="526" loading="lazy" alt="An acquaintance's stats: what he told you, what you saw and what you don't know yet."><figcaption>An acquaintance's stats: what he told you, what you saw and what you don't know yet.</figcaption></figure>
 </div>
 </div>
+<p><strong>Training.</strong> As soon as the person introduces themselves, the “Training” line says whether they are a civilian, police or security, an army veteran or an active soldier. It is a good hint of <a href="#pontaria">how well they shoot</a>.</p>
 <p><strong>The past.</strong> Each person has a story, which doesn't change from one conversation to the next and shows up in their stats as they come to trust you: first where they are from, then their family and something they like, and only for a friend what they lost and what they still want from life.</p>
 <p><strong>Example.</strong> Dudley says he is a good shot. His stats show “(so he says)”. After you see him land a few shots, that note disappears from the skill.</p>
 <p class="dica"><strong>Tip.</strong> People can lie about what they know how to do, but never about the past. Watching someone work or fight from up to 15 tiles away is the surest proof.</p>
 </article>
 
-<article id="trocar" class="mec" data-busca="trade trading barter negotiate buy sell shop deal propose offer price value">
+<article id="trocar" class="mec" data-busca="trade trading barter negotiate buy sell shop deal propose offer price value give food gift stock stockpile supplies surplus plenty grayed out backpack rank">
 <h3>Trading</h3>
-<p>There are no fixed prices: each person values what they are short on. On the left is what you offer and how much it is worth to them; on the right, what they have and how much they ask for it.</p>
+<p>There are no fixed prices: each person values what they are short on. On the left is what you offer and how much it is worth to them; on the right, what they have and how much they ask for it. This is also how you give food.</p>
 <div class="corpo"><div>
 <h4>How to do it</h4>
 <ol>
-<li>In the conversation, choose “Let's trade.” The person needs to have something to sell and not distrust you too much.</li>
+<li>In the conversation, choose “Let's trade.” The person needs to have something to sell and not distrust you too much. Hungry people open the trade anyway, just to receive.</li>
 <li>Click your items and theirs to add them to the offer. A right-click takes them out, and Shift moves the whole stack. In a stack, the value shown is for a single unit.</li>
 <li>While it isn't enough, the button tells you how much is missing, like “Short 3.8”. When it changes to “Propose”, click it.</li>
+<li>To give something, add items only on your side and click “Propose”.</li>
 <li>“Clear” starts the offer over. The chat disappears during the trade and comes back when it ends.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Conversation <span aria-hidden="true">›</span> Let's trade. <span aria-hidden="true">›</span> Propose</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/troca.gif"><img src="media/troca-parado.jpg" width="640" height="408" loading="lazy" alt="First the weak offer is refused; then, “Deal.”"><figcaption>First the weak offer is refused; then, “Deal.”</figcaption></figure>
+<figure class="cena" data-gif="media-en/troca.gif"><img src="media-en/troca-parado.jpg" width="640" height="408" loading="lazy" alt="First the weak offer is refused; then, “Deal.”"><figcaption>First the weak offer is refused; then, “Deal.”</figcaption></figure>
 </div>
 </div>
+<ul>
+<li><strong>Everything you carry shows up</strong>, including what is in your backpack and other bags. Anything you are wearing or holding, marked as a favorite or already partly eaten is left out.</li>
+<li><strong>People in a clan think about the base's stockpile.</strong> What is short there is worth more, what is plentiful is worth less, and each extra unit is worth less than the one before. When there is far too much of something, the line is grayed out: “have plenty”. A wanderer only thinks about their own backpack.</li>
+<li><strong>What belongs to the clan can't pay the clan.</strong> The line says “(taken from here)”, “(belongs to the clan)” or “(taken from an ally)”. Trying to sell what you <a href="#deposito">took from the base</a> gives the theft away.</li>
+<li><strong>A grayed-out line</strong> can't be traded. Click it to read why.</li>
+</ul>
+<h4>Buying from a clan's stockpile</h4>
+<p>At the base, clan members also sell on the clan's behalf. The window separates “What they carry” from “From …'s stock”, and what you pay for that part goes to the storage. The rank of the person you trade with decides what they can sell:</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Rank</th><th scope="col">What they sell from the stockpile</th></tr></thead><tbody>
+<tr><td data-t="Rank">Recruit</td><td data-t="What they sell from the stockpile">Nothing. Only what they carry.</td></tr>
+<tr><td data-t="Rank">Member</td><td data-t="What they sell from the stockpile">A little of the day's surplus: food and materials.</td></tr>
+<tr><td data-t="Rank">Officer</td><td data-t="What they sell from the stockpile">A larger share, bandages and ammo included.</td></tr>
+<tr><td data-t="Rank">Leader</td><td data-t="What they sell from the stockpile">All of the surplus, weapons included.</td></tr>
+</tbody></table></div>
+<p>There is a single surplus per day for the whole clan: trading with one person after another doesn't get you more. If you see “tomorrow”, come back the next day. In your own clan this doesn't exist: there, each person takes their share from the storage.</p>
+<p>To find out what to bring, ask “How are your supplies?”. Anyone who doesn't distrust you tells you what is missing; anyone who likes you also tells you what they have plenty of.</p>
 <p><strong>Example.</strong> A claw hammer is worth 18.7 to him, and the two bandages cost 9.9. You offer the hammer for one bandage and hear “Deal.”</p>
 <p class="dica"><strong>Tip.</strong> People who like you charge less and greedy people charge more. Nobody sells the weapon they are using.</p>
 </article>
+
 <article id="novidades" class="mec" data-busca="news rumor tip tips clue map mark marker lie liar fake ambush trap">
 <h3>News, tips and lies</h3>
 <p>People tell you what they have seen: food in a building, a car in one piece, a horde, a clan's base. A tip can become a mark on your map. Some are lies, and some lies lead to an ambush.</p>
@@ -342,7 +369,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Conversation <span aria-hidden="true">›</span> Heard anything lately? <span aria-hidden="true">›</span> Mark it on my map.</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/novidades.gif"><img src="media/novidades-parado.jpg" width="640" height="432" loading="lazy" alt="The tip becomes a mark on the map, and the list of tips shows it."><figcaption>The tip becomes a mark on the map, and the list of tips shows it.</figcaption></figure>
+<figure class="cena" data-gif="media-en/novidades.gif"><img src="media-en/novidades-parado.jpg" width="640" height="404" loading="lazy" alt="The tip becomes a mark on the map, and the list of tips shows it."><figcaption>The tip becomes a mark on the map, and the list of tips shows it.</figcaption></figure>
 </div>
 </div>
 <p><strong>News about the person.</strong> People who live far from you have a life too: they move to another town, go hungry, get hurt. When you meet again, they tell you, once, what happened.</p>
@@ -358,13 +385,13 @@
 <ol>
 <li>When someone calls out to you, click to answer: “I can help.”, “Take what I have here.”, “Not now.” or “No.”</li>
 <li>Keep track of the deadline with <kbd>F9</kbd>, under “Favors and tips”. You have 3 days, and up to 3 favors at a time. The x gives up on the favor, and the game asks you first.</li>
-<li>Deliver it in the conversation: the reply “Hand over: …” tells you what leaves your bag.</li>
+<li>Deliver it in the conversation: the reply “Hand over: …” tells you what leaves your bag. Handing over something that belonged to their own clan doesn't work.</li>
 <li>On an escort, stay close: if you are more than 45 tiles away for 3 minutes, they give up.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under “Favors and tips”</p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/favores.gif"><img src="media/favores-parado.jpg" width="800" height="450" loading="lazy" alt="The person calls out to you, asks for food and gets the delivery."><figcaption>The person calls out to you, asks for food and gets the delivery.</figcaption></figure>
+<figure class="cena" data-gif="media-en/favores.gif"><img src="media-en/favores-parado.jpg" width="800" height="420" loading="lazy" alt="The person calls out to you, asks for food and gets the delivery."><figcaption>The person calls out to you, asks for food and gets the delivery.</figcaption></figure>
 </div>
 </div>
 <p><strong>They notice you.</strong> People who know you comment on what they see, in a single line and without opening a window: blood on your clothes, clothes in rags, a bunch of zombies you just took down, food you gave to someone else, what you built at home or a night away. The same person takes at least a week to bring up a subject again.</p>
@@ -386,7 +413,7 @@
 <p class="onde"><strong>Key or menu:</strong> Conversation, the Surrender gesture, running away or fighting back</p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/assalto.gif"><img src="media/assalto-parado.jpg" width="640" height="422" loading="lazy" alt="The robber makes a demand before attacking; if you give in, you lose only a part."><figcaption>The robber makes a demand before attacking; if you give in, you lose only a part.</figcaption></figure>
+<figure class="cena" data-gif="media-en/assalto.gif"><img src="media-en/assalto-parado.jpg" width="640" height="422" loading="lazy" alt="The robber makes a demand before attacking; if you give in, you lose only a part."><figcaption>The robber makes a demand before attacking; if you give in, you lose only a part.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> An armed man demands your things. You have a shotgun in your hands and ask him to take less: he settles for half.</p>
@@ -409,9 +436,36 @@
 <figure class="cena" data-gif="media/conversa-alheia.gif"><img src="media/conversa-alheia-parado.jpg" width="480" height="270" loading="lazy" alt="Two people talk, and you listen from a distance."><figcaption>Two people talk, and you listen from a distance.</figcaption></figure>
 </div>
 </div>
+<p>They use the house too: they eat at the table, drink from the sink, watch TV and sleep in the bed. <a href="#descanso">See how they rest</a>.</p>
 <p>Around the campfire, each person shares only their own story: where they came from, what they like, who they lost. You only hear what that person would already be willing to tell you.</p>
 <p><strong>Example.</strong> Two strangers are talking by the fence. “Someone should ask the soldiers for help.” “Someone did. They buried what was left.” You have just learned that the camp shoots.</p>
 <p class="dica"><strong>Tip.</strong> A house that an NPC has already searched really is missing the items they took.</p>
+</article>
+
+<article id="descanso" class="mec" data-busca="sleep sleeping bed couch sofa chair armchair sleeping bag rest resting sit sitting furniture seat tv television radio sink fridge refrigerator shelf bookcase gym exercise lookout watch guard night get up">
+<h3>Beds, couches and chairs</h3>
+<p>People look for furniture before they settle for the floor, both to sleep and to rest. Each seat and each side of a bed is for one person only.</p>
+<div class="corpo"><div>
+<h4>How to do it</h4>
+<ol>
+<li>Want well-rested people? Have beds in the base. A bed is more restful than a couch, a couch more than a chair, and the floor is the worst. People who sleep well wake up in a better mood.</li>
+<li>Is the spot you want taken? Have your character sit or lie down on it, the way you always have. The person gets up and leaves the spot free for a minute. If there is still room for you on the couch or bench, nobody gets up.</li>
+<li>When you travel with companions, spend the night in a house with beds. When you sleep, or stop indoors at night, your companions look for a place to sleep in the same building. With two or more, one keeps watch, and they take turns: every 4 hours while you sleep, every 2 if you are awake.</li>
+</ol>
+<p class="onde"><strong>Key or menu:</strong> The game's own, for sitting, resting or sleeping on furniture</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/descanso.gif"><img src="media-en/descanso-parado.jpg" width="640" height="408" loading="lazy" alt="Two share the couch and the other eats at the table."><figcaption>Two share the couch and the other eats at the table.</figcaption></figure>
+</div>
+</div>
+<ul>
+<li><strong>Where they sleep</strong>, in this order: their own bed, another free one, a couch, an armchair or chair, an open sleeping bag. If there is none of that, leaning against a wall or on the floor. A double bed only takes two people who get along.</li>
+<li><strong>What else they use at home:</strong> the table, fridge, sink, shelves, TV, radio and gym equipment. It is all real: the water comes out of the sink, and the food out of the stockpile.</li>
+<li><strong>TV and radio</strong> only with power, during the day and with no zombies nearby. People traveling with you don't turn anything on; they only watch what is already on.</li>
+<li><strong>Benches and chairs outdoors</strong>, only during the day and in good weather.</li>
+</ul>
+<p><strong>Example.</strong> The three of you reach a house at dusk. You lie down in the double bed, one person takes the couch and the other keeps watch in the living room, standing. In the middle of the night they switch.</p>
+<p class="dica"><strong>Tip.</strong> An open sleeping bag near the campfire also works as a bed at a camp.</p>
 </article>
 
 <article id="humor" class="mec" data-busca="mood moods mental health stress sadness depressed anger panic boredom crisis breakdown day off rest icon comfort">
@@ -428,13 +482,14 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Conversation <span aria-hidden="true">›</span> How are you holding up?</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/humor.gif"><img src="media/humor-parado.jpg" width="800" height="450" loading="lazy" alt="Talking or giving them something they like calms them down."><figcaption>Talking or giving them something they like calms them down.</figcaption></figure>
+<figure class="cena" data-gif="media-en/humor.gif"><img src="media-en/humor-parado.jpg" width="800" height="450" loading="lazy" alt="Talking or giving them something they like calms them down."><figcaption>Talking or giving them something they like calms them down.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Your shooter shows up as “About to leave”. He tells you he lost a friend. A talk and a day off cut the crisis in half, and he stays.</p>
 <p class="dica"><strong>Tip.</strong> Two <strong>different</strong> kinds of help are worth more than repeating the same one. Burying a friend also comforts those who remember them.</p>
 </article>
 </section>
+
 <section id="companheiros" class="parte">
 <h2>Traveling with companions</h2>
 <p class="intro">By default, up to three people follow you. They fight, carry things, treat wounds and refuse absurd orders.</p>
@@ -468,14 +523,16 @@
 <ol>
 <li>Stop somewhere with no zombies nearby and wait about 20 seconds. If there was just a fight, they wait for 1 minute of calm.</li>
 <li>Notice the lookout: with two or more people, one is always standing, and they take turns. Someone who is alone with you stays standing and only sits down after a few minutes without danger.</li>
+<li>Want them to sit down right away? Sit down yourself, on the ground or on furniture. Everyone but the lookout sits around you, taking the couch and the chairs first.</li>
 <li>To move on, just walk. Everyone gets up and comes along.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> None: just stop</p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/parada.gif"><img src="media/parada-parado.jpg" width="640" height="450" loading="lazy" alt="You stop: two sit down and one keeps watch. You walk, and they get up."><figcaption>You stop: two sit down and one keeps watch. You walk, and they get up.</figcaption></figure>
+<figure class="cena" data-gif="media-en/parada.gif"><img src="media-en/parada-parado.jpg" width="640" height="450" loading="lazy" alt="You stop: two sit down and one keeps watch. You walk, and they get up."><figcaption>You stop: two sit down and one keeps watch. You walk, and they get up.</figcaption></figure>
 </div>
 </div>
+<p>At night, indoors, they look for <a href="#descanso">a bed or a couch</a>, and the lookout stays standing.</p>
 <p><strong>Example.</strong> You open a book on the porch. One sits down and reads, another cleans the shotgun, the third watches the street. A zombie turns the corner and all three are already on their feet.</p>
 <p class="dica"><strong>Tip.</strong> It does not happen in the rain or in the cold outdoors, with the Stealth strategy, or in a formation other than Natural. Anyone who was told “Stay here” stays on guard.</p>
 </article>
@@ -515,7 +572,7 @@
 <li data-lugar="5"><strong>Cover me</strong> <span class="faz">They hold the place while you leave. It ends when you get 20 tiles away, or after 1 minute. Very fearful people refuse.</span> <span class="aperto">You carry the wounded to the car and they stay at the door.</span></li>
 <li data-lugar="6" data-ir="main"><strong>Back</strong> <span class="faz">Goes back to the first wheel.</span> <span class="aperto">Opened the wrong wheel? No order has been given yet.</span></li>
 <li data-lugar="7" data-grupo="1" data-ir="strategy"><strong>Strategy...</strong> <span class="faz">Opens the five strategies. It only shows up for the group leader, and not when a single person is picked.</span> <span class="aperto">When you enter a crowded neighborhood, switch to Stealth.</span></li>
-<li data-lugar="8"><strong>Hold to the end</strong> <span class="faz">They do not back off from the spot. Only those who trust you a lot, or have someone they love close by, will accept.</span> <span class="aperto">Someone is trapped upstairs and the stairs must not fall.</span></li>
+<li data-lugar="8"><strong>Hold to the end</strong> <span class="faz">They do not back off from the spot. Only those who trust you a lot, or have someone they love close by, will accept.</span> <span class="aperto">Someone is trapped upstairs and the stairs must be held.</span></li>
 </ol>
 <h4>Tasks</h4>
 <ol class="fatias" data-nivel="work" data-nome="Tasks">
@@ -552,8 +609,9 @@
 <ol><li>Crouch. The order comes out as a whisper, so stay within 6 tiles of everyone.</li><li>Order “Cease fire”, so gunshots do not draw more zombies.</li><li>Order “Wait for signal”. Everyone stops and only reacts to whatever touches them.</li><li>Let the zombies come. Your first hit is the signal, or release on “Now!”, in the same place on the wheel.</li></ol></div>
 </div>
 <p><strong>On a controller:</strong> hold up on the D-pad, aim with the stick and release. LB and RB switch who gets the order, A selects and B closes. Next to a vehicle or an animal, that button belongs to the game: use the “Orders to the group” slice on the emotes wheel instead.</p>
-<p class="dica"><strong>Tip.</strong> The wheel remembers what was under the mouse when it opened: the ground, the building or the zombie. Point first, open after. And each order has the same name and the same icon everywhere: learn it on the wheel, and you will know it in the menu, in the window and on the radio.</p><figure class="cena" data-gif="media/roda.gif"><img src="media/roda-parado.jpg" width="640" height="508" loading="lazy" alt="Hold, point and release: “Stay here” on the right, “Follow me” on the left."><figcaption>Hold, point and release: “Stay here” on the right, “Follow me” on the left.</figcaption></figure>
+<p class="dica"><strong>Tip.</strong> The wheel remembers what was under the mouse when it opened: the ground, the building or the zombie. Point first, open after. And each order has the same name and the same icon everywhere: learn it on the wheel, and you will know it in the menu, in the window and on the radio.</p><figure class="cena" data-gif="media-en/roda.gif"><img src="media-en/roda-parado.jpg" width="640" height="508" loading="lazy" alt="Hold, point and release: “Stay here” on the right, “Follow me” on the left."><figcaption>Hold, point and release: “Stay here” on the right, “Follow me” on the left.</figcaption></figure>
 </article>
+
 <article id="ordens" class="mec" data-busca="order orders command guard fall back retreat attack protect search loot right click right-click menu map outline tooltip">
 <h3>Other ways to give orders</h3>
 <p>The wheel is for when you are in a hurry. These are for giving orders silently, from far away or in more detail:</p>
@@ -591,7 +649,7 @@
 <p>The roles are Scout, Rearguard, Medic, Shooter and Carrier, plus No role and Let them choose. The one that fits the person is marked with “(suits them)”.</p>
 <p><strong>Summary on the screen.</strong> A small panel shows the group without opening anything. Click the strategy to change it (leader only) and someone's name to give them orders. Anyone with a problem shows up in yellow, with the most serious one: in crisis, hurt, hungry, tired, in a bad mood. Drag it to move it. The x hides it, and the “Summary on the screen” box, in the Plan tab, brings it back. A red mark on the ground and on the map means someone is stuck in a corner and asking for help.</p>
 <p><strong>Example.</strong> Before heading out, set a “Meeting point...” in the Plan tab. In People, put the Medic and the Carrier in team 2. In the Second team tab, order <span class="menu">Look for supplies <span aria-hidden="true">›</span> In one building</span> and point to the store on the map.</p>
-<p class="dica"><strong>Tip.</strong> If the group gets split up, the “Go to the meeting point” button brings everyone together. With no point set, they come to whoever leads.</p><figure class="cena" data-gif="media/janela-grupo.gif"><img src="media/janela-grupo-parado.jpg" width="640" height="454" loading="lazy" alt="The People, Plan and Second team tabs."><figcaption>The People, Plan and Second team tabs.</figcaption></figure>
+<p class="dica"><strong>Tip.</strong> If the group gets split up, the “Go to the meeting point” button brings everyone together. With no point set, they come to whoever leads.</p><figure class="cena" data-gif="media-en/janela-grupo.gif"><img src="media-en/janela-grupo-parado.jpg" width="640" height="454" loading="lazy" alt="The People, Plan and Second team tabs."><figcaption>The People, Plan and Second team tabs.</figcaption></figure>
 </article>
 
 <article id="estrategias" class="mec" data-busca="strategy strategies stealth defensive clear the area all-out attack wheel avoid fights summary">
@@ -606,10 +664,10 @@
 <tr><td data-t="Strategy">All-out attack</td><td data-t="What they do">They attack every enemy in sight, even far from you. The riskiest choice.</td><td data-t="When to use it">Finishing off an enemy who is running away.</td></tr>
 </tbody></table></div>
 <p><strong>Example.</strong> Three zombies in the garage: click the strategy in the corner summary and choose “Clear the area”. Once the garage is clear, go back to “Defensive”.</p>
-<p class="dica"><strong>Tip.</strong> Gunshots draw hordes. To clear a house quietly, combine “Clear the area” with “Cease fire”.</p><figure class="cena" data-gif="media/luta.gif"><img src="media/luta-parado.jpg" width="640" height="408" loading="lazy" alt="With “Clear the area”, companions go to the zombie and come back."><figcaption>With “Clear the area”, companions go to the zombie and come back.</figcaption></figure>
+<p class="dica"><strong>Tip.</strong> Gunshots draw hordes. To clear a house quietly, combine “Clear the area” with “Cease fire”.</p><figure class="cena" data-gif="media-en/luta.gif"><img src="media-en/luta-parado.jpg" width="640" height="408" loading="lazy" alt="With “Clear the area”, companions go to the zombie and come back."><figcaption>With “Clear the area”, companions go to the zombie and come back.</figcaption></figure>
 </article>
 
-<article id="carro" class="mec" data-busca="car vehicle drive driving seat seats passenger">
+<article id="carro" class="mec" data-busca="car vehicle drive driving seat seats passenger switch seat change seats taken occupied run over ram hit tire tires window glass shot shooting">
 <h3>Traveling by car</h3>
 <p>Whoever follows you gets in the car when you get in and gets out when you get out, through their own door. The driver's seat always belongs to a player.</p>
 <div class="corpo"><div>
@@ -617,16 +675,23 @@
 <ol>
 <li>Get in the car and <strong>stay still</strong>.</li>
 <li>Wait for the doors: each one walks to a free seat.</li>
+<li>Check who is sitting where on the game's seat map, under “Switch Seat”. Each person's seat shows as taken, with the name of anyone you already know.</li>
 <li>Drive. When you stop and get out, they get out right there.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> None: they just need to be on “Follow me”</p>
 </div>
 <div class="midia">
+<figure class="cena"><img src="media-en/mapa-bancos.jpg" width="768" height="566" loading="lazy" alt="The seat map shows who is in each seat."><figcaption>The seat map shows who is in each seat.</figcaption></figure>
 <figure class="cena" data-gif="media/carro.gif"><img src="media/carro-parado.jpg" width="480" height="270" loading="lazy" alt="The companions run to the doors of the parked car."><figcaption>The companions run to the doors of the parked car.</figcaption></figure>
 </div>
 </div>
+<ul>
+<li><strong>Taken means taken.</strong> Nobody sits on top of someone who is already in. But if the person is still on the way to the door, the seat goes to whoever gets there first. A prisoner you are leading takes up a seat too.</li>
+<li><strong>The car is not a shield.</strong> An enemy with a gun can hit the tires, the windows, the body and whoever is inside, you and your people. With a knife, a bat or an axe, they can only reach a car that is stopped or moving very slowly.</li>
+<li><strong>Running someone over is an attack.</strong> Anyone in front of the car tries to jump aside, and a very slow bump doesn't count. Hitting someone from a clan creates a <a href="#rancor">grudge</a>.</li>
+</ul>
 <p><strong>Example.</strong> You start the car with three companions nearby. Two get in the back, one in the front, and only then do you hit the gas.</p>
-<p class="dica"><strong>Tip.</strong> Once the car is moving, nobody else gets in. Count the seats first: anyone who does not fit is left behind.</p>
+<p class="dica"><strong>Tip.</strong> Once the car is moving, nobody else gets in. Count the seats first: anyone who does not fit is left behind, and the notice “There is no seat left in the vehicle for …” tells you who it was.</p>
 </article>
 
 <article id="base-companheiros" class="mec" data-busca="base home house part ways dismiss goodbye farewell loot cargo">
@@ -642,13 +707,14 @@
 <p class="onde"><strong>Key or menu:</strong> Conversation replies</p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/base-companheiros.gif"><img src="media/base-companheiros-parado.jpg" width="640" height="452" loading="lazy" alt="The conversation has the role, the base and the goodbye."><figcaption>The conversation has the role, the base and the goodbye.</figcaption></figure>
+<figure class="cena" data-gif="media-en/base-companheiros.gif"><img src="media-en/base-companheiros-parado.jpg" width="640" height="452" loading="lazy" alt="The conversation has the role, the base and the goodbye."><figcaption>The conversation has the role, the base and the goodbye.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Your carrier is full and the basement is far away. “Go to base”, and they take everything while you keep going.</p>
 <p class="dica"><strong>Tip.</strong> Anyone who leaves becomes a wanderer again, and you may run into them later.</p>
 </article>
 </section>
+
 <section id="perigo" class="parte">
 <h2>Fighting, healing and surviving</h2>
 <p class="intro">People bleed, break bones, get sick and die, just like you. And they can come back walking.</p>
@@ -661,7 +727,7 @@
 <ol>
 <li>Give them room. Anyone in the line of fire can get hurt.</li>
 <li>Watch for anyone frozen with fear: panic spreads, and your calm helps the people near you.</li>
-<li>Against people, settle it fast or back off: their friends remember.</li>
+<li>Against people, settle it fast or back off: their friends remember, and <a href="#rancor">so does the clan</a>.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> The game's own weapons</p>
 </div>
@@ -672,6 +738,60 @@
 </div>
 <p><strong>Example.</strong> Two men argue in the street. One pulls out a bat and yells “You'll regret that!”. You can help one side, or leave before the noise brings zombies.</p>
 <p class="dica"><strong>Tip.</strong> NPC gunshots attract zombies too. You can change how far that noise carries, and friendly fire, in the options.</p>
+</article>
+
+<article id="pontaria" class="mec" data-busca="shot shoot shooting aim aiming accuracy hit miss magazine clip mag reload reloading bullet bullets ammo ammunition training soldier veteran police cop civilian skill scope gun firearm">
+<h3>Aiming and ammo</h3>
+<p>People's shots follow the same math as yours: the weapon, the Aiming skill, the distance and how steady the aim is all count. People who can't shoot miss a lot; people who can need only a few bullets.</p>
+<div class="corpo"><div>
+<h4>How to do it</h4>
+<ol>
+<li>Before you give someone a gun, check the “Training” line and the Aiming skill in their <a href="#ficha">stats</a>.</li>
+<li>Hand over the gun, magazines that are already full and the right type of bullets through a <a href="#trocar">trade</a>.</li>
+<li>Let your shooters stand still. Walking, panic, tiredness, pain, darkness and rain ruin their aim, just like yours.</li>
+<li>Cover anyone who is reloading.</li>
+</ol>
+<p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Check stats</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/pontaria.gif"><img src="media-en/pontaria-parado.jpg" width="640" height="408" loading="lazy" alt="Four soldiers side by side: one reloads while the others fire."><figcaption>Four soldiers side by side: one reloads while the others fire.</figcaption></figure>
+</div>
+</div>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Training</th><th scope="col">Aiming when they appear</th><th scope="col">Spare magazines</th></tr></thead><tbody>
+<tr><td data-t="Training">None: civilian</td><td data-t="Aiming when they appear">Depends on the occupation</td><td data-t="Spare magazines">None or 1</td></tr>
+<tr><td data-t="Training">Police or security</td><td data-t="Aiming when they appear">3 to 6</td><td data-t="Spare magazines">2</td></tr>
+<tr><td data-t="Training">Army veteran</td><td data-t="Aiming when they appear">4 to 7</td><td data-t="Spare magazines">2</td></tr>
+<tr><td data-t="Training">Active soldier</td><td data-t="Aiming when they appear">6 to 9</td><td data-t="Spare magazines">3 to 5</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>They don't waste shots.</strong> When the odds of hitting are low, the person gets closer or waits for the zombie to come. Trained people also lose less of their aim to panic.</li>
+<li><strong>The magazine is real.</strong> Swapping in a full one takes about 3 seconds. With no other full one, they have to load it bullet by bullet, and that takes a while. Shotguns and revolvers are always reloaded round by round.</li>
+<li><strong>Nothing disappears.</strong> A gun or magazine that leaves the person, through a trade, the storage or their body, still has the bullets that were left in it.</li>
+<li><strong>Watch the line of fire.</strong> A shotgun hits more than one zombie, and a rifle bullet can go right through.</li>
+</ul>
+<p><strong>Example.</strong> You have a pistol and two magazines. The nurse has no training; the veteran does. The pistol goes to him, and she takes care of the wounded.</p>
+<p class="dica"><strong>Tip.</strong> All of this works against you too. A soldier standing still, a few steps away, hardly ever misses: run, put a wall between you or disappear into the dark.</p>
+</article>
+
+<article id="fogo" class="mec" data-busca="fire flames burn burning burns molotov cocktail extinguisher campfire house on fire blaze arson">
+<h3>Fire</h3>
+<p>People see fire and go around it. They only burn if someone sets them on fire or if there is no other way out, and then they suffer just like you.</p>
+<div class="corpo"><div>
+<h4>How to do it</h4>
+<ol>
+<li>Are there flames between you and the group? Leave a clear path. Without one, they wait away from the fire.</li>
+<li>Someone on fire drops everything, screams and runs. Put the fire out with an extinguisher, water or sand, if you have any at hand.</li>
+<li>Afterward, treat the burns through <a href="#exame">Medical Check</a>.</li>
+</ol>
+<p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Medical Check</span></p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/fogo.gif"><img src="media-en/fogo-parado.jpg" width="640" height="408" loading="lazy" alt="Hit by the Molotov, he runs in flames until the fire goes out."><figcaption>Hit by the Molotov, he runs in flames until the fire goes out.</figcaption></figure>
+</div>
+</div>
+<p><strong>Example.</strong> The kitchen catches fire with two of your people inside. They get out on their own and wait in the street until the house stops burning.</p>
+<p class="dica"><strong>Tip.</strong> Throwing a Molotov cocktail at someone counts as an attack by you, even if the fire only kills them later. Whoever saw it remembers, and the clan makes you answer for it.</p>
 </article>
 
 <article id="exame" class="mec" data-busca="doctor medic health heal wound injury bandage splint medical check first aid">
@@ -687,7 +807,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Medical Check</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/exame.jpg" width="900" height="620" loading="lazy" alt="The health panel of a wounded companion."><figcaption>The health panel of a wounded companion.</figcaption></figure>
+<figure class="cena"><img src="media-en/exame.jpg" width="900" height="568" loading="lazy" alt="The health panel of a wounded companion."><figcaption>The health panel of a wounded companion.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Ebony has a cut on her forearm, a bite on her arm and a broken shin. You bandage what is bleeding, put on the splint, and she can walk again.</p>
@@ -730,7 +850,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Demand surrender</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/render.gif"><img src="media/render-parado.jpg" width="640" height="450" loading="lazy" alt="Someone who surrenders drops their weapon on the ground and raises their hands."><figcaption>Someone who surrenders drops their weapon on the ground and raises their hands.</figcaption></figure>
+<figure class="cena" data-gif="media-en/render.gif"><img src="media-en/render-parado.jpg" width="640" height="450" loading="lazy" alt="Someone who surrenders drops their weapon on the ground and raises their hands."><figcaption>Someone who surrenders drops their weapon on the ground and raises their hands.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> A wounded looter drops his machete. You search him, keep the ammo and choose “Let go”. He won't attack you for a whole day.</p>
@@ -755,7 +875,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the surrendered person <span aria-hidden="true">›</span> name (surrendered) <span aria-hidden="true">›</span> Tie up</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/prender.gif"><img src="media/prender-parado.jpg" width="640" height="408" loading="lazy" alt="Tied up, the prisoner walks behind whoever is leading them."><figcaption>Tied up, the prisoner walks behind whoever is leading them.</figcaption></figure>
+<figure class="cena" data-gif="media-en/prender.gif"><img src="media-en/prender-parado.jpg" width="640" height="408" loading="lazy" alt="Tied up, the prisoner walks behind whoever is leading them."><figcaption>Tied up, the prisoner walks behind whoever is leading them.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You tie up a thief with duct tape and take him to your base in the back seat.</p>
@@ -777,7 +897,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the prisoner <span aria-hidden="true">›</span> name (prisoner) <span aria-hidden="true">›</span> Look after the prisoner...</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/cela.gif"><img src="media/cela-parado.jpg" width="640" height="438" loading="lazy" alt="The prisoner in the locked room and their panel: “Stock up” gives the food and water they are missing."><figcaption>The prisoner in the locked room and their panel: “Stock up” gives the food and water they are missing.</figcaption></figure>
+<figure class="cena" data-gif="media-en/cela.gif"><img src="media-en/cela-parado.jpg" width="640" height="438" loading="lazy" alt="The prisoner in the locked room and their panel: “Stock up” gives the food and water they are missing."><figcaption>The prisoner in the locked room and their panel: “Stock up” gives the food and water they are missing.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> The panel shows “Risk of escape: high”. You put a guard at the door, give the prisoner food and swap the tape for a chain. The risk drops to “low”.</p>
@@ -799,7 +919,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Conversation with the prisoner</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/soltar-preso.gif"><img src="media/soltar-preso-parado.jpg" width="640" height="408" loading="lazy" alt="Set free, he walks away and you get the rope back."><figcaption>Set free, he walks away and you get the rope back.</figcaption></figure>
+<figure class="cena" data-gif="media-en/soltar-preso.gif"><img src="media-en/soltar-preso-parado.jpg" width="640" height="408" loading="lazy" alt="Set free, he walks away and you get the rope back."><figcaption>Set free, he walks away and you get the rope back.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> An enemy scout spends three days working in your garden. At the end he tells you his clan will attack next week, and asks to stay.</p>
@@ -812,7 +932,7 @@
 <div class="corpo"><div>
 <h4>How to do it</h4>
 <ol>
-<li>To surrender, hold <kbd>Q</kbd> and choose Surrender.</li>
+<li>To surrender, hold <kbd>Q</kbd> and choose Surrender. If the clan has a <a href="#rancor">grudge against you</a>, this opens a conversation first, so you can try to pay for what you did.</li>
 <li>In the panel, the “Pay” button shows the price, like “Pay (25)”. It hands over your most valuable belongings, up to that value, and asks you first. If what you have isn't enough, the button is grayed out.</li>
 <li>“Convince” tries to talk them into it. If it fails, you have to wait 2 hours to try again.</li>
 <li>“Try to escape” takes 8 seconds and they may hear you.</li>
@@ -820,13 +940,14 @@
 <p class="onde"><strong>Key or menu:</strong> The panel that opens when you are captured</p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/voce-preso.gif"><img src="media/voce-preso-parado.jpg" width="640" height="480" loading="lazy" alt="You surrender, get taken to their base and find out when they will let you go."><figcaption>You surrender, get taken to their base and find out when they will let you go.</figcaption></figure>
+<figure class="cena" data-gif="media-en/voce-preso.gif"><img src="media-en/voce-preso-parado.jpg" width="640" height="480" loading="lazy" alt="You surrender, get taken to their base and find out when they will let you go."><figcaption>You surrender, get taken to their base and find out when they will let you go.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Surrounded by four people, you put your hands up. In the panel, you pay with your pistol and get out alive, with safe passage for a short while.</p>
 <p class="dica"><strong>Tip.</strong> Your things are kept in a box at their base. If they let you go, you get them back, minus what you paid. If you escape, you can come back for them.</p>
 </article>
 </section>
+
 <section id="radio" class="parte">
 <h2>Radio</h2>
 <p class="intro">With a two-way radio you can talk to people far away, call for help and listen to the world.</p>
@@ -845,7 +966,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Radio window <span aria-hidden="true">›</span> Contacts <span aria-hidden="true">›</span> Talk to this contact...</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/radio-falar.gif"><img src="media/radio-falar-parado.jpg" width="640" height="578" loading="lazy" alt="The radio window lists your contacts and sends orders from far away."><figcaption>The radio window lists your contacts and sends orders from far away.</figcaption></figure>
+<figure class="cena" data-gif="media-en/radio-falar.gif"><img src="media-en/radio-falar-parado.jpg" width="640" height="578" loading="lazy" alt="The radio window lists your contacts and sends orders from far away."><figcaption>The radio window lists your contacts and sends orders from far away.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> The second team is late. “How are you doing?”: two clicks instead of a voice. There are zombies near them, and answering out loud would be dangerous.</p>
@@ -865,7 +986,7 @@
 <p class="onde"><strong>Key or menu:</strong> Answers to the call, in the radio window</p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/radio-socorro.gif"><img src="media/radio-socorro-parado.jpg" width="640" height="578" loading="lazy" alt="In danger, he only clicks the radio; “Follow me” brings him back."><figcaption>In danger, he only clicks the radio; “Follow me” brings him back.</figcaption></figure>
+<figure class="cena" data-gif="media-en/radio-socorro.gif"><img src="media-en/radio-socorro-parado.jpg" width="640" height="578" loading="lazy" alt="In danger, he only clicks the radio; “Follow me” brings him back."><figcaption>In danger, he only clicks the radio; “Follow me” brings him back.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Your friend is surrounded on the second floor of a house. You answer “I'm on my way”, clear the stairs and get him out of there.</p>
@@ -885,13 +1006,14 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Radio window <span aria-hidden="true">›</span> Contacts <span aria-hidden="true">›</span> Base of…</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/radio-base.gif"><img src="media/radio-base-parado.jpg" width="640" height="578" loading="lazy" alt="The base answers the request and sends people."><figcaption>The base answers the request and sends people.</figcaption></figure>
+<figure class="cena" data-gif="media-en/radio-base.gif"><img src="media-en/radio-base-parado.jpg" width="640" height="578" loading="lazy" alt="The base answers the request and sends people."><figcaption>The base answers the request and sends people.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You cleared a warehouse and can't carry it all. “Send people to carry something”, and the supplies get to the base without you.</p>
 <p class="dica"><strong>Tip.</strong> One request a day, up to 2,500 tiles away. The help stays for up to 6 hours. If the clan is yours, put a two-way radio in the base, or nobody will answer.</p>
 </article>
 </section>
+
 <section id="clas" class="parte">
 <h2>Clans</h2>
 <p class="intro">Groups of people with a base, a stockpile, jobs and politics. You can join one, rise through the ranks or found your own.</p>
@@ -910,7 +1032,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Conversation <span aria-hidden="true">›</span> Who are you people? <span aria-hidden="true">›</span> I want to join you.</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/entrar-cla.gif"><img src="media/entrar-cla-parado.jpg" width="800" height="520" loading="lazy" alt="The leader accepts the player, and the clan window opens."><figcaption>The leader accepts the player, and the clan window opens.</figcaption></figure>
+<figure class="cena" data-gif="media-en/entrar-cla.gif"><img src="media-en/entrar-cla-parado.jpg" width="800" height="520" loading="lazy" alt="The leader accepts the player, and the clan window opens."><figcaption>The leader accepts the player, and the clan window opens.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Elaine, the leader, trusts you. She answers “Alright. You're with The Long Table now. You start at the bottom, like everyone.”</p>
@@ -925,13 +1047,13 @@
 <ol>
 <li>Put food, medicine and tools in the clan storage.</li>
 <li>Kill zombies around the base.</li>
-<li>Ask “I want to go on patrol.” or “I want to go on the raid.”</li>
+<li>Say “I want to go on patrol.” or “I want to go on the raid.”</li>
 <li>With 20 prestige and 3 days in the clan, you become a Member. From 100 on, you can become an Officer, if there is an opening.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under <span class="menu">Clan <span aria-hidden="true">›</span> Members</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/cla-membros.jpg" width="832" height="604" loading="lazy" alt="Rank, prestige, job and status of each person in the clan."><figcaption>Rank, prestige, job and status of each person in the clan.</figcaption></figure>
+<figure class="cena"><img src="media-en/cla-membros.jpg" width="832" height="604" loading="lazy" alt="Rank, prestige, job and status of each person in the clan."><figcaption>Rank, prestige, job and status of each person in the clan.</figcaption></figure>
 </div>
 </div>
 <p>The Members tab only shows the buttons your rank allows.</p>
@@ -939,9 +1061,9 @@
 <p class="dica"><strong>Tip.</strong> There is one Officer for every 5 people. If nobody promotes you, maybe what's missing is an opening, not prestige.</p>
 </article>
 
-<article id="deposito" class="mec" data-busca="storage stockpile stock depot container steal thief take loot supplies">
+<article id="deposito" class="mec" data-busca="storage stockpile stock depot container steal stealing stolen theft thief take loot supplies return give back deadline suspicion suspect warehouse furniture witness caught">
 <h3>The stockpile belongs to everyone</h3>
-<p>What is in the storage feeds and arms the clan. Each person can take a share per day, and it grows with rank. Going over it costs prestige, and taking things when you are not in the clan makes you a thief.</p>
+<p>What is in the storage feeds and arms the clan. Each person can take a share per day, and it grows with rank. Going over it costs prestige, and taking things when you are not in the clan is theft, even if nobody sees it.</p>
 <div class="corpo"><div>
 <h4>How to do it</h4>
 <ol>
@@ -952,11 +1074,67 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click furniture in the base <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Clan storage: add or remove</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/cla-base.jpg" width="832" height="604" loading="lazy" alt="The Base tab: food, water, barricades, stockpile and the clan profile."><figcaption>The Base tab: food, water, barricades, stockpile and the clan profile.</figcaption></figure>
+<figure class="cena" data-gif="media-en/furto-deposito.gif"><img src="media-en/furto-deposito-parado.jpg" width="640" height="408" loading="lazy" alt="Someone sees the theft and shouts right away."><figcaption>Someone sees the theft and shouts right away.</figcaption></figure>
+<figure class="cena"><img src="media-en/cla-base.jpg" width="832" height="604" loading="lazy" alt="The Base tab: food, water, barricades, stockpile and the clan profile."><figcaption>The Base tab: food, water, barricades, stockpile and the clan profile.</figcaption></figure>
 </div>
 </div>
+<p><strong>They use what is stored.</strong> The wounded go get bandages, the hungry go get food and anyone out of bullets goes to get ammo, even in the middle of an attack. In a clan you lead, weapons and ammo only leave the storage if you <a href="#funcoes">allow it</a>.</p>
+<h4>If you touch what isn't yours</h4>
+<p>In someone else's clan, this applies to all the furniture in the base, not just the marked pieces. In a player clan, only to the storage.</p>
+<ul>
+<li><strong>First, a warning.</strong> If someone from the clan sees you open a piece of furniture, they say something like “Hey, leave that alone. It belongs to us.” They only warn you once a day. Close it without taking anything, and nothing happens.</li>
+<li><strong>If someone sees you take something</strong>, the clan makes you answer for it, unless it is worth almost nothing, like a nail. The more hostile the clan, the less patience it has:</li>
+</ul>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">Clan</th><th scope="col">If you are caught stealing</th></tr></thead><tbody>
+<tr><td data-t="Clan">Peaceful (hostility below 4)</td><td data-t="If you are caught stealing">Threatens you. After three warnings, it orders you out, throws you out by force and attacks.</td></tr>
+<tr><td data-t="Clan">In between (from 4 to less than 7)</td><td data-t="If you are caught stealing">Threatens you and orders you out. After three warnings, it throws you out by force and attacks.</td></tr>
+<tr><td data-t="Clan">Hostile (7 or more)</td><td data-t="If you are caught stealing">Becomes your enemy on the spot.</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>To return it</strong>, talk to someone from the clan and choose “Hand over: …”, or put everything back in the furniture. The matter is closed, but trust drops. The notice says what is still missing.</li>
+<li><strong>The threat grows.</strong> It starts with “Put it back, or you will regret it.” Another warning comes every 10 in-game minutes, each one harsher. After the third, hostility goes up one step every 10 minutes, until they attack. Taking more speeds it all up.</li>
+<li><strong>Did they attack?</strong> You are an enemy of the clan. Anyone who steals again within 30 days gets no warning at all. <a href="#rancor">See how to make peace</a>.</li>
+<li><strong>If nobody saw it</strong>, the clan notices what is missing in the next day's count, posts more guards for 3 days and suspects anyone who was around. Without proof, it accuses no one. “Return: …”, in the conversation, puts the item back.</li>
+<li><strong>The item is still theirs.</strong> The clan recognizes its own things in a <a href="#trocar">trade</a>, refuses them and makes you answer for it, even if someone else gave you the item. Its allies refuse them too. Other clans and wanderers will buy them.</li>
+<li><strong>Members answer for it too.</strong> In a clan led by an NPC, taking much more than your share, in front of someone, counts as theft. In a clan led by a player, members only lose prestige. The leader can take anything.</li>
+</ul>
 <p><strong>Example.</strong> You need antibiotics. You take one, leave two cans of beans, and your prestige doesn't budge.</p>
-<p class="dica"><strong>Tip.</strong> Someone in the clan can steal too. The notice “… items are missing from the stock.” is your cue to ask who saw it.</p>
+<p class="dica"><strong>Tip.</strong> Someone in the clan can steal too. If the notice “… items are missing from the stock.” appears, that is your cue to ask who saw it.</p>
+</article>
+
+<article id="rancor" class="mec" data-busca="grudge grudges revenge vengeance enemy chase hunt hunted thrown out kicked out attack on sight peace apologize apology sorry make amends pay kill murder hurt run over house suspect witness forgive forgiveness">
+<h3>Grudges and revenge</h3>
+<p>Every clan remembers who did it harm, even a peaceful one. Stealing from its people, or hurting, running over or killing one of them, has consequences, and running away or leaving the clan erases nothing.</p>
+<div class="rolagem"><table class="empilha">
+<thead><tr><th scope="col">The notice says</th><th scope="col">What the clan does</th></tr></thead><tbody>
+<tr><td data-t="The notice says">“… no longer trusts you”</td><td data-t="What the clan does">Won't trade, only talks about what you did and tells you to leave the base.</td></tr>
+<tr><td data-t="The notice says">“… threw you out”</td><td data-t="What the clan does">Uses force if you don't leave the base, posts more guards and warns its allies. If you were in the clan, you no longer are.</td></tr>
+<tr><td data-t="The notice says">“… wants revenge”</td><td data-t="What the clan does">Attacks you on sight, chases you on foot and sends people to search where you were seen. They may go to your house.</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>How serious it is.</strong> Killing leads straight to revenge. Hurting someone or running them over gets you thrown out, at the very least.</li>
+<li><strong>What doesn't count:</strong> defending yourself from someone who attacked first, the war between your clan and theirs, and the first stray bullet that was meant for a zombie.</li>
+<li><strong>A peaceful clan</strong> doesn't hunt you in the streets, but it shoots if you come back to the base and asks its allies for help. If nobody makes amends for a death, it gets harsher as the days go by.</li>
+<li><strong>No witnesses.</strong> A wounded person who survives tells everyone who did it. A death becomes a mystery: the clan questions whoever was seen nearby. “It was not me.” may work, if the person likes you. “It was me.” costs less than being found out.</li>
+</ul>
+<div class="corpo"><div>
+<h4>How to make peace</h4>
+<ol>
+<li>Talk to someone from the clan. If they attack you on sight, put your hands up: hold <kbd>Q</kbd> and choose Surrender. If someone from the clan sees you from less than 25 tiles away, this opens 2 minutes of talk. After that, the gesture only opens another one 6 in-game hours later. A very hostile clan won't listen right after a death.</li>
+<li>Choose “Pay with: …”, which tells you what will leave your bag. It is one installment: repeat it until you hear “Fine. We are even.”</li>
+<li>“I am sorry for what I did.” helps, once every 3 days. It doesn't work for a death.</li>
+<li>Helping people from the clan counts too. If the clans are at war, peace between them closes the matter.</li>
+</ol>
+<p class="onde"><strong>Key or menu:</strong> Conversation with someone from the clan, or the Surrender gesture</p>
+</div>
+<div class="midia">
+<figure class="cena" data-gif="media-en/rancor.gif"><img src="media-en/rancor-parado.jpg" width="640" height="450" loading="lazy" alt="From the last warning to the attack: the threat grows while you don&#x27;t give it back."><figcaption>From the last warning to the attack: the threat grows while you don't give it back.</figcaption></figure>
+</div>
+</div>
+<p><strong>When they go to your house.</strong> First comes the notice “Someone from … has been asking where you live.”, 1 to 3 days ahead on the default settings. On the day, “… is on the way to your house to settle the score!”. They come twice at most for the same offense, and never while you are off the server. If you belong to a clan led by a player, they go to its base, in a <a href="#defender">raid</a>.</p>
+<p><strong>Example.</strong> You wound a sentry and flee by car. They shoot at your tires as you leave, and a notice says you were thrown out. Days later you come back with your hands up, pay with food and tools and hear that you are even.</p>
+<p class="dica"><strong>Tip.</strong> If nobody died, the grudge fades with time. If someone did, only making amends settles it, and the friends and relatives of the dead don't forget. To avoid visits at home, turn off “Raids on player bases”.</p>
 </article>
 
 <article id="fundar" class="mec" data-busca="found create make start own clan leader base name faction">
@@ -973,7 +1151,7 @@
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under <span class="menu">Clan <span aria-hidden="true">›</span> Found clan</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/fundar.gif"><img src="media/fundar-parado.jpg" width="640" height="432" loading="lazy" alt="With a companion nearby, the clan is born and gets its jobs."><figcaption>With a companion nearby, the clan is born and gets its jobs.</figcaption></figure>
+<figure class="cena" data-gif="media-en/fundar.gif"><img src="media-en/fundar-parado.jpg" width="640" height="432" loading="lazy" alt="With a companion nearby, the clan is founded and its jobs are handed out."><figcaption>With a companion nearby, the clan is founded and its jobs are handed out.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> With Tia beside you in the kitchen, you found The Stubborn Ones. She starts on “Guard and patrol”, and you switch her to “Building and repairs”.</p>
@@ -1008,7 +1186,7 @@
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under <span class="menu">Clan</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/cla-votacao.jpg" width="832" height="604" loading="lazy" alt="An open vote, with the deadline and the voting buttons."><figcaption>An open vote, with the deadline and the voting buttons.</figcaption></figure>
+<figure class="cena"><img src="media-en/cla-votacao.jpg" width="832" height="604" loading="lazy" alt="An open vote, with the deadline and the voting buttons."><figcaption>An open vote, with the deadline and the voting buttons.</figcaption></figure>
 <figure class="cena" data-gif="media/traicao.gif"><img src="media/traicao-parado.jpg" width="480" height="272" loading="lazy" alt="A coup in progress on the sidewalk outside the base."><figcaption>A coup in progress on the sidewalk outside the base.</figcaption></figure>
 </div>
 </div>
@@ -1022,20 +1200,21 @@
 <div class="corpo"><div>
 <h4>How to do it</h4>
 <ol>
-<li>Did you read “Muddy tracks leave your place”? Follow the direction.</li>
+<li>Got the notice “Muddy tracks leave your place”? Follow the direction.</li>
 <li>Ask around: “Someone stole from me. Did you see anything?”</li>
 <li>Once you have the right name: “I know it was you. Give back what you took.”</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Conversation <span aria-hidden="true">›</span> Someone stole from me. Did you see anything?</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/furto-casa.gif"><img src="media/furto-casa-parado.jpg" width="640" height="408" loading="lazy" alt="Caught inside the house, the thief drops everything and runs."><figcaption>Caught inside the house, the thief drops everything and runs.</figcaption></figure>
+<figure class="cena" data-gif="media-en/furto-casa.gif"><img src="media-en/furto-casa-parado.jpg" width="640" height="408" loading="lazy" alt="Caught inside the house, the thief drops everything and runs."><figcaption>Caught inside the house, the thief drops everything and runs.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> Three cans go missing. The tracks head north, a neighbor saw who it was, and the thief gives them back, head down.</p>
 <p class="dica"><strong>Tip.</strong> If the owner is off the server, their home is never robbed. If you don't want this, turn off “Theft in player homes”.</p>
 </article>
 </section>
+
 <section id="guerra" class="parte">
 <h2>Territory and war</h2>
 <p class="intro">Clans fight over neighborhoods, food and respect. A raid on your base always comes with a warning first.</p>
@@ -1053,7 +1232,7 @@
 <p class="onde"><strong>Key or menu:</strong> The game's map</p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/setores.jpg" width="900" height="508" loading="lazy" alt="Sectors of a neutral clan, in yellow, with the name over the base."><figcaption>Sectors of a neutral clan, in yellow, with the name over the base.</figcaption></figure>
+<figure class="cena"><img src="media-en/setores.jpg" width="896" height="504" loading="lazy" alt="Sectors of a neutral clan, in yellow, with the name over the base."><figcaption>Sectors of a neutral clan, in yellow, with the name over the base.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> The shortcut to the pharmacy goes through three yellow sectors. You go around and get there without meeting a patrol.</p>
@@ -1074,7 +1253,7 @@
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under <span class="menu">Clan <span aria-hidden="true">›</span> Other clans</span></p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/diplomacia.jpg" width="832" height="604" loading="lazy" alt="The Other clans tab, as the leader sees it: with a clan selected, “Offer peace” and “Send food”."><figcaption>The Other clans tab, as the leader sees it: with a clan selected, “Offer peace” and “Send food”.</figcaption></figure>
+<figure class="cena"><img src="media-en/diplomacia.jpg" width="832" height="604" loading="lazy" alt="The Other clans tab, as the leader sees it: with a clan selected, “Offer peace” and “Send food”."><figcaption>The Other clans tab, as the leader sees it: with a clan selected, “Offer peace” and “Send food”.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You send food twice in one week, and the neighboring clan, which used to charge for passage, accepts the alliance.</p>
@@ -1094,7 +1273,7 @@
 <p class="onde"><strong>Key or menu:</strong> Talk to the patrol or the messenger</p>
 </div>
 <div class="midia">
-<figure class="cena"><img src="media/patrulhas.jpg" width="432" height="244" loading="lazy" alt="The patrol tells you whose land it is and how much it costs to pass. The button already shows what you pay with."><figcaption>The patrol tells you whose land it is and how much it costs to pass. The button already shows what you pay with.</figcaption></figure>
+<figure class="cena"><img src="media-en/patrulhas.jpg" width="432" height="244" loading="lazy" alt="The patrol tells you whose land it is and how much it costs to pass. The button already shows what you pay with."><figcaption>The patrol tells you whose land it is and how much it costs to pass. The button already shows what you pay with.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> “Stop. This land belongs to Sons of July. You pay to pass.” You hand over food worth three portions and hear “Good. You can pass for 3 days.”</p>
@@ -1103,19 +1282,19 @@
 
 <article id="defender" class="mec" data-busca="raid defend defense attack attacked base warning barricade guards siege">
 <h3>Defending the base</h3>
-<p>Raids have a reason: hunger, revenge, land or captured people. The signs come 1 to 3 days ahead, on the default settings.</p>
+<p>Raids have a reason: hunger, <a href="#rancor">revenge</a>, land or captured people. The signs come 1 to 3 days ahead, on the default settings.</p>
 <div class="corpo"><div>
 <h4>How to do it</h4>
 <ol>
-<li>Did you read “Strangers were seen watching the base”? Get ready.</li>
-<li>Barricade the windows and put weapons in the storage. If you are the leader, open <span class="menu">Clan <span aria-hidden="true">›</span> Requests</span> and click “Allow” on the weapons request from Defense.</li>
+<li>Got the notice “Strangers were seen watching the base”? Get ready.</li>
+<li>Barricade the windows and put weapons in the storage. If you are the leader, open <span class="menu">Clan <span aria-hidden="true">›</span> Requests</span> and click “Allow” on the weapons request from Defense. That way, anyone who runs out of bullets goes to get more during the attack.</li>
 <li>Put more people on “Guard and patrol” and, if you have allies, use “Ask for reinforcements”.</li>
 <li>When it starts, tell your companions “Stay here” with the order wheel.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under <span class="menu">Clan <span aria-hidden="true">›</span> Requests</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/defender.gif"><img src="media/defender-parado.jpg" width="640" height="446" loading="lazy" alt="During the raid, the residents run to the fight, and those with guns aim at the street."><figcaption>During the raid, the residents run to the fight, and those with guns aim at the street.</figcaption></figure>
+<figure class="cena" data-gif="media-en/defender.gif"><img src="media-en/defender-parado.jpg" width="640" height="446" loading="lazy" alt="During the raid, the residents run to the fight, and those with guns aim at the street."><figcaption>During the raid, the residents run to the fight, and those with guns aim at the street.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You read the warning on Tuesday. On Thursday night, eight people show up and find boarded-up windows and four shooters waiting. They turn back.</p>
@@ -1136,13 +1315,14 @@
 <p class="onde"><strong>Key or menu:</strong> <kbd>F9</kbd>, under <span class="menu">Clan <span aria-hidden="true">›</span> Other clans <span aria-hidden="true">›</span> Raid their supplies <span aria-hidden="true">›</span> Go along and command</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/atacar.gif"><img src="media/atacar-parado.jpg" width="640" height="508" loading="lazy" alt="The squad follows you, and the order wheel commands it."><figcaption>The squad follows you, and the order wheel commands it.</figcaption></figure>
+<figure class="cena" data-gif="media-en/atacar.gif"><img src="media-en/atacar-parado.jpg" width="640" height="508" loading="lazy" alt="The squad follows you, and the order wheel commands it."><figcaption>The squad follows you, and the order wheel commands it.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You lead five people to the warehouse, order “Stay here” at the corner, wait for the guards to change and then “Attack”.</p>
 <p class="dica"><strong>Tip.</strong> At least two people on guard duty have to agree to go. Anyone on bad terms with you stays home.</p>
 </article>
 </section>
+
 <section id="mundo" class="parte">
 <h2>The world and the story</h2>
 <p class="intro">Besides ordinary people, there are soldiers, scenes scattered around, calls for help and a story to uncover.</p>
@@ -1167,7 +1347,7 @@
 <p class="dica"><strong>Tip.</strong> People you save don't forget. It's one of the best ways to get a loyal companion.</p>
 </article>
 
-<article id="militares" class="mec" data-busca="army military soldier camp convoy shot shoot checkpoint">
+<article id="militares" class="mec" data-busca="army military soldier camp convoy shot shoot checkpoint ammo ammunition crate horde squad rifle">
 <h3>Military</h3>
 <p>There is an army camp at the border, and soldiers in convoys on the roads. They are not friendly, but they usually warn you.</p>
 <div class="corpo"><div>
@@ -1176,19 +1356,26 @@
 <li>About 25 tiles from the fence, the soldiers tell you to leave. You have about 8 seconds.</li>
 <li>Keep walking, or get closer than 12 tiles, and you get shot.</li>
 <li>Back away: they don't chase you far from the fence.</li>
+<li>If they shoot, run behind a wall, into the dark or far away. Trading shots with them in the open is a losing game.</li>
 <li>At a roadblock, they ask for your things. Handing them over or not is up to you.</li>
 </ol>
-<p class="onde"><strong>Key or menu:</strong> None: obey or get lost</p>
+<p class="onde"><strong>Key or menu:</strong> None: obey or clear out</p>
 </div>
 <div class="midia">
+<figure class="cena" data-gif="media-en/militares.gif"><img src="media-en/militares-parado.jpg" width="640" height="408" loading="lazy" alt="The lab guard shoots the zombies that came down from a distance."><figcaption>The lab guard shoots the zombies that came down from a distance.</figcaption></figure>
 <figure class="cena"><img src="media/comboio.jpg" width="900" height="594" loading="lazy" alt="Soldiers from a convoy stop the player at the crossroads."><figcaption>Soldiers from a convoy stop the player at the crossroads.</figcaption></figure>
 </div>
 </div>
+<ul>
+<li><strong>They are deadly.</strong> They shoot you as well as they shoot zombies.</li>
+<li><strong>They fight together.</strong> Against a horde, they form a line, split up the targets and shoot from a distance. Anyone who reloads calls it out: “Reloading!”. If there are too many zombies, half of them fall back while the other half covers. If the one in command goes down, another takes over.</li>
+<li><strong>They have ammo in store.</strong> There are 3 crates in the camp, with bullets and bandages. They run out, and you can loot them. Dead soldiers also leave their magazines behind.</li>
+</ul>
 <p><strong>Example.</strong> Two soldiers block the crossroads: “Your stuff. Now.” You raise your hands, lose your backpack and walk away alive.</p>
 <p class="dica"><strong>Tip.</strong> Soldiers killed at the camp are not replaced. Still, there are 40 of them by default.</p>
 </article>
 
-<article id="historia" class="mec" data-busca="99.4 ham radio rumor document annotated map story lore">
+<article id="historia" class="mec" data-busca="99.4 ham radio rumor document annotated map story lore died dead death body corpse note kill">
 <h3>Where the story begins</h3>
 <p>Someone is still broadcasting. The people in the mod talk about the disease, the military and those who know more than they say, and there are documents to read.</p>
 <div class="corpo"><div>
@@ -1197,11 +1384,14 @@
 <li>Tune a ham radio to <strong>99.4</strong>. The voice comes on at 8 AM, 1 PM and 8 PM and tells you how the world is doing.</li>
 <li>The broadcast ends with the place it comes from. Go there.</li>
 <li>Read what you get: <span class="menu">Right-click the document <span aria-hidden="true">›</span> Read</span>. An annotated map shows a spot on the map.</li>
-<li>Take your time when you talk. Story characters have their own questions and remember what you did. Handing something over shows the item's name, and threats appear in red and ask you to confirm.</li>
+<li>Take your time when you talk. Story characters have their own questions and remember what you did. A reply that hands something over shows the item's name, and one that threatens appears in red and asks you to confirm. The item they ask for can be in any of your bags.</li>
+<li>A question you have already asked is dimmer, at the end of the list. You can ask it again, and you get a short answer. When there is nothing left to say, the person ends the conversation.</li>
 </ol>
 <p class="onde"><strong>Key or menu:</strong> Radio on 99.4 and documents in your inventory</p>
 </div>
 </div>
+<p><strong>Did someone from the story die?</strong> The story goes on, in any order and even if it was you who killed them. Search the body and read what you find: what the person would have told you is written down. If the body is gone, look for their house; the rumors and the radio say where it was.</p>
+<p><strong>Killing has a price.</strong> The others find out, trust you less and meet you with a weapon in hand. But no path is closed for good.</p>
 <p><strong>Example.</strong> At 8 PM a tired voice talks about Riverside. Two days later, you knock on their door.</p>
 <p class="dica"><strong>Tip.</strong> No ham radio? People's rumors also mention the voice on the radio.</p>
 </article>
@@ -1219,28 +1409,44 @@
 <tr><td data-t="Role">Power</td><td data-t="Who">Victor Crane or Charles Abbott</td><td data-t="Region">Louisville</td><td data-t="What they have">Sample List</td></tr>
 <tr><td data-t="Role">The company</td><td data-t="Who">Margaret Voss or Mr. Gray</td><td data-t="Region">Louisville, Riverside, West Point or the far west</td><td data-t="What they have">Production Protocol</td></tr>
 </tbody></table></div>
-<p>You can get each document through a favor, a trade, a threat or trust. If the person dies first, the paper goes to a hiding place, and the body carries a note and a map. Anyone who gathers the papers may get a visit from agents: “Take the papers.” or “You're not getting anything.”</p>
-<figure class="cena" data-gif="media/cientista.gif"><img src="media/cientista-parado.jpg" width="640" height="438" loading="lazy" alt="The conversation changes once you have read the right book."><figcaption>The conversation changes once you have read the right book.</figcaption></figure>
-<figure class="cena"><img src="media/documento.jpg" width="800" height="568" loading="lazy" alt="The Research Notebook, open for reading."><figcaption>The Research Notebook, open for reading.</figcaption></figure>
+<p>You can get each document through a favor, a trade, a threat or trust. The Shipment Ledger also gives you the map to the laboratory, when you read it.</p>
+<ul>
+<li><strong>Did they die before handing it over?</strong> The paper goes to a hiding place, and the body carries a note and the map to it.</li>
+<li><strong>Every body from the story</strong> also carries the paper that says who to look for next. The paper carried by the last role in the table says where the laboratory is. Reading it counts as having talked to them.</li>
+<li><strong>Couldn't find the body?</strong> 12 hours later, the same clue shows up in the person's house.</li>
+<li><strong>Lost a document for good?</strong> After a while, one last copy turns up: the Shipment Ledger in the Army camp, the other three for the cure in the laboratory. A rumor lets you know.</li>
+</ul>
+<p>Anyone who gathers the papers may get a visit from agents: “Take the papers.” or “You're not getting anything.”</p>
+<figure class="cena" data-gif="media-en/cientista.gif"><img src="media-en/cientista-parado.jpg" width="640" height="452" loading="lazy" alt="The conversation changes once you have read the right book."><figcaption>The conversation changes once you have read the right book.</figcaption></figure>
+<figure class="cena"><img src="media-en/documento.jpg" width="704" height="504" loading="lazy" alt="The Research Notebook, open for reading."><figcaption>The Research Notebook, open for reading.</figcaption></figure>
 
 <h4>The laboratory</h4>
-<p>It is in the forest west of Rosewood. The guards <strong>give no warning</strong> and don't accept surrender. There are 20 by default, and they are not replaced.</p>
+<p>It is in the forest west of Rosewood. The guards <strong>give no warning</strong> and don't accept surrender. They shoot from far away and they shoot well: one careless moment in the open means death. By default there are 20 above ground and 24 more below, and they are not replaced.</p>
+<ul>
+<li><strong>Underground.</strong> A long staircase, also guarded, leads to five floors, each with guards and a commander. While a floor still has guards, no zombies appear there. Once they are gone, the floor is no longer protected.</li>
+<li><strong>Locked doors.</strong> There are ten, on the stairs. Each commander carries a “Laboratory Key”, which opens all of them. Search the commander's body.</li>
+<li><strong>Unlock or break in?</strong> The key sets off no alarm, and the door stays open for everyone, zombies included. Breaking down the door or hitting it alerts that floor, and the floors below will be ready for you. Any gunshot that isn't theirs also sets off the alarm.</li>
+<li><strong>Ammo.</strong> There are 2 crates above ground and 1 on each floor of the laboratory.</li>
+</ul>
 <figure class="cena"><img src="media/guarda-lab.jpg" width="900" height="560" loading="lazy" alt="A laboratory guard already aiming at the player."><figcaption>A laboratory guard already aiming at the player.</figcaption></figure>
-<figure class="cena"><img src="media/mapa.jpg" width="900" height="572" loading="lazy" alt="The annotated map with the place marked."><figcaption>The annotated map with the place marked.</figcaption></figure>
+<figure class="cena"><img src="media-en/mapa.jpg" width="800" height="504" loading="lazy" alt="The annotated map with the place marked."><figcaption>The annotated map with the place marked.</figcaption></figure>
 
 <h4>Making the dose</h4>
 <ol>
 <li>Bring the three papers: Research Notebook, Sample List and Production Protocol.</li>
 <li>Bring one specimen of each type: a monkey head, a brain and a fetal piglet, calf or lamb.</li>
-<li>Bring 2 antibiotics and 1 disinfectant, and have a scalpel, a mortar and pestle and surgical gloves. The tools are not used up.</li>
+<li>Bring 2 antibiotics and 1 disinfectant, and have a scalpel, a mortar and pestle and surgical gloves. The tools and the papers are not used up.</li>
+<li>Everything counts inside your backpack or any bag you carry. The only things that don't count are a specimen or medicine that is in your hands or marked as a favorite, an empty bottle of disinfectant and antibiotics still inside a closed box: open the box first.</li>
 <li>Make sure the laboratory has power, from the grid or a generator.</li>
 <li>Have First Aid 8, or bring one of the scientists, if they trust you.</li>
-<li>In a room of the laboratory: <span class="menu">Right-click <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Make a dose of the cure</span>. If something is missing, the option is grayed out and tells you what.</li>
-<li>Wait 4 hours nearby. If the power goes out, the work stops.</li>
-<li>Take the “Unmarked Vial” and wait 3 days, until it says “Ready to use.”</li>
+<li>In a room of the laboratory: <span class="menu">Right-click <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Make a dose of the cure</span>. Rest the mouse on the option to see the whole list: in green what you have, in red what is missing, in yellow the skill that a scientist at your side can provide. While something is missing, the option is grayed out.</li>
+<li>Wait nearby. It takes 1 in-game hour by default. A panel on the screen shows the bar, the percentage and how much is left, and two glass jars sit on the bench.</li>
+<li>When it is done, take the “Unmarked Vial” from the bench and wait 3 days, until it says “Ready to use.”</li>
 <li>Use “Take the dose” on the vial or, for a person next to you, <span class="menu">Right-click the person <span aria-hidden="true">›</span> their name <span aria-hidden="true">›</span> Give the dose</span>.</li></ol>
-<figure class="cena" data-gif="media/dose.gif"><img src="media/dose-parado.jpg" width="640" height="446" loading="lazy" alt="A fresh dose asks you to confirm; days later, it cures."><figcaption>A fresh dose asks you to confirm; days later, it cures.</figcaption></figure>
+<figure class="cena"><img src="media-en/dose-lista.jpg" width="576" height="444" loading="lazy" alt="The dose list, all in green. What is in your backpack counts too."><figcaption>The dose list, all in green. What is in your backpack counts too.</figcaption></figure>
+<figure class="cena" data-gif="media-en/dose.gif"><img src="media-en/dose-parado.jpg" width="640" height="446" loading="lazy" alt="A fresh dose asks you to confirm; days later, it cures."><figcaption>A fresh dose asks you to confirm; days later, it cures.</figcaption></figure>
 
+<p><strong>Did the preparation stop?</strong> “Stopped: no power” tells you why: bring back the grid or the generator. When you are far from the laboratory, it waits for you too. In both cases, it picks up where it left off. You can drag the panel and close it; to open it again, use <span class="menu">Right-click <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Dose in progress: …</span>.</p>
 <p><strong>Example.</strong> You get bitten with a finished dose in your backpack. You take it, and the infection is gone. Without a finished dose, the 3-day wait is usually too long.</p>
 <p class="dica"><strong>Tip.</strong> Make the dose <strong>before</strong> you need it. It cures one infection and does not protect you from the next bite. Specimens are scarce: the world guarantees at least 3 doses. Clan officers sometimes have specimens without knowing what they are worth.</p>
 </div></details>
@@ -1277,7 +1483,9 @@
 <ul>
 <li><strong>Relationships per player.</strong> The person who loves you may hate your friend.</li>
 <li><strong>One clan for everyone.</strong> Several players can be in the same clan, with different ranks. A leader who is gone for 30 days triggers a vote.</li>
-<li><strong>Absent owner.</strong> By default, a player base is only attacked while someone from the group is online, and nobody steals from the home of a player who is offline. Favor deadlines stop while you are away.</li>
+<li><strong>Absent owner.</strong> By default, a player base is only attacked while someone from the group is online, and nobody steals from the home of a player who is offline. Favor deadlines and the threats over stolen things stop while you are away, and no clan goes to your house for revenge.</li>
+<li><strong>Grudges per player.</strong> The clan goes after the one who did it, not the friend standing next to them. When two players go through the same piece of furniture, it knows who kept the item.</li>
+<li><strong>Car seats.</strong> Everyone sees the same people in the same seats.</li>
 <li><strong>Player capture.</strong> Off by default. To turn it on, the server needs AntiCheatSpeed and AntiCheatNoClip set to 4.</li>
 <li><strong>Friendly fire.</strong> On a server without PvP, allied NPCs never hurt players.</li>
 <li><strong>Playtest tools.</strong> Only admins can use them.</li>
@@ -1286,13 +1494,14 @@
 <p class="dica"><strong>Tip.</strong> Many players close together add up to a lot of NPCs. If the machine struggles, lower “Active NPCs per player”.</p>
 </article>
 </section>
+
 <section id="opcoes" class="parte">
 <h2>Options</h2>
 <p class="intro">The mod has settings in two places: in the game options, just for you, and in the sandbox options of the save, for everyone.</p>
 
 <article id="opcoes-jogo" class="mec" data-busca="performance fps slow lag settings keys keybinds rebind change whistle sound hints tips F9">
 <h3>Options just for you</h3>
-<p>In <span class="menu">Game options <span aria-hidden="true">›</span> Mods <span aria-hidden="true">›</span> PZ Full NPC</span>:</p>
+<p>In <span class="menu">Options <span aria-hidden="true">›</span> Mods <span aria-hidden="true">›</span> PZ Full NPC</span>:</p>
 <ul>
 <li><strong>Keys</strong>: the order wheel and the mod window already come with a key. Follow me, stay here, fall back, next strategy and the playtest tools panel come without one: pick keys if you want.</li>
 <li><strong>Active NPCs near me</strong>, from 0 to 60. At 60, the limit of the save applies. It takes effect when you apply the options: the extra people disappear when nobody is looking, except your companions.</li>
@@ -1387,11 +1596,13 @@
 <tr><td data-t="Option">They give tips</td><td data-t="Default">On</td><td data-t="Values">On or off</td><td data-t="What it changes">People tell you about places they have seen, marked on your map.</td></tr>
 <tr><td data-t="Option">Theft in player homes</td><td data-t="Default">On</td><td data-t="Values">On or off</td><td data-t="What it changes">A greedy or hungry person can steal up to 3 items from a player's home, at most once a week. Never while the owner is away from the server.</td></tr>
 </tbody></table></div></details>
-<details class="mais"><summary>Story (6 options)</summary>
+<details class="mais"><summary>Story (8 options)</summary>
 <div class="rolagem"><table class="empilha"><thead><tr><th scope="col">Option</th><th scope="col">Default</th><th scope="col">Values</th><th scope="col">What it changes</th></tr></thead><tbody>
 <tr><td data-t="Option">Story</td><td data-t="Default">On</td><td data-t="Values">On or off</td><td data-t="What it changes">Important characters, documents, radio broadcasts and the military camp.</td></tr>
 <tr><td data-t="Option">Soldiers in the military camp</td><td data-t="Default">40</td><td data-t="Values">0 to 80</td><td data-t="What it changes">Fixed garrison of the Knox Boundary Camp. Dead soldiers are not replaced. Set when the world is first opened with the mod.</td></tr>
 <tr><td data-t="Option">Guards in the laboratory</td><td data-t="Default">20</td><td data-t="Values">0 to 60</td><td data-t="What it changes">The secret unit. It does not give warnings and is not replaced.</td></tr>
+<tr><td data-t="Option">Hours to prepare a dose</td><td data-t="Default">1</td><td data-t="Values">0 to 24</td><td data-t="What it changes">Game hours in the laboratory, with power and with someone nearby. 0 is instant. Changing it also applies to a dose already being prepared.</td></tr>
+<tr><td data-t="Option">Guards underground in the laboratory</td><td data-t="Default">24</td><td data-t="Values">0 to 60</td><td data-t="What it changes">Posted on every floor below the laboratory, on top of the guards above. While a floor still has guards, its doors stay locked and no zombies appear there. Set when the world is first opened with the mod.</td></tr>
 <tr><td data-t="Option">Days for a dose to mature</td><td data-t="Default">3</td><td data-t="Values">0 to 30</td><td data-t="What it changes">A dose only works after this long. With the game's infection mortality set to Instant, the cure has no use.</td></tr>
 <tr><td data-t="Option">Guaranteed doses</td><td data-t="Default">3</td><td data-t="Values">0 to 30</td><td data-t="What it changes">Raw material for at least this many doses exists in the world.</td></tr>
 <tr><td data-t="Option">First Aid level for the cure</td><td data-t="Default">8</td><td data-t="Values">0 to 10</td><td data-t="What it changes">Needed to make a dose without a living scientist.</td></tr>
@@ -1415,7 +1626,7 @@
 <p class="onde"><strong>Key or menu:</strong> <span class="menu">Right-click the ground <span aria-hidden="true">›</span> PZ Full NPC <span aria-hidden="true">›</span> Test tools</span></p>
 </div>
 <div class="midia">
-<figure class="cena" data-gif="media/ferramentas.gif"><img src="media/ferramentas-parado.jpg" width="800" height="456" loading="lazy" alt="The panel creates people and opens the sheet of one of them."><figcaption>The panel creates people and opens the sheet of one of them.</figcaption></figure>
+<figure class="cena" data-gif="media-en/ferramentas.gif"><img src="media-en/ferramentas-parado.jpg" width="800" height="456" loading="lazy" alt="The panel creates people and opens the stats of one of them."><figcaption>The panel creates people and opens the stats of one of them.</figcaption></figure>
 </div>
 </div>
 <p><strong>Example.</strong> You want to practice orders. You create two companions and one enemy, practice, and then use “Remove”.</p>
@@ -1427,19 +1638,22 @@
 <dl class="duvidas">
 <dt>I don't see anyone on the map.</dt><dd>There are 60 wanderers on the whole map by default. Walk through towns during the day, follow gunshots and ask the people you meet for news.</dd>
 <dt>My companion doesn't obey.</dt><dd>Read what they answer. It may be a wound, hunger, sleep, fear or lack of trust. “Nobody heard you.” means distance.</dd>
-<dt>Nobody got in the car.</dt><dd>Come to a full stop and wait. The person has to be on “Follow me”, and there has to be a free seat.</dd>
+<dt>How do I give food to someone?</dt><dd>Through a trade: “Let's trade.”, put the food on your side and click “Propose”. <a href="#trocar">See trading</a>.</dd>
+<dt>Nobody got in the car.</dt><dd>Come to a full stop and wait. The person has to be on “Follow me”, and there has to be a free seat. Check the taken seats under <a href="#carro">Switch Seat</a>.</dd>
 <dt>The K key no longer opens the group window.</dt><dd>It is <kbd>F9</kbd> now, which also opens Clan and Favors and tips. If you already used another key, it still works.</dd>
 <dt>A notice disappeared before I could read it.</dt><dd>It is in the <a href="#avisos">Notices</a> tab of the chat.</dd>
 <dt>My companions sat down halfway there.</dt><dd>You stood still and they took a break. <a href="#parada">Just start walking</a>.</dd>
 <dt>The name above their head disappeared.</dt><dd>It only shows within 9 tiles, and only for people you already know.</dd>
+<dt>A clan won't talk to me anymore, or attacks me on sight.</dt><dd>It has a grudge against you, or is an ally of a clan that does. The <a href="#avisos">Notices</a> tell you why. <a href="#rancor">See how to make peace</a>.</dd>
+<dt>The person won't buy what I offer.</dt><dd>If the line says “have plenty”, their clan already has too much. If it says “(taken from here)”, the item is theirs.</dd>
 <dt>There are no clans yet.</dt><dd>The first one appears from day 7 on. Change “Clan formation” to “From the start” if you want all of them right away.</dd>
-<dt>I died. What happens to my friends?</dt><dd>Your new character is a stranger to them, unless the “Remember the new character” option is on.</dd>
+<dt>I died. What happens to my friends?</dt><dd>Your new character is a stranger to them, unless the “Remember the new character” option is on. Clan grudges end there too; with that option on, distrust remains.</dd>
 </dl>
 </article>
 </section>
 
 <footer>
-<p>The scenes come from test recordings of the mod. The ones that show conversations, windows and the order wheel are from 0.9.0; some of the world, such as fights and cars, are older. If the picture and the text don't match, trust the text.</p>
+<p>The scenes come from test recordings of the mod, and some are from earlier versions. If the picture and the text don't match, trust the text.</p>
 </footer>
 </main>
 </div>
